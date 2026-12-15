@@ -746,7 +746,8 @@ const __OGK = (() => {
   const REPO = 'https://github.com/ytpdre/ogk/releases/download/v1/';
   const PAGES = 'ytpdre/ogk-p-a-g-e-s';
   const RAW = 'https://raw.githubusercontent.com/' + PAGES + '/main/asset-index.json';
-  // gh-proxy 类镜像站（实测 Range 206 + CORS 通过），按健康度动态排序。
+  // gh-proxy 类镜像站（实测对本仓库 Release 返回 Range 206 且带 CORS），按健康度动态排序。
+  // ghproxy.net / gh-proxy.net 实测对 Release 分片不返回 206 或无 CORS，不纳入传输层。
   const ACC = [
     'https://gh.acmsz.top/',
     'https://gh-proxy.com/',
@@ -754,17 +755,15 @@ const __OGK = (() => {
     'https://gh.jsdelivr.fyi/',
     'https://github.fxxk.dedyn.io/',
     'https://v6.gh-proxy.com/',
-    'https://cdn.gh-proxy.com/',
-    'https://ghproxy.net/',
-    'https://gh-proxy.net/'
+    'https://cdn.gh-proxy.com/'
   ];
   const PROXIES = globalThis.__OGK_SRC__ || ACC.map(p => p + REPO).concat([REPO]);
   const IDX_SRC = globalThis.__OGK_IDX__ || ACC.slice(0, 6).map(p => p + RAW).concat([
     'https://cdn.jsdelivr.net/gh/' + PAGES + '@main/asset-index.json',
     RAW, ''
   ]);
-  // 结构校验：低于此文件数视为残缺或旧版索引，继续换下一个源。
-  const MIN_FILES = 13000;
+  // 结构校验：低于此文件数视为残缺或旧版索引（v1 只有 13000 项，缺卡面资源），继续换下一个源。
+  const MIN_FILES = 13175;
   const orig = globalThis.fetch.bind(globalThis);
   // 代理健康度：失败计数带时间衰减，短暂抖动不会永久拉黑某个镜像站。
   const bad = new Map();
@@ -938,7 +937,9 @@ const __OGK = (() => {
     try {
       buf = await slice(shard, off + hs, off + he, init.signal, urgent);
     } catch (e) {
-      blocks.delete(shard + ':' + Math.floor((off + hs) / BLOCK));
+      // 清掉该范围内所有缓存块后再从镜像站重来一次，避免沿用上一次的坏结果。
+      const b0 = Math.floor((off + hs) / BLOCK), b1 = Math.floor((off + he) / BLOCK);
+      for (let bi = b0; bi <= b1; bi++) blocks.delete(shard + ':' + bi);
       buf = await slice(shard, off + hs, off + he, init.signal, urgent);
     }
     headers.set('content-length', String(he - hs + 1));
