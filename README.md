@@ -20,6 +20,21 @@
 3. 分片读取：按 4 MB 块请求并做内存块缓存，多个小资源落在同一块时只发一次请求；代理顺序 gh.jsdelivr.fyi → github.fxxk.dedyn.io → gh-proxy.com → 直连 GitHub，单次 45 s 超时、失败按代理健康度降权。
 4. Range 透传：支持 Unity 侧的分段读取，返回 206 与 `content-range`。
 
+## 过程档案
+
+本任务的调查路径、技术决策、踩坑修复与验收数据全部随仓库版本化：
+
+- `docs/RESEARCH.md` — 研究记录：问题拆解、站点结构调查、抓取/托管/传输层方案
+- `docs/DECISIONS.md` — 10 条关键决策（选项、依据、代价）
+- `docs/TROUBLESHOOTING.md` — 11 条踩坑与修复
+- `docs/VERIFICATION.md` — 镜像站与原站各 2 轮的逐条对比数据
+- `docs/TIMELINE.md` — 过程时间线
+- `docs/ARTIFACTS.md` — 产物清单、字节数与校验方式
+- `research/tools/` — 抓取、打包、校验、部署、测试脚本归档
+- `research/evidence/` — 验收截图与 CDP 控制台报告
+
+索引见 [`research/README.md`](research/README.md)。
+
 ## 更新方式
 
 替换 Release 分片后，只需同步更新 `asset-index.json`；更换代理站修改 `player-assets.mjs` 中的 `PROXIES`，更换索引来源修改 `IDX_SRC`，并在 jsDelivr 上执行 purge。

@@ -1,0 +1,3320 @@
+{
+ "url": "https://ytpdre.github.io/ogk-p-a-g-e-s/",
+ "tag": "mirror",
+ "duration": 212.6,
+ "click": "clicked #guest",
+ "click_t": 12.0,
+ "before_click": {
+  "title": "ONGEKI WEB · 音击 Re:Fresh",
+  "readyState": "interactive",
+  "pv": 0,
+  "pmax": 1,
+  "pvis": false,
+  "ppct": 0,
+  "loadingVis": false,
+  "loadingText": "正在启动 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案。选择 GP 时，先按 F 左移一格，再按 H 确认。 返回登录",
+  "canvas": {
+   "w": 540,
+   "h": 960,
+   "vis": false
+  },
+  "body": "玩家登录 PLAYER ENTRY 服务器 Aqua RinNet MuNet 机台序列号 登出后可再次登录。刷新或关闭页面会清空凭证。 AIME 登录 游客进入"
+ },
+ "final": {
+  "title": "ONGEKI WEB · 音击 Re:Fresh",
+  "readyState": "complete",
+  "pv": 1,
+  "pmax": 1,
+  "pvis": false,
+  "ppct": 100,
+  "loadingVis": false,
+  "loadingText": "启动音击100% 正在载入 Unity WebAssembly 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案。选择 GP 时，先按 F 左移一格，再按 H 确认。 返回登录",
+  "canvas": {
+   "w": 540,
+   "h": 960,
+   "vis": true
+  },
+  "body": "游客模式 G 标题页开始 H 确认游客 F → H 选 GP F G 选择 H 确认 D 返回 Q 长按登出 E 排序 演奏按键 S D F G H J K L 鼠标左右移动角色 M 打开 MOD 全屏",
+  "elapsed": 211.5
+ },
+ "pct100_at": 194.7,
+ "title_at": 194.7,
+ "curve_pct": [
+  [
+   12.0,
+   0,
+   false,
+   false,
+   "正在启动 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案"
+  ],
+  [
+   14.0,
+   0,
+   false,
+   false,
+   "正在启动 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案"
+  ],
+  [
+   16.0,
+   0,
+   false,
+   false,
+   "正在启动 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案"
+  ],
+  [
+   18.0,
+   0,
+   false,
+   false,
+   "正在启动 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案"
+  ],
+  [
+   20.0,
+   0,
+   false,
+   false,
+   "正在启动 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案"
+  ],
+  [
+   22.0,
+   0,
+   false,
+   false,
+   "正在启动 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案"
+  ],
+  [
+   24.1,
+   0,
+   false,
+   false,
+   "正在启动 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案"
+  ],
+  [
+   26.1,
+   0,
+   false,
+   false,
+   "正在启动 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案"
+  ],
+  [
+   28.1,
+   0,
+   false,
+   false,
+   "正在启动 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案"
+  ],
+  [
+   30.1,
+   0,
+   false,
+   false,
+   "正在启动 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案"
+  ],
+  [
+   32.1,
+   0,
+   false,
+   false,
+   "正在启动 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案"
+  ],
+  [
+   34.1,
+   0,
+   false,
+   false,
+   "正在启动 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案"
+  ],
+  [
+   36.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认"
+  ],
+  [
+   38.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   40.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   42.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   44.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   46.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   48.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   50.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   52.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   54.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   56.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   58.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   60.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   62.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   64.2,
+   0,
+   true,
+   true,
+   "载入游戏资源 0% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   66.2,
+   5,
+   true,
+   true,
+   "载入游戏资源 5% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   68.2,
+   5,
+   true,
+   true,
+   "载入游戏资源 5% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   70.2,
+   5,
+   true,
+   true,
+   "载入游戏资源 5% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   72.2,
+   5,
+   true,
+   true,
+   "载入游戏资源 5% 正在读取 Unity 播放器和共享数据 游客模式下会显示离线"
+  ],
+  [
+   74.2,
+   10,
+   true,
+   true,
+   "载入游戏资源 10% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   76.2,
+   10,
+   true,
+   true,
+   "载入游戏资源 10% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   78.2,
+   10,
+   true,
+   true,
+   "载入游戏资源 10% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   80.2,
+   10,
+   true,
+   true,
+   "载入游戏资源 10% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   82.2,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   84.2,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   86.2,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   88.2,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   90.2,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   92.2,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   94.2,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   96.2,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   98.2,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   100.2,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   102.3,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   104.3,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   106.3,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   108.3,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   110.3,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   112.3,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   114.3,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   116.3,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   118.3,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   120.3,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   122.3,
+   14,
+   true,
+   true,
+   "载入游戏资源 14% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   124.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   126.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   128.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   130.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   132.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   134.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   136.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   138.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   140.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   142.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   144.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   146.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   148.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   150.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   152.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   154.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   156.3,
+   18,
+   true,
+   true,
+   "载入游戏资源 18% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   158.3,
+   23,
+   true,
+   true,
+   "载入游戏资源 23% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   160.3,
+   28,
+   true,
+   true,
+   "载入游戏资源 28% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   162.3,
+   31,
+   true,
+   true,
+   "载入游戏资源 31% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   164.3,
+   31,
+   true,
+   true,
+   "载入游戏资源 31% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   166.3,
+   35,
+   true,
+   true,
+   "载入游戏资源 35% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   168.3,
+   35,
+   true,
+   true,
+   "载入游戏资源 35% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   170.3,
+   35,
+   true,
+   true,
+   "载入游戏资源 35% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   172.3,
+   35,
+   true,
+   true,
+   "载入游戏资源 35% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   174.3,
+   35,
+   true,
+   true,
+   "载入游戏资源 35% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   176.4,
+   41,
+   true,
+   true,
+   "载入游戏资源 41% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   178.4,
+   45,
+   true,
+   true,
+   "载入游戏资源 45% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   180.4,
+   50,
+   true,
+   true,
+   "载入游戏资源 50% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   182.4,
+   50,
+   true,
+   true,
+   "载入游戏资源 50% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   184.4,
+   55,
+   true,
+   true,
+   "载入游戏资源 55% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   186.4,
+   65,
+   true,
+   true,
+   "载入游戏资源 65% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   188.4,
+   65,
+   true,
+   true,
+   "载入游戏资源 65% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   190.5,
+   70,
+   true,
+   true,
+   "载入游戏资源 70% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   192.5,
+   74,
+   true,
+   true,
+   "载入游戏资源 74% 正在读取 Unity 播放器和共享数据 游客模式下会显示离"
+  ],
+  [
+   194.7,
+   100,
+   false,
+   false,
+   "启动音击100% 正在载入 Unity WebAssembly 游客模式下会显示"
+  ],
+  [
+   196.8,
+   100,
+   false,
+   false,
+   "启动音击100% 正在载入 Unity WebAssembly 游客模式下会显示"
+  ],
+  [
+   199.0,
+   100,
+   false,
+   false,
+   "启动音击100% 正在载入 Unity WebAssembly 游客模式下会显示"
+  ],
+  [
+   201.4,
+   100,
+   false,
+   false,
+   "启动音击100% 正在载入 Unity WebAssembly 游客模式下会显示"
+  ],
+  [
+   203.4,
+   100,
+   false,
+   false,
+   "启动音击100% 正在载入 Unity WebAssembly 游客模式下会显示"
+  ],
+  [
+   205.5,
+   100,
+   false,
+   false,
+   "启动音击100% 正在载入 Unity WebAssembly 游客模式下会显示"
+  ],
+  [
+   207.5,
+   100,
+   false,
+   false,
+   "启动音击100% 正在载入 Unity WebAssembly 游客模式下会显示"
+  ],
+  [
+   209.5,
+   100,
+   false,
+   false,
+   "启动音击100% 正在载入 Unity WebAssembly 游客模式下会显示"
+  ],
+  [
+   211.5,
+   100,
+   false,
+   false,
+   "启动音击100% 正在载入 Unity WebAssembly 游客模式下会显示"
+  ]
+ ],
+ "consoles": [
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "[WebHost] Mounted files=23 bytes=6515065"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "navigator.mediaDevices support available"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "[UnityMemory] Configuration Parameters - Can be set up in boot.config\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-allocator-temp-initial-block-size-main=262144\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-allocator-temp-initial-block-size-worker=262144\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-temp-allocator-size-nav-mesh-worker=65536\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-temp-allocator-size-audio-worker=65536\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-bucket-allocator-granularity=16\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-bucket-allocator-bucket-count=8\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-bucket-allocator-block-size=4194304\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-bucket-allocator-block-count=1\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-main-allocator-block-size=16777216\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-thread-allocator-block-size=16777216\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-gfx-main-allocator-block-size=16777216\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-gfx-thread-allocator-block-size=16777216\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-cache-allocator-block-size=4194304\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-typetree-allocator-block-size=2097152\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-profiler-bucket-allocator-granularity=16\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-profiler-bucket-allocator-bucket-count=8\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-profiler-bucket-allocator-block-size=4194304\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-profiler-bucket-allocator-block-count=1\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-profiler-allocator-block-size=16777216\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-profiler-editor-allocator-block-size=1048576\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-temp-allocator-size-main=4194304\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-job-temp-allocator-block-size=2097152\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-job-temp-allocator-block-size-background=1048576\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-job-temp-allocator-reduction-small-platforms=262144\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "    \"memorysetup-temp-allocator-size-background-worker=32768\"\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "[PhysX] Initialized SinglethreadedTaskDispatcher.\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "Loading player data from data.unity3d\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "Initialize engine version: 2022.3.62f3 (96770f904ca7)\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "Creating WebGL 2.0 context."
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "Renderer: WebKit WebGL\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "Vendor:   WebKit\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "Version:  OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium))\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "GLES:     3\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": " EXT_clip_control EXT_color_buffer_float EXT_color_buffer_half_float EXT_conservative_depth EXT_depth_clamp EXT_disjoint_timer_query_webgl2 EXT_float_blend EXT_polygon_offset_clamp EXT_texture_compression_bptc EXT_texture_compression_rgtc EXT_texture_filter_anisotropic EXT_texture_mirror_clamp_to_edge NV_shader_noperspective_interpolation OES_draw_buffers_indexed OES_sample_variables OES_shader_multisample_interpolation OES_texture_float_linear OVR_multiview2 WEBGL_clip_cull_distance WEBGL_compressed_texture_astc WEBGL_compressed_texture_etc WEBGL_compressed_texture_etc1 WEBGL_compressed_texture_s3tc WEBGL_compressed_texture_s3tc_srgb WEBGL_debug_renderer_info WEBGL_debug_shaders WEBGL_lose_context WEBGL_multi_draw WEBGL_polygon_mode WEBGL_stencil_texturing GL_EXT_clip_control GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_conservative_depth GL_EXT_depth_clamp GL_EXT_disjoint_timer_query_webgl2 GL_EXT_float_blend GL_EXT_polygon_offset_clamp GL_EXT_texture_compression_bptc GL_EXT_texture_comp\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "ression_rgtc GL_EXT_texture_filter_anisotropic GL_EXT_texture_mirror_clamp_to_edge GL_NV_shader_noperspective_interpolation GL_OES_draw_buffers_indexed GL_OES_sample_variables GL_OES_shader_multisample_interpolation GL_OES_texture_float_linear GL_OVR_multiview2 GL_WEBGL_clip_cull_distance GL_WEBGL_compressed_texture_astc GL_WEBGL_compressed_texture_etc GL_WEBGL_compressed_texture_etc1 GL_WEBGL_compressed_texture_s3tc GL_WEBGL_compressed_texture_s3tc_srgb GL_WEBGL_debug_renderer_info GL_WEBGL_debug_shaders GL_WEBGL_lose_context GL_WEBGL_multi_draw GL_WEBGL_polygon_mode GL_WEBGL_stencil_texturing\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "OPENGL LOG: Creating OpenGL ES 3.0 graphics device ; Context level  <OpenGL ES 3.0> ; Context handle 1\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "Input Manager initialize...\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "[PhysX] Initialized SinglethreadedTaskDispatcher.\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "UnloadTime: 2.700000 ms\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "[OngekiMods] Loaded config: /idbfs/4db51b8678efe6ffe72dde396bba34ac/Ongeki/Mods/mods.json autoPlay=Off\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "[OngekiMods] Runtime initialized; config=/idbfs/4db51b8678efe6ffe72dde396bba34ac/Ongeki/Mods/mods.json\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "[OriginalDerivedShader] Loaded original-derived Android variants: 257 resources=258 aliases=0\n"
+  },
+  {
+   "t": 194.5,
+   "type": "log",
+   "text": "[WebMU3] Mounted /mu3 files=1717 charts=0 db=216\n"
+  },
+  {
+   "t": 194.6,
+   "type": "log",
+   "text": "[WebMU3] Tablet catalogue music=1108 charts=4107 indexedArt=3593\n"
+  },
+  {
+   "t": 194.6,
+   "type": "log",
+   "text": "[WebMU3] Scene 00_Launcher frame=0\n"
+  },
+  {
+   "t": 196.7,
+   "type": "log",
+   "text": "[MU3.Launcher] Loading second scene: 01_Initialize\n"
+  },
+  {
+   "t": 198.8,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 198.8,
+   "type": "log",
+   "text": "MU3/UI/Blur shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 198.8,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 198.8,
+   "type": "log",
+   "text": "MU3/FX/Unlit/FX_Unlit_Screen_1Tex shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 198.8,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 198.8,
+   "type": "log",
+   "text": "Sxc/UI/Shiny shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 198.8,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "TextMeshPro/Mobile/Distance Field shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "Sprites/YUVDither shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "MU3/FX/Unlit/FX_Unlit_Add_1Tex shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "MU3/FX/UI/FX_UI_Jewel_Front shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "MU3/FX/Unlit/FX_Unlit_Rate_1Tex shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "MU3/UI/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "MU3/FX/UI/FX_UI_Adv_130_Drape shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "MU3/FX/Filter/Blur shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[PhysX] Initialized SinglethreadedTaskDispatcher.\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "UnloadTime: 1.000000 ms\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Cabinet HTTP disabled.\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[NetworkConfig] ini=/mu3/mu3.ini useNetwork=False useAllnet=False tls=False server=\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[FrameRate] Framerate locked to 60 (vanilla)\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] targetDirs=37\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "AMManager : Initialize start\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[OriginalDerivedShader] Bound 22 original materials after scene 01_Initialize.\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Scene 01_Initialize frame=2\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "Unloading 5 Unused Serialized files (Serialized files now loaded: 0)\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "Unloading 118 unused Assets to reduce memory usage. Loaded Objects now: 7306.\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "Total: 17.000000 ms (FindLiveObjects: 1.600000 ms CreateObjectMapping: 0.900000 ms MarkObjects: 12.600000 ms  DeleteObjects: 1.900000 ms)\n\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[TouchInputAdapter] mode=ui\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "AMManager :   AMDaemon.Core.IsReady\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "AMManager :   Initialize finished\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "MU3/UI/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[OriginalDerivedShader] Bound runtime material MU3/UI/Default before use MU3Text.defaultMaterial.\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "Backup : SetupRecords\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "Backup : SetupRecords done\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "Backup : status[0] = Valid\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "Backup : status[1] = Valid\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "Backup : status[2] = Valid\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "Backup : status[3] = Valid\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] LoadTask begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load card/Card.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table card count=2205\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load card/Card.xml end count=2567 ms=121\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load music/Music.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table music count=386\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load music/Music.xml end count=1109 ms=80\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load chara/Chara.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table chara count=383\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load chara/Chara.xml end count=472 ms=25\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load story/Story.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table story count=10\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load story/Story.xml end count=10 ms=3\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load chapter/Chapter.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table chapter count=207\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load chapter/Chapter.xml end count=233 ms=44\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load memorychapter/MemoryChapter.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table memorychapter count=6\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load memorychapter/MemoryChapter.xml end count=6 ms=18\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load memorychapterevent/MemoryChapterEvent.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table memorychapterevent count=6\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load memorychapterevent/MemoryChapterEvent.xml end count=6 ms=15\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load memorychapterreward/MemoryChapterReward.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table memorychapterreward count=191\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load memorychapterreward/MemoryChapterReward.xml end count=191 ms=13\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load secretmusiccondition/SecretMusicCondition.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table secretmusiccondition count=3\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load secretmusiccondition/SecretMusicCondition.xml end count=3 ms=8\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load skilldefinition/SkillDefinition.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table skilldefinition count=1408\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load skilldefinition/SkillDefinition.xml end count=1408 ms=89\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load skill/Skill.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table skill count=960\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load skill/Skill.xml end count=960 ms=26\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load reward/Reward.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table reward count=6681\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load reward/Reward.xml end count=7609 ms=167\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load present/Present.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table present count=1033\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load present/Present.xml end count=1033 ms=13\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load event/Event.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table event count=417\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load event/Event.xml end count=786 ms=41\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load chapterevent/ChapterEvent.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table chapterevent count=62\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load chapterevent/ChapterEvent.xml end count=72 ms=11\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load missionevent/MissionEvent.xml begin\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[WebMU3] Verified table missionevent count=37\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load missionevent/MissionEvent.xml end count=48 ms=10\n"
+  },
+  {
+   "t": 198.9,
+   "type": "log",
+   "text": "[DataStudio] load techchallengeevent/TechChallengeEvent.xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table techchallengeevent count=66\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load techchallengeevent/TechChallengeEvent.xml end count=84 ms=10\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load silverjewelevent/SilverJewelEvent.xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load silverjewelevent/SilverJewelEvent.xml end count=5 ms=4\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load dailybonus/DailyBonus.xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table dailybonus count=21\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load dailybonus/DailyBonus.xml end count=28 ms=7\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load trophy/Trophy.xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table trophy count=3337\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load trophy/Trophy.xml end count=3757 ms=106\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load nameplate/NamePlate.xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table nameplate count=299\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load nameplate/NamePlate.xml end count=334 ms=4\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load limitbreak/LimitBreakItem.xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table limitbreak count=264\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load limitbreak/LimitBreakItem.xml end count=296 ms=3\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load profilevoice/ProfileVoice.xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table profilevoice count=170\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load profilevoice/ProfileVoice.xml end count=170 ms=7\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load gacha/Gacha.xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load gacha/Gacha.xml end count=0 ms=3\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load gachaticket/GachaTicket.xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table gachaticket count=6\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load gachaticket/GachaTicket.xml end count=6 ms=2\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load book/Book.xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table book count=1\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load book/Book.xml end count=1 ms=2\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load kaikaitem/KaikaItem.xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table kaikaitem count=1\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load kaikaitem/KaikaItem.xml end count=1 ms=3\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load expupitem/ExpUpItem.xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table expupitem count=8\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load expupitem/ExpUpItem.xml end count=8 ms=3\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load intimateupitem/IntimateUpItem.xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table intimateupitem count=3\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load intimateupitem/IntimateUpItem.xml end count=3 ms=3\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load musicsource/MusicSource.Xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table musicsource count=360\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load musicsource/MusicSource.Xml end count=1044 ms=32\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load version/Version.Xml begin\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table version count=11\n"
+  },
+  {
+   "t": 199.0,
+   "type": "log",
+   "text": "[DataStudio] load version/Version.Xml end count=12 ms=5\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load aimecollab/AimeCollab.xml begin\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table aimecollab count=1\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load aimecollab/AimeCollab.xml end count=1 ms=11\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load costume/Costume.Xml begin\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table costume count=244\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load costume/Costume.Xml end count=244 ms=16\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load systemvoice/SystemVoice.Xml begin\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table systemvoice count=17\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load systemvoice/SystemVoice.Xml end count=17 ms=6\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load medalshop/MedalShop.Xml begin\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table medalshop count=1\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load medalshop/MedalShop.Xml end count=1 ms=8\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load sizukushop/SizukuShop.xml begin\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load sizukushop/SizukuShop.xml end count=1 ms=5\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load game/Game.Xml begin\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table game count=2\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load game/Game.Xml end count=2 ms=7\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load attachment/Attachment.Xml begin\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table attachment count=56\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load attachment/Attachment.Xml end count=56 ms=9\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[DataStudio] load charanode/CharaNode.Xml begin\n"
+  },
+  {
+   "t": 201.0,
+   "type": "log",
+   "text": "[WebMU3] Verified table charanode count=6\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[DataStudio] load charanode/CharaNode.Xml end count=6 ms=4\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[DataStudio] load mapevent/MapEvent.xml begin\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[WebMU3] Verified table mapevent count=18\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[DataStudio] load mapevent/MapEvent.xml end count=19 ms=12\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[DataStudio] LoadTask end. error=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AppMU3] DataStudio loaded. error=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AppMU3] initializeAfterAMDaemonReady begin\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[Operation] initialize\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AppMU3] init AssetBundleDB begin\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "AssetBundleDB: loaded 17508 bundles\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=632 name=co_body_fa path=/mu3/A000/assets/co_body_fa\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=633 name=co_body_ri path=/mu3/A000/assets/co_body_ri\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] path=/mu3/A000/assets/preloadshaders bytes=211269\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=826 name=preloadshaders path=/mu3/A000/assets/preloadshaders\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AppMU3] Loaded original preloadshaders bundle.\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] count=31\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=0 name=MU3/ToonEdge/Clothing Front supported=True passes=2 instance=26280 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=1 name=MU3/Toon/Clothing Front supported=True passes=1 instance=26276 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=2 name=MU3/Toon/Mask/Accessory DoubleSide supported=True passes=1 instance=26306 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=3 name=MU3/Toon/Mask/Clothing Transparent DoubleSide supported=True passes=2 instance=26296 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=4 name=MU3/ToonEdge/Mask/Clothing Front supported=True passes=2 instance=26290 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=5 name=MU3/ToonEdge/Mask/Clothing supported=True passes=2 instance=26330 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=6 name=MU3/ToonEdge/Clothing Decal supported=True passes=2 instance=26278 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=7 name=Legacy Shaders/Bumped Diffuse supported=True passes=6 instance=26318 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=8 name=MU3/Toon/Mask/Clothing DoubleSide supported=True passes=1 instance=26320 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=9 name=MU3/Toon/Clothing DoubleSide supported=True passes=1 instance=26316 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=10 name=MU3/ToonEdge/Skin supported=True passes=2 instance=26304 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=11 name=MU3/Toon/Clothing Transparent supported=True passes=2 instance=26288 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=12 name=MU3/Toon/Skin supported=True passes=1 instance=26310 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=13 name=MU3/Toon/Accessory DoubleSide supported=True passes=1 instance=26284 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=14 name=MU3/ToonEdge/Mask/Clothing Decal supported=True passes=2 instance=26314 globalInstance=832 sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=15 name=MU3/Toon/Mask/Clothing Decal supported=True passes=1 instance=26286 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=16 name=MU3/ToonEdge/Clothing supported=True passes=2 instance=26294 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=17 name=MU3/Toon/Mask/Clothing Front supported=True passes=1 instance=26326 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=18 name=MU3/Toon/Face Decal supported=True passes=1 instance=26328 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=19 name=MU3/Toon/Clothing Transparent DoubleSide supported=True passes=2 instance=26298 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=20 name=MU3/Toon/Clothing Decal supported=True passes=1 instance=26274 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=21 name=MU3/ToonEdge/Mask/Clothing DoubleSide supported=True passes=2 instance=26322 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=22 name=MU3/Toon/Mask/Accessory Transparent DoubleSide supported=True passes=2 instance=26324 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=23 name=MU3/Toon/Accessory Transparent DoubleSide supported=True passes=2 instance=26282 globalInstance=632 sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=24 name=MU3/ToonEdge/Clothing DoubleSide supported=True passes=2 instance=26312 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=25 name=MU3/ToonEdge/Face supported=True passes=3 instance=26332 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=26 name=MU3/Toon/Mask/Clothing Transparent supported=True passes=2 instance=26300 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=27 name=MU3/Toon/Mask/Clothing supported=True passes=1 instance=26302 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=28 name=MU3/Toon/Clothing supported=True passes=1 instance=26272 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=29 name=MU3/ToonEdge/Mask/Hair supported=True passes=2 instance=26292 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[PreloadShaderProbe] index=30 name=MU3/ToonEdge/Hair supported=True passes=2 instance=26308 globalInstance=null sameAsGlobal=False\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AppMU3] init AssetBundleDB end\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AppMU3] init ResourceManager begin\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=641 name=en_001 path=/mu3/A000/assets/en_001\n"
+  },
+  {
+   "t": 201.1,
+   "type": "error",
+   "text": "Could not produce class with ID 90.\nThis could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[OriginalDerivedShader] Bound 2 original materials before asset handoff en_001/en_001.\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=651 name=en_headvolt_00 path=/mu3/A000/assets/en_headvolt_00\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[OriginalDerivedShader] Bound 2 original materials before asset handoff en_HeadVolt_00/en_HeadVolt_00.\n"
+  },
+  {
+   "t": 201.1,
+   "type": "error",
+   "text": "Could not produce class with ID 90.\nThis could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=657 name=en_headvolt_01_00 path=/mu3/A000/assets/en_headvolt_01_00\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=656 name=en_headvolt_01 path=/mu3/A000/assets/en_headvolt_01\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[OriginalDerivedShader] Bound 1 original materials before asset handoff en_HeadVolt_01/en_HeadVolt_01.\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=643 name=en_001_01_body_di path=/mu3/A000/assets/en_001_01_body_di\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=642 name=en_001_01_body_bl path=/mu3/A000/assets/en_001_01_body_bl\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=644 name=en_001_01_face_di path=/mu3/A000/assets/en_001_01_face_di\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=646 name=en_001_02_body_di path=/mu3/A000/assets/en_001_02_body_di\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=645 name=en_001_02_body_bl path=/mu3/A000/assets/en_001_02_body_bl\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=647 name=en_001_02_face_di path=/mu3/A000/assets/en_001_02_face_di\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=649 name=en_001_03_body_di path=/mu3/A000/assets/en_001_03_body_di\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=648 name=en_001_03_body_bl path=/mu3/A000/assets/en_001_03_body_bl\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=650 name=en_001_03_face_di path=/mu3/A000/assets/en_001_03_face_di\n"
+  },
+  {
+   "t": 201.1,
+   "type": "error",
+   "text": "Could not produce class with ID 90.\nThis could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.\n"
+  },
+  {
+   "t": 201.1,
+   "type": "error",
+   "text": "Could not produce class with ID 90.\nThis could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=652 name=en_headvolt_00_00 path=/mu3/A000/assets/en_headvolt_00_00\n"
+  },
+  {
+   "t": 201.1,
+   "type": "log",
+   "text": "[OriginalDerivedShader] Bound 1 original materials before asset handoff en_HeadVolt_00_00/en_HeadVolt_00_00.\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=653 name=en_headvolt_00_01 path=/mu3/A000/assets/en_headvolt_00_01\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[OriginalDerivedShader] Bound 1 original materials before asset handoff en_HeadVolt_00_01/en_HeadVolt_00_01.\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=654 name=en_headvolt_00_02 path=/mu3/A000/assets/en_headvolt_00_02\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[OriginalDerivedShader] Bound 1 original materials before asset handoff en_HeadVolt_00_02/en_HeadVolt_00_02.\n"
+  },
+  {
+   "t": 201.2,
+   "type": "error",
+   "text": "Could not produce class with ID 90.\nThis could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.\n"
+  },
+  {
+   "t": 201.2,
+   "type": "error",
+   "text": "Could not produce class with ID 90.\nThis could be caused by a class being stripped from the build even though it is needed. Try disabling 'Strip Engine Code' in Player Settings.\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=658 name=en_headvolt_01_01 path=/mu3/A000/assets/en_headvolt_01_01\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[OriginalDerivedShader] Bound 1 original materials before asset handoff en_HeadVolt_01_01/en_HeadVolt_01_01.\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AssetBundleLoad] id=659 name=en_headvolt_01_02 path=/mu3/A000/assets/en_headvolt_01_02\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[OriginalDerivedShader] Bound 1 original materials before asset handoff en_HeadVolt_01_02/en_HeadVolt_01_02.\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AppMU3] init ResourceManager end\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AppMU3] init SoundManager begin\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[WebMU3] HTTP audio files=3859 wav=False\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[CriStub] cue map acb=MU3 originalIds=0 decodedNames=0\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[CriStub] loaded original cue manifest acb=MU3 cues=471\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[CriStub] loaded decoded audio acb=/mu3/Sound/MU3.acb dir=/mu3/Sound/MU3 cues=471\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[OngekiAudio] sampleRate=44100 dspBuffer=1024x2 realVoices=64 virtualVoices=512 managedPlayers=64\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AppMU3] init SoundManager end\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AppMU3] init DataManager begin\n"
+  },
+  {
+   "t": 201.2,
+   "type": "error",
+   "text": "MusicGroupが存在しない：無敵的ハヒネスSOS団5人VER | 1文字目：無\n"
+  },
+  {
+   "t": 201.2,
+   "type": "error",
+   "text": "MusicGroupが存在しない：私タチハ花ニナル | 1文字目：私\n"
+  },
+  {
+   "t": 201.2,
+   "type": "error",
+   "text": "MusicGroupが存在しない：涌遊スマイルハワ | 1文字目：涌\n"
+  },
+  {
+   "t": 201.2,
+   "type": "error",
+   "text": "MusicGroupが存在しない：熱異常 | 1文字目：熱\n"
+  },
+  {
+   "t": 201.2,
+   "type": "error",
+   "text": "MusicGroupが存在しない：飛翔戦イノ空ヘRYUREMIXFT佐伯伊織 | 1文字目：飛\n"
+  },
+  {
+   "t": 201.2,
+   "type": "error",
+   "text": "MusicGroupが存在しない：零號車輛 | 1文字目：零\n"
+  },
+  {
+   "t": 201.2,
+   "type": "error",
+   "text": "MusicGroupが存在しない：忘レモノセンタニマタネ | 1文字目：忘\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ music0945 で MU3.Data.ChapterData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ music0946 で MU3.Data.ChapterData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ music0947 で MU3.Data.ChapterData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter001001 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter001001 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter001003 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter001005 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter001007 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter003001 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter003001 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter003001 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter003001 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter003001 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter003085 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter003099 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter003099 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter099011 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter099011 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter099011 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapter099011 で MU3.Data.MusicData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ present003172 で MU3.Data.RewardData_DS 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ chapterevent060901 で MU3.Data.ChapterData 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ missionevent05010 で MU3.Data.RewardData_DS 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "warning",
+   "text": "DataStudio: データ missionevent05017 で MU3.Data.RewardData_DS 型を参照する StringIDに無効な値が設定されています。\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[ChartHeaders] present=4107 slots=5545 elapsedMs=339\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AppMU3] init DataManager end\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AppMU3] init UserManager begin\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AppMU3] init UserManager end\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AppMU3] init ItemManager begin\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AppMU3] init ItemManager end\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AppMU3] init SystemUI begin\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[OriginalDerivedShader] Bound runtime material MU3/UI/Default before use MU3UIMaterial.defaultMaterial.\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AppMU3] init SystemUI end\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AppMU3] initializeAfterAMDaemonReady end. systemUI=True\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[AppMU3] setNextState LoadScene\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "Scenes/10_Root をロードします\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[MU3.SceneLoader] Loading scene: Scenes/10_Root\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[PhysX] Initialized SinglethreadedTaskDispatcher.\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "UnloadTime: 6.300000 ms\n"
+  },
+  {
+   "t": 201.2,
+   "type": "log",
+   "text": "[WebMU3] Scene 10_Root frame=38\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "[MU3.SceneLoader] Scene loaded: Scenes/10_Root\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "[MU3.SceneLoader] Loading scene: 11_PowerOnTest\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "Unloading 4 Unused Serialized files (Serialized files now loaded: 21)\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "[JvsAnalog] invalid backup lever range min=32768 max=32768; using full touch range\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "Unloading 44 unused Assets to reduce memory usage. Loaded Objects now: 8842.\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "Total: 108.200000 ms (FindLiveObjects: 1.900000 ms CreateObjectMapping: 1.100000 ms MarkObjects: 100.700000 ms  DeleteObjects: 4.500000 ms)\n\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "MU3/UI/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "[PhysX] Initialized SinglethreadedTaskDispatcher.\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "UnloadTime: 2.800000 ms\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "[WebMU3] Scene 11_PowerOnTest frame=43\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "[MU3.SceneLoader] Scene loaded: 11_PowerOnTest\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "Unloading 3 Unused Serialized files (Serialized files now loaded: 21)\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 9021.\n"
+  },
+  {
+   "t": 201.4,
+   "type": "log",
+   "text": "Total: 85.700000 ms (FindLiveObjects: 2.800000 ms CreateObjectMapping: 0.500000 ms MarkObjects: 82.100000 ms  DeleteObjects: 0.300000 ms)\n\n"
+  },
+  {
+   "t": 203.4,
+   "type": "log",
+   "text": "[MU3.SceneLoader] Loading scene: 12_Initialize\n"
+  },
+  {
+   "t": 203.4,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 203.4,
+   "type": "log",
+   "text": "MU3/UI/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 203.4,
+   "type": "log",
+   "text": "[PhysX] Initialized SinglethreadedTaskDispatcher.\n"
+  },
+  {
+   "t": 203.4,
+   "type": "log",
+   "text": "UnloadTime: 4.000000 ms\n"
+  },
+  {
+   "t": 203.4,
+   "type": "log",
+   "text": "[WebMU3] Scene 12_Initialize frame=67\n"
+  },
+  {
+   "t": 203.4,
+   "type": "log",
+   "text": "[MU3.SceneLoader] Scene loaded: 12_Initialize\n"
+  },
+  {
+   "t": 203.4,
+   "type": "log",
+   "text": "Unloading 3 Unused Serialized files (Serialized files now loaded: 21)\n"
+  },
+  {
+   "t": 203.4,
+   "type": "log",
+   "text": "Unloading 3 unused Assets to reduce memory usage. Loaded Objects now: 9021.\n"
+  },
+  {
+   "t": 203.4,
+   "type": "log",
+   "text": "Total: 119.800000 ms (FindLiveObjects: 1.200000 ms CreateObjectMapping: 1.300000 ms MarkObjects: 116.400000 ms  DeleteObjects: 0.900000 ms)\n\n"
+  },
+  {
+   "t": 203.4,
+   "type": "log",
+   "text": "[QRReader] Android stub active; QR camera hardware is bypassed.\n"
+  },
+  {
+   "t": 203.4,
+   "type": "log",
+   "text": "[AppMU3] state=Run\n"
+  },
+  {
+   "t": 205.4,
+   "type": "log",
+   "text": "[RootScript] MU3.Sequence.Root:Initialize[29]\nMU3.Sequence.Initialize:Warning[1]\n"
+  },
+  {
+   "t": 205.4,
+   "type": "log",
+   "text": "[MU3.SceneLoader] Loading scene: 20_Advertise\n"
+  },
+  {
+   "t": 205.4,
+   "type": "log",
+   "text": "ERROR: Shader "
+  },
+  {
+   "t": 205.4,
+   "type": "log",
+   "text": "MU3/UI/Default shader is not supported on this GPU (none of subshaders/fallbacks are suitable)\n"
+  },
+  {
+   "t": 205.4,
+   "type": "log",
+   "text": "[PhysX] Initialized SinglethreadedTaskDispatcher.\n"
+  },
+  {
+   "t": 205.4,
+   "type": "log",
+   "text": "UnloadTime: 4.800000 ms\n"
+  },
+  {
+   "t": 205.4,
+   "type": "log",
+   "text": "[WebMU3] Scene 20_Advertise frame=99\n"
+  },
+  {
+   "t": 205.4,
+   "type": "log",
+   "text": "[MU3.SceneLoader] Scene loaded: 20_Advertise\n"
+  },
+  {
+   "t": 205.4,
+   "type": "log",
+   "text": "Unloading 4 Unused Serialized files (Serialized files now loaded: 21)\n"
+  },
+  {
+   "t": 205.4,
+   "type": "log",
+   "text": "Unloading 4 unused Assets to reduce memory usage. Loaded Objects now: 9681.\n"
+  },
+  {
+   "t": 205.4,
+   "type": "log",
+   "text": "Total: 110.200000 ms (FindLiveObjects: 2.300000 ms CreateObjectMapping: 2.100000 ms MarkObjects: 105.600000 ms  DeleteObjects: 0.200000 ms)\n\n"
+  },
+  {
+   "t": 207.5,
+   "type": "log",
+   "text": "[RootScript] MU3.Sequence.Root:Game[37]\nMU3.Sequence.Game:Advertise[37]\nMU3.Sequence.Advertise:SegaLogo[32]\n"
+  },
+  {
+   "t": 209.5,
+   "type": "log",
+   "text": "[AppMU3] state=Run\n"
+  },
+  {
+   "t": 211.5,
+   "type": "log",
+   "text": "[RootScript] MU3.Sequence.Root:Game[79]\nMU3.Sequence.Game:Advertise[79]\nMU3.Sequence.Advertise:SegaLogo[74]\n"
+  }
+ ],
+ "exceptions": [],
+ "failed": [
+  {
+   "t": 24.0,
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_ABORTED",
+   "canceled": true
+  },
+  {
+   "t": 82.2,
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_ABORTED",
+   "canceled": true
+  },
+  {
+   "t": 82.2,
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_ABORTED",
+   "canceled": true
+  },
+  {
+   "t": 82.2,
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_ABORTED",
+   "canceled": true
+  },
+  {
+   "t": 82.2,
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_ABORTED",
+   "canceled": true
+  },
+  {
+   "t": 128.3,
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_ABORTED",
+   "canceled": true
+  },
+  {
+   "t": 128.3,
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_ABORTED",
+   "canceled": true
+  },
+  {
+   "t": 128.3,
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_ABORTED",
+   "canceled": true
+  },
+  {
+   "t": 132.3,
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_ABORTED",
+   "canceled": true
+  },
+  {
+   "t": 170.3,
+   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_FAILED",
+   "canceled": false
+  },
+  {
+   "t": 170.3,
+   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_FAILED",
+   "canceled": false
+  },
+  {
+   "t": 170.3,
+   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_FAILED",
+   "canceled": false
+  },
+  {
+   "t": 170.3,
+   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_FAILED",
+   "canceled": false
+  },
+  {
+   "t": 170.3,
+   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_FAILED",
+   "canceled": false
+  },
+  {
+   "t": 170.3,
+   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "error": "net::ERR_FAILED",
+   "canceled": false
+  }
+ ],
+ "bad": [],
+ "requests": [
+  {
+   "url": "https://ytpdre.github.io/ogk-p-a-g-e-s/",
+   "type": "Document",
+   "t": 1.0,
+   "status": 200,
+   "mime": "text/html",
+   "bytes": 6854
+  },
+  {
+   "url": "https://ytpdre.github.io/ogk-p-a-g-e-s/entry.mjs?v=1f7fb55462098940cc67d59b",
+   "type": "Script",
+   "t": 12.0,
+   "status": 200,
+   "mime": "text/javascript",
+   "bytes": 6858
+  },
+  {
+   "url": "https://ytpdre.github.io/ogk-p-a-g-e-s/player-assets.mjs?v=42da13edb8b0bbd82838db56",
+   "type": "Script",
+   "t": 12.0,
+   "status": 200,
+   "mime": "text/javascript",
+   "bytes": 12581
+  },
+  {
+   "url": "https://ytpdre.github.io/ogk-p-a-g-e-s/web.mjs?v=149b6ede38691c943a485547",
+   "type": "Script",
+   "t": 12.0,
+   "status": 200,
+   "mime": "text/javascript",
+   "bytes": 7355
+  },
+  {
+   "url": "https://ytpdre.github.io/ogk-p-a-g-e-s/Build/parts/entry-bd5cf158e4913c9a8018d8db.webp",
+   "type": "Image",
+   "t": 12.0,
+   "status": 200,
+   "mime": "image/webp",
+   "bytes": 202049
+  },
+  {
+   "url": "https://ytpdre.github.io/ogk-p-a-g-e-s/Build/parts/entry-a64aa155e7bc9e24559d0077.png",
+   "type": "Image",
+   "t": 12.0,
+   "status": 200,
+   "mime": "image/png",
+   "bytes": 226688
+  },
+  {
+   "url": "https://ytpdre.github.io/ogk-p-a-g-e-s/Build/parts/entry-d42bcac751916808049dd29f.webp",
+   "type": "Image",
+   "t": 12.0,
+   "status": 200,
+   "mime": "image/webp",
+   "bytes": 46102
+  },
+  {
+   "url": "https://ytpdre.github.io/ogk-p-a-g-e-s/Build/player.loader.js?v=8e5e44b2fb9658e0d328e9d8",
+   "type": "Script",
+   "t": 12.0,
+   "status": 200,
+   "mime": "application/javascript",
+   "bytes": 5521
+  },
+  {
+   "url": "https://ytpdre.github.io/ogk-p-a-g-e-s/Build/player.framework.js?v=c7463234582ece1bd0c85f81",
+   "type": "Script",
+   "t": 12.0,
+   "status": 200,
+   "mime": "application/javascript",
+   "bytes": 88975
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/gh/ytpdre/ogk-p-a-g-e-s@main/asset-index.json",
+   "type": "Fetch",
+   "t": 14.0,
+   "status": 200,
+   "mime": "application/json",
+   "bytes": 149860
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 16.0,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 24.0,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4199246
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 38.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4199988
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 38.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4199471
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 38.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4199451
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 38.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4199428
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 38.2,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 38.2,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 38.2,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 38.2,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://ytpdre.github.io/ogk-p-a-g-e-s/art/bell.png?v=0477ac7ae9f0c7eb3d4f3d89",
+   "type": "Other",
+   "t": 48.2,
+   "status": 200,
+   "mime": "image/png",
+   "bytes": 38905
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 56.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4199641
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 64.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4196919
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 66.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195595
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 72.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195591
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 72.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195625
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 78.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195595
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 80.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195653
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 82.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195634
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 82.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195626
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 82.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195633
+  },
+  {
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 82.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195660
+  },
+  {
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 82.2,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4200125
+  },
+  {
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 82.2,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 84.2,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 84.2,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 86.2,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 128.3,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4199700
+  },
+  {
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 128.3,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4199497
+  },
+  {
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 128.3,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4199571
+  },
+  {
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 132.3,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4200062
+  },
+  {
+   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 166.3
+  },
+  {
+   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 166.3
+  },
+  {
+   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 166.3
+  },
+  {
+   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 170.3
+  },
+  {
+   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 170.3
+  },
+  {
+   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 170.3
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 170.3,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4196064
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 170.3,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4196025
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 170.3,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4196033
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 176.3,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195488
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 176.3,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195457
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 178.4,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195459
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 180.4,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195439
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 180.4,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195451
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 180.4,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4195460
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 182.4,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4196058
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 182.4,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4196937
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 186.4,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4196971
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 186.4,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4198371
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 188.4,
+   "status": 206,
+   "mime": "application/octet-stream",
+   "bytes": 4197973
+  },
+  {
+   "url": "blob:https://ytpdre.github.io/3e38d341-af51-42fd-9a80-c1c42dc8423f",
+   "type": "Fetch",
+   "t": 194.5,
+   "status": 200,
+   "mime": "application/octet-stream",
+   "bytes": 0
+  },
+  {
+   "url": "blob:https://ytpdre.github.io/069037a8-961f-4a37-b195-f26d493baccc",
+   "type": "Fetch",
+   "t": 194.5,
+   "status": 200,
+   "mime": "application/wasm",
+   "bytes": 0
+  },
+  {
+   "url": "https://ytpdre.github.io/ogk-p-a-g-e-s/Build/parts/entry-9c307dc7f30b79928f9f30b8.webp",
+   "type": "Image",
+   "t": 194.7,
+   "status": 200,
+   "mime": "image/webp",
+   "bytes": 229134
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-3.bin",
+   "type": "Fetch",
+   "t": 205.4,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "type": "Fetch",
+   "t": 205.4,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-2.bin",
+   "type": "Fetch",
+   "t": 205.4,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-3.bin",
+   "type": "Fetch",
+   "t": 205.4,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-2.bin",
+   "type": "Fetch",
+   "t": 205.4,
+   "status": 206,
+   "mime": "application/octet-stream"
+  },
+  {
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-3.bin",
+   "type": "Fetch",
+   "t": 205.4,
+   "status": 206,
+   "mime": "application/octet-stream"
+  }
+ ],
+ "request_count": 70
+}
