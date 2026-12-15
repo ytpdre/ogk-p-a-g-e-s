@@ -752,11 +752,23 @@ const __OGK = (() => {
   const RE = /^(?:bundle|chart|clip|stage|sound|cards)\/|^Build\/(?:parts|player)\.?/;
   let indexPromise = null;
   function index() {
-    if (!indexPromise) {
-      indexPromise = orig(new URL('asset-index.json', location.href).href, { cache: 'force-cache' }).then(r => r.ok ? r.json() : null)
-        .catch(() => null)
-        .then(v => { if (!v) indexPromise = null; return v; });
-    }
+    if (indexPromise) return indexPromise;
+    indexPromise = (async () => {
+      for (let i = 0; i < 4; i++) {
+        try {
+          const u = new URL('asset-index.json', location.href);
+          if (i) u.searchParams.set('r', String(i) + Date.now());
+          const r = await orig(u.href, { cache: i ? 'reload' : 'force-cache' });
+          if (r.ok) {
+            const v = await r.json();
+            if (v && v.files && v.shards) return v;
+          }
+        } catch (e) {}
+        await new Promise(res => setTimeout(res, 500 * (i + 1)));
+      }
+      indexPromise = null;
+      return null;
+    })();
     return indexPromise;
   }
   async function slice(shard, start, end, signal) {
