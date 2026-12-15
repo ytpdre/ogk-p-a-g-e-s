@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <title>ONGEKI WEB · 音击 Re:Fresh</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="referrer" content="strict-origin">
+  <meta name="ogk-mirror" content="offline-shard">
+
+  <meta name="ong-catalogue" data-base="/" content="Build/parts/catalogue-fc26c38ef5941d35eeed2f28|771255|fc26c38ef5941d35eeed2f280594f9149f14138103052d150e16921a3880b097|1898866|0356c0dd33ddfa2149481715b136172e04b6207c04dc6613a905274eccbda96f">
+  <link rel="icon" href="art/bell.png?v=0477ac7ae9f0c7eb3d4f3d89">
+  <style>:root{--ink:#142d57;--blue:#1168cf;--yellow:#ffe234;--latin:Bahnschrift,"Arial Black",sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+#choice[aria-busy=true] #hint{font-size:0}
+#choice[aria-busy=true] #hint::before{content:"正在连接游戏入口…";font-size:14px}
+body{margin:0;font:700 16px "Microsoft YaHei UI","PingFang SC",sans-serif;color:var(--ink);background:#07152f}
+button,input{color:inherit;font:inherit;min-width:0;border:0;background:none}
+button{cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:3px solid #1676f4;outline-offset:5px}
+svg{flex:none;width:1.45em;height:1.45em;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+#gate{position:relative;isolation:isolate;display:flex;align-items:center;min-height:max(550px,100dvh);overflow:hidden;background:linear-gradient(106deg,#f7fdff 4%,#f4fbffeb 35%,#edfcff33 80%),url(/Build/parts/entry-d42bcac751916808049dd29f.webp) center 32% /cover}
+#gate:before,#gate:after{content:"";position:absolute;inset:0;z-index:-2}
+#gate:before{background:radial-gradient(#53bee96b 1px,transparent 1.4px) 0 0/8px 8px;mask-image:linear-gradient(120deg,#000,transparent 38%,transparent 80%,#000)}
+#gate:after{background:linear-gradient(118deg,#00b5eb45 6%,#fff 6% 6.5%,transparent 6.5% 8%,#70ccf14d 8% 8.3%,transparent 8.3% 55%,#fff 55% 55.4%,transparent 55.4% 56%,#09c1eb29 56% 76%,#fff5 76% 77%,#ffe33acc 77% 81%,transparent 81%)}
+.circle{z-index:-1;position:absolute;right:-3vw;top:10vh;width:54vw;aspect-ratio:1;border:4px solid #fff9;border-radius:50%;box-shadow:0 0 0 2vw #ffffff52,0 0 0 2.15vw #fff9}
+.circle:before{content:"";position:absolute;inset:4%;border:3px dashed #fff9;border-radius:50%}
+.trio{position:absolute;z-index:-1;bottom:0;right:-5vw;width:min(66vw,115vh);min-width:53vw;filter:drop-shadow(5px 2px 0 white) drop-shadow(-4px -3px 0 white) drop-shadow(15px 21px 1px #008dcc38)}
+.entry{margin:3vh 0 6vh 9vw;width:min(32vw,54vh);min-width:355px}
+.logo{display:block;width:98%;margin:0 auto min(5.2vh,3vw);filter:drop-shadow(0 4px 1px #ffffffdb)}
+.heading,.box,#aime,#reveal{display:flex;align-items:center}
+.heading{gap:14px;margin-bottom:1.65em}
+h1{font-size:clamp(24px,2vw,43px);white-space:nowrap;margin:0;letter-spacing:.1em}
+i{font:900 italic clamp(13px,1.05vw,25px) var(--latin);color:#2186ce;letter-spacing:.1em}
+.heading:after{content:"";width:2.1em;height:1.1em;transform:skewX(-20deg);background:repeating-linear-gradient(90deg,#00bce8 0 17%,transparent 17% 27%)}
+.box{background:#fff;box-shadow:0 3px 0 #c0e2fa;border:2px solid #9bc8e8;border-radius:14px;height:clamp(55px,5vw,88px);padding:0 4%;gap:3%;font-size:clamp(15px,1.3vw,24px)}
+.box>svg{color:var(--blue)}
+.box:focus-within{border-color:var(--blue)}
+#returning{font-size:clamp(14px,1.22vw,21px);border-color:#49bcb2}
+#returning>svg{color:#087a70}
+#forget{color:#1456a4;margin-left:auto;font-size:.94em;min-height:44px;text-decoration:underline;text-underline-offset:.19em}
+#forget:disabled{opacity:.55;cursor:wait}
+input{outline:none;flex:1;letter-spacing:.065em;line-height:2.5}
+input::placeholder{color:#8093af;font-weight:500;letter-spacing:.015em}
+#reveal{color:#607b9e;padding:6px}
+#reveal[aria-pressed=true] .slash{display:none}
+p{font-size:clamp(13px,1.06vw,22px);line-height:1.6;color:#536888;margin:1.1em 0 1.75em;font-weight:500}
+p.error{color:#c42344;font-weight:700}
+#aime,#guest,#retry{width:100%;height:clamp(52px,4.55vw,85px);border:3px solid var(--ink);font-size:clamp(17px,1.54vw,28px);font-weight:900;letter-spacing:.06em;border-radius:14px;box-shadow:0 5px 0 var(--ink);transition:translate .15s}
+#aime{justify-content:center;background:linear-gradient(121deg,transparent 0 9%,#fff7 9% 10%,transparent 10% 12%,#fff7 12% 16%,transparent 16% 84%,#ffba126e 84%),var(--yellow);position:relative}
+#aime svg{position:absolute;right:5%;stroke-width:3}
+#aime:disabled{cursor:default;background:#dbe9f5;color:#738ca7;border-color:#b5cbe0;box-shadow:0 4px 0 #a9c4d9}
+#guest,#retry{background:#fff;color:var(--blue);border-color:#1975cf;box-shadow:0 5px 0 #155ba5;margin-top:1.1em}
+#guest:not(:disabled):hover,#aime:not(:disabled):hover,#retry:hover{translate:0 -2px;filter:brightness(1.045)}
+progress{display:block;accent-color:var(--blue);width:100%;height:18px}
+#player{display:flex;justify-content:center;align-items:center;height:100dvh;background:linear-gradient(#02143288,#011128cc),url(/Build/parts/entry-9c307dc7f30b79928f9f30b8.webp) center/cover;color:white;position:relative}
+#exit-help,#practice{position:absolute;pointer-events:none;left:3.2vw;top:max(16px,4vh);color:#fff2ad;background:#081d38ee;border:1px solid #ffcf55;border-radius:7px;font-size:clamp(12px,1.05vw,18px);line-height:1.35;padding:.58em .92em;font-weight:700;box-shadow:0 3px 12px #04173855}
+#exit-help{top:17%;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:clamp(12px,min(3.2vw,2.15vh),20px)}
+#practice.finished{top:16%;left:50%;transform:translateX(-50%);color:#fff;background:#092343f5;border-bottom:3px solid #ffe253;white-space:nowrap;font-size:clamp(15px,1.4vw,24px)}
+@media(max-aspect-ratio:6/5),(max-width:800px){#practice:not(.finished){left:50%;transform:translateX(-50%);top:6.1%;font-size:clamp(10px,2.8vw,14px);white-space:nowrap;padding:.34em .66em}}
+#song-load{position:absolute;bottom:11%;display:flex;align-items:center;gap:1em;max-width:92vw;padding:.75em 1.2em;background:#071c3bee;border:1px solid #86c7ff;border-radius:12px;box-shadow:0 4px 20px #02143260}
+#song-retry{background:var(--yellow);color:var(--ink);padding:.45em .85em;white-space:nowrap;border-radius:6px}
+#enroll{width:min(90vw,410px);padding:clamp(18px,5vw,28px);border:2px solid #92c8ef;border-radius:18px;color:var(--ink);box-shadow:0 12px 44px #0013324a}
+#enroll::backdrop{background:#061e43a6}
+#enroll h2{font-size:clamp(18px,4.8vw,22px);margin:0;line-height:1.45}
+#enroll p{font-size:15px;line-height:1.7;margin:1em 0 1.45em;color:#395576}
+#enroll div{display:grid;grid-template-columns:1fr 1.3fr;gap:15px}
+#enroll button{min-height:46px;border:2px solid var(--ink);border-radius:11px;box-shadow:0 3px var(--ink)}
+#accept-enroll{background:var(--yellow)}
+#machine{display:grid;gap:clamp(10px,1.5vh,18px);margin-bottom:clamp(10px,1.5vh,18px)}
+#machine .box{display:grid;grid-template-columns:6em minmax(0,1fr);position:relative;gap:.75em}
+#machine .box span{font-size:.94em;color:#23527e;border-right:1px solid #c7dfef;line-height:1.45;white-space:nowrap}
+#machine input{letter-spacing:.02em}
+#machine select{appearance:none;cursor:pointer;background:none;outline:none;border:none;color:var(--blue);font:inherit;min-width:0;width:100%;height:100%;padding:0 2em 0 2px}
+#machine svg{position:absolute;right:5%;pointer-events:none}
+#machine .server{cursor:pointer;background:linear-gradient(105deg,#eefaff,#fff 90%);border-color:#73b5ed}
+#machine .server:focus-within{border-color:var(--blue)}
+.online .box{height:clamp(50px,4.2vw,74px)}
+.online #hint{color:#324f75;margin:1em 0 1.35em;min-height:3.2em}
+.online #hint.error{color:#ae1738}
+.online #hint:empty{display:none}
+@media(orientation:landscape) and (max-height:900px){
+  .online .entry{margin-block:2.5vh 4vh}
+  .online .logo{width:min(74%,36vh);margin-bottom:2vh}
+  .online .heading{margin-bottom:.85em}
+  .online #hint{margin:.75em 0 1em}
+}
+canvas{height:min(100dvh,177.7778vw);width:min(56.25dvh,100vw);background:#000;outline:none;box-shadow:0 0 60px #001129;touch-action:none}
+aside{position:absolute;right:3.2vw;font-size:clamp(13px,1.1vw,22px);display:grid;gap:1.15em;align-items:center;bottom:5vh;color:#def2ff}
+aside b{color:var(--yellow);margin-bottom:.3em}
+#guest-keys{display:grid;gap:1em;padding-bottom:1.15em;border-bottom:1px solid #a8d2ff60}
+#guide{margin:0;color:var(--ink)}
+.keys{display:grid;gap:.6em;line-height:1.5;border-top:1px solid #a8d2ff60;padding-top:1.15em}
+.keys kbd{display:inline-block;min-width:1.58em;text-align:center}
+.keys div:nth-child(2) kbd:first-child,.keys div:nth-child(3) kbd:last-child{color:var(--yellow)}
+aside button,kbd{font:inherit;border:1px solid #85bbe0;border-radius:.32em;padding:.1em .45em;background:#0a305aab}
+aside button{padding:.5em}
+.menu-keys{display:grid;gap:.5em}
+.menu-keys button{color:white;display:flex;align-items:center;gap:.65em;touch-action:none;user-select:none;-webkit-touch-callout:none;min-height:2.65em;padding:.4em .6em;font-weight:700}
+.menu-keys kbd{background:#ffffff25;color:inherit;border-color:currentColor;text-align:center;min-width:1.85em}
+#menu-left{border-color:#ffacb4;background:linear-gradient(110deg,#b7223f,#891b39)}
+#menu-right{color:#392601;background:linear-gradient(110deg,#ffe780,#ffca27);border-color:#fff1a3}
+.menu-keys button.down{transform:translateY(1px);filter:brightness(.78);box-shadow:inset 0 2px 5px #20203d75}
+.menu-keys button:disabled{opacity:.48;cursor:default}
+#mod{display:flex;gap:.65em;align-items:center;justify-content:center;color:white;border-color:#80e7ff}
+#mod[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+#mod[aria-pressed=true] kbd{border-color:var(--ink);background:none}
+#mod:disabled{opacity:.5;cursor:default}
+aside button:enabled:hover{box-shadow:0 0 0 2px #dbfaff}
+@media(max-height:750px){aside{gap:.65em;bottom:3vh}#guest-keys{gap:.55em;padding-bottom:.7em}.keys{gap:.4em;padding-top:.75em}}
+@media(max-height:620px){aside{gap:.42em;bottom:2vh}#guest-keys{gap:.32em}.menu-keys button{min-height:2.25em}}
+@media(max-height:510px){aside{gap:.34em}.menu-keys{gap:.28em}.keys{gap:.25em;padding-top:.4em}.keys>span:first-child{display:none}}
+@media(max-aspect-ratio:1/1),(max-width:720px),(max-height:420px){aside{display:none}}
+@media(max-height:575px){#guest-keys{display:none}}
+@media(max-width:950px) and (orientation:landscape){.entry{min-width:300px;margin-left:6vw}.trio{width:60vw}.heading{margin-bottom:.85em}.logo{width:70%}}
+@media(orientation:portrait),(max-width:635px){
+  #gate{min-height:max(690px,100dvh);align-items:flex-end;justify-content:center}
+  .entry{width:100%;margin:0;background:linear-gradient(transparent,#f2fbff 12%);padding:7.5vh 7vw max(5vh,30px);min-width:0}
+  .logo{position:absolute;top:1.4vh;width:min(62vw,28vh);left:50%;transform:translateX(-50%)}
+  .entry section{margin:auto;max-width:520px}
+  .trio{top:max(55px,7vh);right:50%;transform:translateX(50%);width:min(117vw,74vh);min-width:390px}
+  .circle{right:12vw;width:74vw}
+  .heading{margin-bottom:1em}
+  p{margin:1.05em 0 1.3em}
+}
+
+#tips-key{position:absolute;top:3%;max-width:92vw;background:#052853ed;border:1px solid #92d9ff;border-radius:10px;padding:.6em 1em;font-size:clamp(14px,1.2vw,20px);color:white}
+#tips-key kbd{color:var(--yellow)}
+@media(prefers-reduced-motion:reduce){button,#aime,#guest,#retry{transition:none}}
+
+@media(orientation:portrait),(max-width:635px){
+  .online #gate{min-height:max(610px,100dvh)}
+  .online .entry{padding-top:6vh;padding-bottom:max(3.8vh,24px)}
+  .online .heading{margin-bottom:.78em}
+  .online #hint{margin:.85em 0 1em}
+  #machine input,#machine select{font-size:16px}
+  .box input{font-size:16px}
+}
+</style>
+  <link rel="modulepreload" href="entry.mjs?v=1f7fb55462098940cc67d59b">
+  <link rel="modulepreload" href="player-assets.mjs?v=42da13edb8b0bbd82838db56">
+  <script type="module" src="web.mjs?v=149b6ede38691c943a485547"></script>
+</head>
+<body class="online">
+  <main id="gate">
+    <div class="circle"></div><img class="trio" src="./Build/parts/entry-bd5cf158e4913c9a8018d8db.webp" alt="">
+    <div class="entry">
+      <img class="logo" src="./Build/parts/entry-a64aa155e7bc9e24559d0077.png" alt="オンゲキ Re:Fresh">
+      <section id="choice" inert aria-busy="true">
+        <div class="heading"><h1>玩家登录</h1><i>PLAYER ENTRY</i></div>
+        <form autocomplete="off" id="login">
+          <div class="box" id="returning" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>
+            <span>已安全登出</span>
+            <button type="button" id="forget">忘记并换卡</button>
+          </div>
+          <div id="machine">
+            <label class="box server">
+              <span>服务器</span>
+              <select id="server" aria-label="服务器" autocomplete="off">
+                <option value="aqua" selected>Aqua</option>
+                <option value="rinnet">RinNet</option>
+                <option value="munet">MuNet</option>
+              </select>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </label>
+            <label class="box">
+              <span>机台序列号</span>
+              <input id="serial" type="password" maxlength="16" aria-label="机台序列号" placeholder="4 位-11 位" autocapitalize="characters" autocomplete="off" spellcheck="false">
+            </label>
+          </div>
+          <div class="box" id="manual">
+            <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 10h20M6 15h4"/></svg>
+            <input id="access" type="password" aria-label="AIME 卡号" inputmode="numeric" maxlength="29" placeholder="输入 20 位 AIME 卡号" autocomplete="off" required spellcheck="false">
+            <button type="button" id="reveal" title="显示卡号" aria-label="显示卡号" aria-pressed="false">
+              <svg viewBox="0 0 24 24"><path d="M2 12Q12-3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="slash" d="M4 3L20 21"/></svg>
+            </button>
+          </div>
+          <p id="hint" role="status">登出后可再次登录。刷新或关闭页面会清空凭证。</p>
+          <button type="submit" id="aime" disabled><span>AIME 登录</span> <svg viewBox="0 0 24 24"><path d="m4 5 7 7-7 7M13 5l7 7-7 7"/></svg></button>
+        </form>
+        <button id="guest" type="button" disabled>游客进入</button>
+      </section>
+      <section id="loading" hidden>
+        <div class="heading"><h1 id="status">正在启动</h1><i id="percent"></i></div>
+        <progress max="1" value="0"></progress>
+        <p id="detail" role="status"></p>
+        <p id="guide" hidden>游客模式下会显示离线提示。标题画面按 G 开始，按 H 确认游客和档案。选择 GP 时，先按 F 左移一格，再按 H 确认。</p>
+        <button id="retry" hidden>返回登录</button>
+      </section>
+    </div>
+  </main>
+  <dialog id="enroll" aria-labelledby="enroll-title" aria-describedby="enroll-note">
+    <h2 id="enroll-title">在 RinNet 登记这张 AIME 卡？</h2>
+    <p id="enroll-note">RinNet 没有这张卡的记录。登记后，RinNet 会永久保存卡片记录，你可以进入音击设置昵称。请确认这是你自己的卡。</p>
+    <div>
+      <button id="cancel-enroll" type="button" autofocus>取消</button>
+      <button id="accept-enroll" type="button">确认登记</button>
+    </div>
+  </dialog>
+  <div id="player" hidden>
+    <canvas id="unity" width="540" height="960" tabindex="0" aria-label="音击 Unity 游戏，演奏时横向移动鼠标控制角色，触屏可在画面中下部横拖"></canvas>
+    <output id="practice" role="status" hidden></output>
+    <output id="exit-help" role="status" hidden></output>
+    <div id="song-load" role="status" hidden>
+      <span></span><button id="song-retry" type="button" hidden>重试</button>
+    </div>
+    <button id="tips-key" type="button" hidden>关闭提示　<kbd>H</kbd></button>
+    <aside>
+      <b id="mode" role="status"></b>
+      <div id="guest-keys" hidden>
+        <span><kbd>G</kbd> 标题页开始</span>
+        <span><kbd>H</kbd> 确认游客</span>
+        <span><kbd>F</kbd> → <kbd>H</kbd> 选 GP</span>
+      </div>
+      <span><kbd>F</kbd> <kbd>G</kbd> 选择</span>
+      <span><kbd>H</kbd> 确认</span>
+      <span><kbd>D</kbd> 返回</span>
+      <div class="menu-keys" role="group" aria-label="选曲菜单">
+        <button id="menu-left" type="button" aria-keyshortcuts="Q" title="选曲时长按 Q 结束游戏"><kbd>Q</kbd> 长按登出</button>
+        <button id="menu-right" type="button" aria-keyshortcuts="E" title="选曲时按 E 打开排序"><kbd>E</kbd> 排序</button>
+      </div>
+      <section class="keys" aria-label="演奏按键">
+        <span>演奏按键</span>
+        <div><kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> <kbd>G</kbd></div>
+        <div><kbd>H</kbd> <kbd>J</kbd> <kbd>K</kbd> <kbd>L</kbd></div>
+        <span>鼠标左右移动角色</span>
+      </section>
+      <button id="mod" type="button" disabled aria-pressed="false" aria-keyshortcuts="M" title="按 M 开关 MOD 面板"><kbd>M</kbd> <span>打开 MOD</span></button>
+      <button id="full" type="button">全屏</button>
+    </aside>
+  </div>
+</body>
+</html>
