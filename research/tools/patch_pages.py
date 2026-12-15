@@ -23,7 +23,7 @@ OFFLINE = r"""
 
 /* ===== 离线分片传输层（由镜像构建注入） ===== */
 const __OGK = (() => {
-  const CDN = 'https://github.com/ytpdre/ongeki/releases/download/v1/';
+  const CDN = 'https://github.com/ytpdre/ogk/releases/download/v1/';
   const PROXIES = globalThis.__OGK_SRC__ || [
     'https://gh.jsdelivr.fyi/' + CDN,
     'https://github.fxxk.dedyn.io/' + CDN,

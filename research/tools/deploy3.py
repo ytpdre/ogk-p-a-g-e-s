@@ -53,7 +53,7 @@ README = """# ONGEKI WEB 离线镜像
 - 前端入口与播放器胶水代码：`index.html`、`web.mjs`、`entry.mjs`、`player-assets.mjs`
 - 入口图：`Build/parts/entry-*.webp|png`、`art/bell.png`
 - 资源索引 `asset-index.json`：`shards` 为分片文件名，`sizes` 为分片字节数，`files` 把 13000 个资源路径映射为 `[分片序号, 偏移, 长度]`
-- 全量资源约 8.6 GB，打包为 5 个分片，托管于 https://github.com/ytpdre/ongeki/releases/tag/v1
+- 全量资源约 8.6 GB，打包为 5 个分片，托管于 https://github.com/ytpdre/ogk/releases/tag/v1
 - Release 资产：`ogk-assets-1..5.bin`（5 个分片，合计 8.56 GB）、`ogk-pages-site.zip`（本仓库前端文件打包）、`SHA256SUMS-v1.txt`（分片与索引校验值）
 
 ## 运行原理

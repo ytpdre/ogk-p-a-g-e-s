@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""上传分片到 ytpdre/ongeki 的 v1 Release。token 从环境变量 GHT 读取。"""
+"""上传分片到 ytpdre/ogk 的 v1 Release。token 从环境变量 GHT 读取。"""
 import os, sys, json, time, threading, urllib.request
 
 TOKEN = os.environ.get('GHT', '').strip()
-REPO = 'ytpdre/ongeki'
+REPO = 'ytpdre/ogk'
 RELEASE_ID = 483234940
 BASE = '/home/marvis/Marvis/User/4A699938408DE30464598B1E9C17BAC6/workspace/conv_0cf9428f0e6a473bb3f7378aa9869799/temp'
 OUT = os.path.join(BASE, 'build')

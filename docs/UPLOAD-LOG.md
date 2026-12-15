@@ -10,7 +10,7 @@
 | --- | --- |
 | 页面仓库 `ytpdre/ogk-p-a-g-e-s` → `docs/` | 研究文档 6 篇 |
 | 页面仓库 `ytpdre/ogk-p-a-g-e-s` → `research/` | 索引、脚本归档、证据文件 |
-| 资源仓库 `ytpdre/ongeki` → Release `v1` | `ogk-research-docs.zip`（打包副本，作为补充资料） |
+| 资源仓库 `ytpdre/ogk` → Release `v1` | `ogk-research-docs.zip`（打包副本，作为补充资料） |
 
 - 提交 1：`18250bf` — 归档 39 个文件（文档 7 + 脚本 23 + 证据 9），根 README 增加「过程档案」入口
 - 提交 2：`4460219` — 补充 Release 资产清单（`ogk-research-docs.zip`）
@@ -41,7 +41,7 @@ research/
 | GitHub digest | 与本地 sha256 一致（已核对） |
 | 下载可用性 | gh.jsdelivr.fyi、gh-proxy.com 的 Range 请求均返回 206；本环境直连 github.com 不可用，与先前调查结论一致 |
 
-下载地址：https://github.com/ytpdre/ongeki/releases/download/v1/ogk-research-docs.zip
+下载地址：https://github.com/ytpdre/ogk/releases/download/v1/ogk-research-docs.zip
 
 ## 四、验收
 

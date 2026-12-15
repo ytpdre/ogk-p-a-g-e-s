@@ -5,7 +5,7 @@ tr=cat['tracks']; sizes=cat['sound']['sizes']
 order=sorted([n for n in sizes if n not in set(cat['sound']['extraMusic'])])+list(cat['sound']['extraMusic'])
 def get(path,size,hash_expect):
     sh,off,ln=idx['files'][path]
-    P='https://github.com/ytpdre/ongeki/releases/download/v1/%s'%idx['shards'][sh]
+    P='https://github.com/ytpdre/ogk/releases/download/v1/%s'%idx['shards'][sh]
     for proxy in ('https://gh.jsdelivr.fyi/','https://github.fxxk.dedyn.io/'):
         req=urllib.request.Request(proxy+P,headers={'Range':'bytes=%d-%d'%(off,off+ln-1),'User-Agent':'Mozilla/5.0','Origin':'https://ytpdre.github.io'})
         r=urllib.request.urlopen(req,timeout=90); b=r.read()

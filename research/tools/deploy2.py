@@ -16,7 +16,7 @@ README = """# ONGEKI WEB 离线镜像
 
 - 入口与播放器胶水代码：`index.html`、`web.mjs`、`entry.mjs`、`player-assets.mjs`
 - 资源索引：`asset-index.json`，字段 `shards` 为分片文件名，`files` 将资源路径映射到 `[分片序号, 偏移, 长度]`
-- 全量资源（约 8.6 GB，13000 个文件）打包为 5 个分片，存放在 https://github.com/ytpdre/ongeki/releases/tag/v1
+- 全量资源（约 8.6 GB，13000 个文件）打包为 5 个分片，存放在 https://github.com/ytpdre/ogk/releases/tag/v1
 - `player-assets.mjs` 末尾注入了离线分片传输层：拦截同源资源请求，按索引向 Release 分片发起 Range 请求，优先使用 gh-proxy 加速站（gh.jsdelivr.fyi、github.fxxk.dedyn.io），失败回退直连 GitHub
 
 ## 说明

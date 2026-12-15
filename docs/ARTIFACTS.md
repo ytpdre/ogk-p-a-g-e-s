@@ -6,7 +6,7 @@
 | --- | --- |
 | 镜像站 | https://ytpdre.github.io/ogk-p-a-g-e-s/ |
 | 页面源码仓库 | https://github.com/ytpdre/ogk-p-a-g-e-s |
-| 资源仓库（Release `v1`） | https://github.com/ytpdre/ongeki/releases/tag/v1 |
+| 资源仓库（Release `v1`） | https://github.com/ytpdre/ogk/releases/tag/v1 |
 | 原站（对照） | https://ongeki-web.nameless.ac.cn/ |
 
 ## 2. Release `v1` 资产（共 8 个，合计约 8.57 GB）

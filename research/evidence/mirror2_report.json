@@ -2858,140 +2858,140 @@
  "failed": [
   {
    "t": 24.0,
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 80.1,
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 80.1,
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 82.1,
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 82.1,
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 82.2,
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 84.2,
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 86.3,
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 180.4,
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 180.4,
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 180.4,
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 224.4,
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 224.4,
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 224.4,
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_ABORTED",
    "canceled": true
   },
   {
    "t": 228.4,
-   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_FAILED",
    "canceled": false
   },
   {
    "t": 228.5,
-   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_FAILED",
    "canceled": false
   },
   {
    "t": 228.5,
-   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_FAILED",
    "canceled": false
   },
   {
    "t": 228.5,
-   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_FAILED",
    "canceled": false
   },
   {
    "t": 228.5,
-   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_FAILED",
    "canceled": false
   },
   {
    "t": 228.5,
-   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "error": "net::ERR_FAILED",
    "canceled": false
@@ -3080,14 +3080,14 @@
    "bytes": 149860
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 16.0,
    "status": 206,
    "mime": "application/octet-stream"
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 24.0,
    "status": 206,
@@ -3095,7 +3095,7 @@
    "bytes": 4199202
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 28.0,
    "status": 206,
@@ -3103,7 +3103,7 @@
    "bytes": 4199483
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 28.0,
    "status": 206,
@@ -3111,7 +3111,7 @@
    "bytes": 4199551
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 28.0,
    "status": 206,
@@ -3119,7 +3119,7 @@
    "bytes": 4199534
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 28.0,
    "status": 206,
@@ -3127,7 +3127,7 @@
    "bytes": 4199508
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 28.0,
    "status": 206,
@@ -3135,7 +3135,7 @@
    "bytes": 4199448
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 28.0,
    "status": 206,
@@ -3143,7 +3143,7 @@
    "bytes": 4199986
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 28.1,
    "status": 206,
@@ -3151,7 +3151,7 @@
    "bytes": 4199973
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 28.1,
    "status": 206,
@@ -3159,7 +3159,7 @@
    "bytes": 4199461
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 34.1,
    "status": 206,
@@ -3167,49 +3167,49 @@
    "bytes": 4199995
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 34.1,
    "status": 206,
    "mime": "application/octet-stream"
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 36.1,
    "status": 206,
    "mime": "application/octet-stream"
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 36.1,
    "status": 206,
    "mime": "application/octet-stream"
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 38.1,
    "status": 206,
    "mime": "application/octet-stream"
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 38.1,
    "status": 206,
    "mime": "application/octet-stream"
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 40.1,
    "status": 206,
    "mime": "application/octet-stream"
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 40.1,
    "status": 206,
@@ -3224,7 +3224,7 @@
    "bytes": 38924
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 80.1,
    "status": 206,
@@ -3232,7 +3232,7 @@
    "bytes": 4196051
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 80.1,
    "status": 206,
@@ -3240,7 +3240,7 @@
    "bytes": 4196055
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 82.1,
    "status": 206,
@@ -3248,7 +3248,7 @@
    "bytes": 4196114
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 82.1,
    "status": 206,
@@ -3256,7 +3256,7 @@
    "bytes": 4196057
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 82.2,
    "status": 206,
@@ -3264,7 +3264,7 @@
    "bytes": 4195984
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 84.2,
    "status": 206,
@@ -3272,7 +3272,7 @@
    "bytes": 4195608
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 84.2,
    "status": 206,
@@ -3280,7 +3280,7 @@
    "bytes": 4199635
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 84.2,
    "status": 206,
@@ -3288,7 +3288,7 @@
    "bytes": 4199726
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 84.2,
    "status": 206,
@@ -3296,7 +3296,7 @@
    "bytes": 4200199
   },
   {
-   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.fxxk.dedyn.io/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 86.3,
    "status": 206,
@@ -3304,7 +3304,7 @@
    "bytes": 4195629
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 86.3,
    "status": 206,
@@ -3312,7 +3312,7 @@
    "bytes": 4199572
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 116.3,
    "status": 206,
@@ -3320,7 +3320,7 @@
    "bytes": 4199613
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 116.3,
    "status": 206,
@@ -3328,7 +3328,7 @@
    "bytes": 4200097
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 118.3,
    "status": 206,
@@ -3336,7 +3336,7 @@
    "bytes": 4199545
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 118.3,
    "status": 206,
@@ -3344,7 +3344,7 @@
    "bytes": 4199545
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 128.4,
    "status": 206,
@@ -3352,7 +3352,7 @@
    "bytes": 4200072
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 128.4,
    "status": 206,
@@ -3360,79 +3360,79 @@
    "bytes": 4199548
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 134.4,
    "status": 206,
    "mime": "application/octet-stream"
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 134.4,
    "status": 206,
    "mime": "application/octet-stream"
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 134.4,
    "status": 206,
    "mime": "application/octet-stream"
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 180.4,
    "status": 206,
    "mime": "application/octet-stream"
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 180.4,
    "status": 206,
    "mime": "application/octet-stream"
   },
   {
-   "url": "https://gh-proxy.com/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh-proxy.com/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 180.4,
    "status": 206,
    "mime": "application/octet-stream"
   },
   {
-   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 224.4
   },
   {
-   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 224.4
   },
   {
-   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 224.4
   },
   {
-   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 228.5
   },
   {
-   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 228.5
   },
   {
-   "url": "https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 228.5
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 228.5,
    "status": 206,
@@ -3440,7 +3440,7 @@
    "bytes": 4196297
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 228.5,
    "status": 206,
@@ -3448,7 +3448,7 @@
    "bytes": 4196243
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 228.5,
    "status": 206,
@@ -3456,7 +3456,7 @@
    "bytes": 4196273
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 236.5,
    "status": 206,
@@ -3464,7 +3464,7 @@
    "bytes": 4195497
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 236.5,
    "status": 206,
@@ -3472,7 +3472,7 @@
    "bytes": 4195494
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 238.5,
    "status": 206,
@@ -3480,7 +3480,7 @@
    "bytes": 4195529
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 238.5,
    "status": 206,
@@ -3488,7 +3488,7 @@
    "bytes": 4195538
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 238.5,
    "status": 206,
@@ -3520,7 +3520,7 @@
    "bytes": 229034
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-1.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-1.bin",
    "type": "Fetch",
    "t": 251.7,
    "status": 206,
@@ -3528,7 +3528,7 @@
    "bytes": 4195452
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-2.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-2.bin",
    "type": "Fetch",
    "t": 251.7,
    "status": 206,
@@ -3536,7 +3536,7 @@
    "bytes": 4195436
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-3.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-3.bin",
    "type": "Fetch",
    "t": 251.7,
    "status": 206,
@@ -3544,7 +3544,7 @@
    "bytes": 4195474
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-2.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-2.bin",
    "type": "Fetch",
    "t": 251.7,
    "status": 206,
@@ -3552,7 +3552,7 @@
    "bytes": 4195442
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-3.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-3.bin",
    "type": "Fetch",
    "t": 251.7,
    "status": 206,
@@ -3560,7 +3560,7 @@
    "bytes": 4195441
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-3.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-3.bin",
    "type": "Fetch",
    "t": 251.7,
    "status": 206,
@@ -3568,7 +3568,7 @@
    "bytes": 4195443
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-3.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-3.bin",
    "type": "Fetch",
    "t": 253.8,
    "status": 206,
@@ -3576,7 +3576,7 @@
    "bytes": 4195489
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-3.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-3.bin",
    "type": "Fetch",
    "t": 253.8,
    "status": 206,
@@ -3584,7 +3584,7 @@
    "bytes": 4195447
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-3.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-3.bin",
    "type": "Fetch",
    "t": 255.8,
    "status": 206,
@@ -3592,7 +3592,7 @@
    "bytes": 4195481
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-2.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-2.bin",
    "type": "Fetch",
    "t": 257.8,
    "status": 206,
@@ -3600,7 +3600,7 @@
    "bytes": 4195478
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-2.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-2.bin",
    "type": "Fetch",
    "t": 257.8,
    "status": 206,
@@ -3608,12 +3608,12 @@
    "bytes": 4195496
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-3.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-3.bin",
    "type": "Fetch",
    "t": 258.4
   },
   {
-   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ongeki/releases/download/v1/ogk-assets-3.bin",
+   "url": "https://gh.jsdelivr.fyi/https://github.com/ytpdre/ogk/releases/download/v1/ogk-assets-3.bin",
    "type": "Fetch",
    "t": 258.4
   }

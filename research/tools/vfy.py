@@ -5,7 +5,7 @@ tr=cat['tracks']
 for path in ['chart/music0001/0001_00.ogkr','bundle/co_body_fa','stage/st_0006']:
     sh,off,size=idx['files'][path]; t=tr[path]
     print(path,'shard',sh,'off',off,'size',size,'declared',t[0],flush=True)
-    P='https://github.com/ytpdre/ongeki/releases/download/v1/%s' % idx['shards'][sh-1]
+    P='https://github.com/ytpdre/ogk/releases/download/v1/%s' % idx['shards'][sh-1]
     for proxy in ['https://gh.jsdelivr.fyi/','https://github.fxxk.dedyn.io/']:
         req=urllib.request.Request(proxy+P, headers={'Range':'bytes=%d-%d'%(off,off+size-1),'User-Agent':'Mozilla/5.0','Origin':'https://ytpdre.github.io'})
         try:
