@@ -746,9 +746,13 @@ const __OGK = (() => {
   const PROXIES = globalThis.__OGK_SRC__ || [
     'https://gh.jsdelivr.fyi/' + CDN,
     'https://github.fxxk.dedyn.io/' + CDN,
+    'https://gh-proxy.com/' + CDN,
     CDN
   ];
   const orig = globalThis.fetch.bind(globalThis);
+  const bad = new Map();
+  function fail(base) { bad.set(base, (bad.get(base) || 0) + 1); }
+  function score(base) { return bad.get(base) || 0; }
   const RE = /^(?:bundle|chart|clip|stage|sound|cards)\/|^Build\/(?:parts|player)\.?/;
   let indexPromise = null;
   function index() {
@@ -771,34 +775,69 @@ const __OGK = (() => {
     })();
     return indexPromise;
   }
-  async function slice(shard, start, end, signal) {
-    const len = end - start + 1;
-    const range = 'bytes=' + start + '-' + end;
-    let lastErr;
-    for (const base of PROXIES) {
-      for (let attempt = 0; attempt < 3; attempt++) {
-        const ctl = new AbortController();
-        const timer = setTimeout(() => ctl.abort(), 60000);
-        const onAbort = () => ctl.abort();
-        if (signal) signal.addEventListener('abort', onAbort, { once: true });
-        try {
-          const r = await orig(base + shard, {
-            headers: { Range: range }, credentials: 'omit', redirect: 'follow',
-            cache: 'default', signal: ctl.signal
-          });
-          if (r.status !== 206 && r.status !== 200) throw new Error('HTTP ' + r.status);
-          const buf = await r.arrayBuffer();
-          if (buf.byteLength !== len) throw new Error('切片长度不符 ' + buf.byteLength + '/' + len);
-          return buf;
-        } catch (e) {
-          lastErr = e;
-        } finally {
-          clearTimeout(timer);
-          if (signal) signal.removeEventListener('abort', onAbort);
+  const BLOCK = 4 << 20;
+  const blocks = new Map();
+  let shardSizes = null;
+  function totalOf(shard) {
+    const i = shardSizes ? shardSizes.indexOf(shard) : -1;
+    return i >= 0 ? shardSizes[i] : 0;
+  }
+  async function block(shard, bi, signal) {
+    const key = shard + ':' + bi;
+    const hit = blocks.get(key);
+    if (hit) { blocks.delete(key); blocks.set(key, hit); return hit; }
+    const total = totalOf(shard);
+    const start = bi * BLOCK;
+    const end = total ? Math.min(start + BLOCK, total) - 1 : start + BLOCK - 1;
+    const want = end - start + 1;
+    const p = (async () => {
+      let lastErr;
+      const order = PROXIES.slice().sort((a, b) => score(a) - score(b));
+      for (const base of order) {
+        for (let attempt = 0; attempt < 2; attempt++) {
+          const ctl = new AbortController();
+          const timer = setTimeout(() => ctl.abort(), 45000);
+          const onAbort = () => ctl.abort();
+          if (signal) signal.addEventListener('abort', onAbort, { once: true });
+          try {
+            const r = await orig(base + shard, {
+              headers: { Range: 'bytes=' + start + '-' + end }, credentials: 'omit',
+              redirect: 'follow', cache: 'default', signal: ctl.signal
+            });
+            if (r.status !== 206 && r.status !== 200) throw new Error('HTTP ' + r.status);
+            const buf = await r.arrayBuffer();
+            if (buf.byteLength !== want) throw new Error('分块长度不符 ' + buf.byteLength + '/' + want);
+            return buf;
+          } catch (e) {
+            lastErr = e; fail(base);
+          } finally {
+            clearTimeout(timer);
+            if (signal) signal.removeEventListener('abort', onAbort);
+          }
         }
       }
+      throw lastErr || new Error('分片读取失败');
+    })();
+    blocks.set(key, p);
+    if (blocks.size > 64) blocks.delete(blocks.keys().next().value);
+    p.catch(() => blocks.delete(key));
+    return p;
+  }
+  async function slice(shard, start, end, signal) {
+    const b0 = Math.floor(start / BLOCK), b1 = Math.floor(end / BLOCK);
+    if (b0 === b1) {
+      const buf = await block(shard, b0, signal);
+      const base = b0 * BLOCK;
+      return buf.slice(start - base, end - base + 1);
     }
-    throw lastErr || new Error('分片读取失败');
+    const parts = [];
+    for (let bi = b0; bi <= b1; bi++) parts.push(await block(shard, bi, signal));
+    const total = parts.reduce((n, b) => n + b.byteLength, 0);
+    const out = new Uint8Array(total);
+    let at = 0;
+    for (const b of parts) { out.set(new Uint8Array(b), at); at += b.byteLength; }
+    const base = b0 * BLOCK;
+    return out.buffer.slice(start - base, end - base + 1);
   }
   globalThis.fetch = async function (input, init) {
     init = init || {};
@@ -820,12 +859,22 @@ const __OGK = (() => {
     if (!RE.test(path)) return orig(input, init);
     const idx = await index();
     if (!idx || !idx.files) return orig(input, init);
+    if (!shardSizes) shardSizes = idx.sizes || null;
     let ent = idx.files[path];
     if (!ent) {
       const coded = path.match(/^(.*)-br-([a-f0-9]{24})$/);
       if (coded) ent = idx.files[coded[1]];
     }
-    if (!ent) return orig(input, init);
+    if (!ent) {
+      try {
+        const d = (location.pathname || new URL(location.href).pathname).replace(/[^/]*$/, '');
+        const abs = new URL(url, location.href);
+        if (d && d !== '/' && !abs.pathname.startsWith(d)) {
+          return orig(abs.origin + d + path + abs.search, init);
+        }
+      } catch (e) {}
+      return orig(input, init);
+    }
     const shard = idx.shards[ent[0]], off = ent[1], size = ent[2];
     let hs = 0, he = size - 1, status = 200;
     const headers = new Headers({ 'content-type': 'application/octet-stream', 'accept-ranges': 'bytes' });
