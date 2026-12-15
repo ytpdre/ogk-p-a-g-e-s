@@ -1,12 +1,24 @@
 # ONGEKI WEB 离线镜像
 
 原站：https://ongeki-web.nameless.ac.cn/
+镜像：https://ytpdre.github.io/ogk-p-a-g-e-s/
+
+## 结构
 
 - 前端入口与播放器胶水代码：`index.html`、`web.mjs`、`entry.mjs`、`player-assets.mjs`
-- 资源索引 `asset-index.json`：`shards` 为分片文件名，`files` 把资源路径映射为 `[分片序号, 偏移, 长度]`
-- 全量资源（13000 个文件，约 8.6 GB）打包为 5 个分片，托管在 https://github.com/ytpdre/ongeki/releases/tag/v1
-- `player-assets.mjs` 末尾注入离线分片传输层：拦截同源资源请求，按索引对 Release 分片发起 Range 请求，优先走 gh-proxy 加速站（gh.jsdelivr.fyi、github.fxxk.dedyn.io、gh-proxy.com），失败回退直连 GitHub
+- 入口图：`Build/parts/entry-*.webp|png`、`art/bell.png`
+- 资源索引 `asset-index.json`：`shards` 为分片文件名，`sizes` 为分片字节数，`files` 把 13000 个资源路径映射为 `[分片序号, 偏移, 长度]`
+- 全量资源约 8.6 GB，打包为 5 个分片，托管于 https://github.com/ytpdre/ongeki/releases/tag/v1
 
-## 说明
+## 运行原理
 
-本仓库不存放原始资源文件，只放索引与启动所需前端文件。分片读取依赖代理站的 CORS 与 Range 支持，更换代理站时修改 `player-assets.mjs` 中的 `PROXIES` 数组即可。
+`player-assets.mjs` 末尾注入离线分片传输层：
+
+1. 索引加载：优先 jsDelivr CDN，其次 raw.githubusercontent.com，最后同源 `asset-index.json`，失败重试并校验 `files/shards` 字段。
+2. 请求拦截：同源且匹配 `bundle/ chart/ clip/ stage/ sound/ cards/ Build/parts Build/player` 的请求，按索引从 Release 分片读取；未命中索引时回退到带项目前缀的同源静态文件。
+3. 分片读取：按 4 MB 块请求并做内存块缓存，多个小资源落在同一块时只发一次请求；代理顺序 gh.jsdelivr.fyi → github.fxxk.dedyn.io → gh-proxy.com → 直连 GitHub，单次 45 s 超时、失败按代理健康度降权。
+4. Range 透传：支持 Unity 侧的分段读取，返回 206 与 `content-range`。
+
+## 更新方式
+
+替换 Release 分片后，只需同步更新 `asset-index.json`；更换代理站修改 `player-assets.mjs` 中的 `PROXIES`，更换索引来源修改 `IDX_SRC`，并在 jsDelivr 上执行 purge。
