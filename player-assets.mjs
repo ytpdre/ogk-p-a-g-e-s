@@ -754,21 +754,28 @@ const __OGK = (() => {
   function fail(base) { bad.set(base, (bad.get(base) || 0) + 1); }
   function score(base) { return bad.get(base) || 0; }
   const RE = /^(?:bundle|chart|clip|stage|sound|cards)\/|^Build\/(?:parts|player)\.?/;
+  const IDX_SRC = globalThis.__OGK_IDX__ || [
+    'https://cdn.jsdelivr.net/gh/ytpdre/ogk-p-a-g-e-s@main/asset-index.json',
+    'https://raw.githubusercontent.com/ytpdre/ogk-p-a-g-e-s/main/asset-index.json',
+    ''
+  ];
   let indexPromise = null;
   function index() {
     if (indexPromise) return indexPromise;
     indexPromise = (async () => {
-      for (let i = 0; i < 4; i++) {
-        try {
-          const u = new URL('asset-index.json', location.href);
-          if (i) u.searchParams.set('r', String(i) + Date.now());
-          const r = await orig(u.href, { cache: i ? 'reload' : 'force-cache' });
-          if (r.ok) {
-            const v = await r.json();
-            if (v && v.files && v.shards) return v;
-          }
-        } catch (e) {}
-        await new Promise(res => setTimeout(res, 500 * (i + 1)));
+      for (const src of IDX_SRC) {
+        for (let i = 0; i < 2; i++) {
+          try {
+            const u = new URL(src || 'asset-index.json', location.href);
+            if (i) u.searchParams.set('r', String(Date.now()));
+            const r = await orig(u.href, { cache: i ? 'reload' : 'default', credentials: 'omit' });
+            if (r.ok) {
+              const v = await r.json();
+              if (v && v.files && v.shards) return v;
+            }
+          } catch (e) {}
+          await new Promise(res => setTimeout(res, 300 * (i + 1)));
+        }
       }
       indexPromise = null;
       return null;
