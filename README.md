@@ -27,9 +27,9 @@ Release 资产：
 
 `player-assets.mjs` 末尾注入离线分片传输层（`__OGK`）：
 
-1. **索引加载**：按 `IDX_SRC` 依次尝试 gh-proxy 镜像站 → jsDelivr → raw.githubusercontent → 同源，逐源两次尝试（第二次带 cache-bust），并用 `/files/计数 ≥ 13000` 校验结构，残缺或旧版索引直接跳过。
+1. **索引加载**：按 `IDX_SRC` 依次尝试 gh-proxy 镜像站 → jsDelivr → raw.githubusercontent → 同源，逐源两次尝试（第二次带 cache-bust），并用 `files` 计数 ≥ 13175 校验结构，防止旧版索引（缺卡面资源）被误用，残缺或旧版索引直接跳过。
 2. **请求拦截**：同源且匹配 `bundle/ chart/ clip/ stage/ sound/ cards/ Build/parts Build/player` 的请求，按索引从 Release 分片读取；未命中索引时回退到带项目前缀的同源静态文件。
-3. **镜像站兜底链**：`gh.acmsz.top` → `gh-proxy.com` → `gh.monlor.com` → `gh.jsdelivr.fyi` → `github.fxxk.dedyn.io` → `v6.gh-proxy.com` → `cdn.gh-proxy.com` → `ghproxy.net` → `gh-proxy.net` → 直连 GitHub。全部经实测支持 `Range` 206 与 CORS；顺序按健康度动态排序，失败计数 90 秒后衰减。
+3. **镜像站兜底链**：`gh.acmsz.top` → `gh-proxy.com` → `gh.monlor.com` → `gh.jsdelivr.fyi` → `github.fxxk.dedyn.io` → `v6.gh-proxy.com` → `cdn.gh-proxy.com` → 直连 GitHub。前 7 个均经实测对 Release 分片返回 `Range` 206 且带 CORS，可被浏览器 fetch 直接使用；`ghproxy.net`、`gh-proxy.net` 实测不返回 Range 分片（200 整包或非二进制），只用于索引类 raw 文件，不进入分片兜底链。顺序按健康度动态排序，失败计数 90 秒后衰减。
 4. **小资源双站竞速**：单次请求切片 ≤ 2 MB（选曲卡面、卡图、UI 图）时同时向两个最健康的镜像站发起请求，取首个成功结果，规避单站 5xx/断流导致的“选曲图片暂时无法加载”。
 5. **分片读取**：4 MB 块请求 + LRU 内存块缓存（保留最近 16 块），同一块内的多张卡面只发一次请求；单次失败后清缓存整块重试一次，单站最多重试 3 次、45 s 超时。
 6. **Range 透传**：支持 Unity 侧分段读取，返回 206 与 `content-range`。

@@ -800,10 +800,12 @@ const __OGK = (() => {
   }
   const BLOCK = 4 << 20;
   const blocks = new Map();
-  let shardSizes = null;
+  let shardSizes = null, shardNames = null;
   function totalOf(shard) {
-    const i = shardSizes ? shardSizes.indexOf(shard) : -1;
-    return i >= 0 ? shardSizes[i] : 0;
+    // sizes 是按分片序号排列的大小数组，必须先用分片名数组定位序号，
+    // 否则末尾不足 4 MB 的块会被当成满块请求，触发 206 短响应判定失败。
+    const i = shardNames ? shardNames.indexOf(shard) : -1;
+    return i >= 0 && shardSizes && typeof shardSizes[i] === 'number' ? shardSizes[i] : 0;
   }
   async function fetchRange(base, shard, start, end, want, signal, timeoutMs) {
     const ctl = new AbortController();
@@ -901,7 +903,7 @@ const __OGK = (() => {
     if (!RE.test(path)) return orig(input, init);
     const idx = await index();
     if (!idx || !idx.files) return orig(input, init);
-    if (!shardSizes) shardSizes = idx.sizes || null;
+    if (!shardSizes) { shardSizes = idx.sizes || null; shardNames = idx.shards || null; }
     let ent = idx.files[path];
     if (!ent) {
       const coded = path.match(/^(.*)-br-([a-f0-9]{24})$/);
