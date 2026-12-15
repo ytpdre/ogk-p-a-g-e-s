@@ -1,40 +1,41 @@
 # ONGEKI WEB 离线镜像
 
-原站：https://ongeki-web.nameless.ac.cn/
-镜像：https://ytpdre.github.io/ogk-p-a-g-e-s/
+- 镜像站：https://ytpdre.github.io/ogk-p-a-g-e-s/
+- 上游原站：https://ongeki-web.nameless.ac.cn/ （站长已公告关站，镜像**运行时不依赖**原站任何资源）
+
+## 资源托管
+
+| 项目 | 位置 | 体积 |
+| --- | --- | --- |
+| 全量游戏资源（13,175 个文件） | https://github.com/ytpdre/ogk/releases/tag/v1 | 约 14.3 GB，8 个分片 |
+| 前端与索引 | 本仓库（GitHub Pages） | 约 1.5 MB |
+
+Release 资产：
+
+- `ogk-assets-1.bin` … `ogk-assets-8.bin`：分片 1 至 5 承载主资源（bundle / chart / clip / stage / sound / Build），分片 6 至 8 承载选曲与卡面资源（`cards/pack-*`、`Build/parts/illust-*`）
+- `ogk-pages-site.zip`：本仓库前端文件打包
+- `ogk-research-docs.zip`：研究与归档材料
+- `SHA256SUMS-v1.txt`：分片与索引校验值
 
 ## 结构
 
 - 前端入口与播放器胶水代码：`index.html`、`web.mjs`、`entry.mjs`、`player-assets.mjs`
 - 入口图：`Build/parts/entry-*.webp|png`、`art/bell.png`
-- 资源索引 `asset-index.json`：`shards` 为分片文件名，`sizes` 为分片字节数，`files` 把 13000 个资源路径映射为 `[分片序号, 偏移, 长度]`
-- 全量资源约 8.6 GB，打包为 5 个分片，托管于 https://github.com/ytpdre/ongeki/releases/tag/v1
-- Release 资产：`ogk-assets-1..5.bin`（5 个分片，合计 8.56 GB）、`ogk-pages-site.zip`（本仓库前端文件打包）、`SHA256SUMS-v1.txt`（分片与索引校验值）
+- 资源索引 `asset-index.json`：`shards` 为分片文件名，`sizes` 为分片字节数，`files` 把 13,175 个资源路径映射为 `[分片序号, 偏移, 长度]`
 
 ## 运行原理
 
-`player-assets.mjs` 末尾注入离线分片传输层：
+`player-assets.mjs` 末尾注入离线分片传输层（`__OGK`）：
 
-1. 索引加载：优先 jsDelivr CDN，其次 raw.githubusercontent.com，最后同源 `asset-index.json`，失败重试并校验 `files/shards` 字段。
-2. 请求拦截：同源且匹配 `bundle/ chart/ clip/ stage/ sound/ cards/ Build/parts Build/player` 的请求，按索引从 Release 分片读取；未命中索引时回退到带项目前缀的同源静态文件。
-3. 分片读取：按 4 MB 块请求并做内存块缓存，多个小资源落在同一块时只发一次请求；代理顺序 gh.jsdelivr.fyi → github.fxxk.dedyn.io → gh-proxy.com → 直连 GitHub，单次 45 s 超时、失败按代理健康度降权。
-4. Range 透传：支持 Unity 侧的分段读取，返回 206 与 `content-range`。
-
-## 过程档案
-
-本任务的调查路径、技术决策、踩坑修复与验收数据全部随仓库版本化：
-
-- `docs/RESEARCH.md` — 研究记录：问题拆解、站点结构调查、抓取/托管/传输层方案
-- `docs/DECISIONS.md` — 10 条关键决策（选项、依据、代价）
-- `docs/TROUBLESHOOTING.md` — 11 条踩坑与修复
-- `docs/VERIFICATION.md` — 镜像站与原站各 2 轮的逐条对比数据
-- `docs/TIMELINE.md` — 过程时间线
-- `docs/ARTIFACTS.md` — 产物清单、字节数与校验方式
-- `research/tools/` — 抓取、打包、校验、部署、测试脚本归档
-- `research/evidence/` — 验收截图与 CDP 控制台报告
-
-索引见 [`research/README.md`](research/README.md)。
+1. **索引加载**：按 `IDX_SRC` 依次尝试 gh-proxy 镜像站 → jsDelivr → raw.githubusercontent → 同源，逐源两次尝试（第二次带 cache-bust），并用 `/files/计数 ≥ 13000` 校验结构，残缺或旧版索引直接跳过。
+2. **请求拦截**：同源且匹配 `bundle/ chart/ clip/ stage/ sound/ cards/ Build/parts Build/player` 的请求，按索引从 Release 分片读取；未命中索引时回退到带项目前缀的同源静态文件。
+3. **镜像站兜底链**：`gh.acmsz.top` → `gh-proxy.com` → `gh.monlor.com` → `gh.jsdelivr.fyi` → `github.fxxk.dedyn.io` → `v6.gh-proxy.com` → `cdn.gh-proxy.com` → `ghproxy.net` → `gh-proxy.net` → 直连 GitHub。全部经实测支持 `Range` 206 与 CORS；顺序按健康度动态排序，失败计数 90 秒后衰减。
+4. **小资源双站竞速**：单次请求切片 ≤ 2 MB（选曲卡面、卡图、UI 图）时同时向两个最健康的镜像站发起请求，取首个成功结果，规避单站 5xx/断流导致的“选曲图片暂时无法加载”。
+5. **分片读取**：4 MB 块请求 + LRU 内存块缓存（保留最近 16 块），同一块内的多张卡面只发一次请求；单次失败后清缓存整块重试一次，单站最多重试 3 次、45 s 超时。
+6. **Range 透传**：支持 Unity 侧分段读取，返回 206 与 `content-range`。
 
 ## 更新方式
 
-替换 Release 分片后，只需同步更新 `asset-index.json`；更换代理站修改 `player-assets.mjs` 中的 `PROXIES`，更换索引来源修改 `IDX_SRC`，并在 jsDelivr 上执行 purge。
+- 替换或新增 Release 分片后，同步更新 `asset-index.json` 的 `shards`、`sizes`、`files` 与 `v`，并对 jsDelivr 的 `ogk-p-a-g-e-s@main` 执行 purge。
+- 调整镜像站或索引源：修改 `player-assets.mjs` 中的 `ACC`（镜像站列表）与 `IDX_SRC`（索引源）。
+- 新增资源目录时需同步扩展传输层的匹配正则 `RE`。

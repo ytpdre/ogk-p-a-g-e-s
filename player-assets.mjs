@@ -742,23 +742,40 @@ export async function playerURLs(config, batch) {
 
 /* ===== 离线分片传输层（由镜像构建注入） ===== */
 const __OGK = (() => {
-  const CDN = 'https://github.com/ytpdre/ongeki/releases/download/v1/';
-  const PROXIES = globalThis.__OGK_SRC__ || [
-    'https://gh.jsdelivr.fyi/' + CDN,
-    'https://github.fxxk.dedyn.io/' + CDN,
-    'https://gh-proxy.com/' + CDN,
-    CDN
+  // 资源仓库已由 ongeki 更名为 ogk，分片全部托管在 GitHub Releases。
+  const REPO = 'https://github.com/ytpdre/ogk/releases/download/v1/';
+  const PAGES = 'ytpdre/ogk-p-a-g-e-s';
+  const RAW = 'https://raw.githubusercontent.com/' + PAGES + '/main/asset-index.json';
+  // gh-proxy 类镜像站（实测 Range 206 + CORS 通过），按健康度动态排序。
+  const ACC = [
+    'https://gh.acmsz.top/',
+    'https://gh-proxy.com/',
+    'https://gh.monlor.com/',
+    'https://gh.jsdelivr.fyi/',
+    'https://github.fxxk.dedyn.io/',
+    'https://v6.gh-proxy.com/',
+    'https://cdn.gh-proxy.com/',
+    'https://ghproxy.net/',
+    'https://gh-proxy.net/'
   ];
+  const PROXIES = globalThis.__OGK_SRC__ || ACC.map(p => p + REPO).concat([REPO]);
+  const IDX_SRC = globalThis.__OGK_IDX__ || ACC.slice(0, 6).map(p => p + RAW).concat([
+    'https://cdn.jsdelivr.net/gh/' + PAGES + '@main/asset-index.json',
+    RAW, ''
+  ]);
+  // 结构校验：低于此文件数视为残缺或旧版索引，继续换下一个源。
+  const MIN_FILES = 13000;
   const orig = globalThis.fetch.bind(globalThis);
+  // 代理健康度：失败计数带时间衰减，短暂抖动不会永久拉黑某个镜像站。
   const bad = new Map();
-  function fail(base) { bad.set(base, (bad.get(base) || 0) + 1); }
-  function score(base) { return bad.get(base) || 0; }
+  function fail(base) { const o = bad.get(base) || { n: 0, t: 0 }; bad.set(base, { n: o.n + 1, t: Date.now() }); }
+  function good(base) { const o = bad.get(base); if (o) bad.set(base, { n: Math.max(0, o.n - 1), t: Date.now() }); }
+  function score(base) {
+    const o = bad.get(base);
+    if (!o) return 0;
+    return Date.now() - o.t > 90000 ? Math.max(0, o.n - 2) : o.n;
+  }
   const RE = /^(?:bundle|chart|clip|stage|sound|cards)\/|^Build\/(?:parts|player)\.?/;
-  const IDX_SRC = globalThis.__OGK_IDX__ || [
-    'https://cdn.jsdelivr.net/gh/ytpdre/ogk-p-a-g-e-s@main/asset-index.json',
-    'https://raw.githubusercontent.com/ytpdre/ogk-p-a-g-e-s/main/asset-index.json',
-    ''
-  ];
   let indexPromise = null;
   function index() {
     if (indexPromise) return indexPromise;
@@ -771,10 +788,10 @@ const __OGK = (() => {
             const r = await orig(u.href, { cache: i ? 'reload' : 'default', credentials: 'omit' });
             if (r.ok) {
               const v = await r.json();
-              if (v && v.files && v.shards) return v;
+              if (v && v.files && v.shards && Object.keys(v.files).length >= MIN_FILES) return v;
             }
           } catch (e) {}
-          await new Promise(res => setTimeout(res, 300 * (i + 1)));
+          await new Promise(res => setTimeout(res, 250 * (i + 1)));
         }
       }
       indexPromise = null;
@@ -789,7 +806,26 @@ const __OGK = (() => {
     const i = shardSizes ? shardSizes.indexOf(shard) : -1;
     return i >= 0 ? shardSizes[i] : 0;
   }
-  async function block(shard, bi, signal) {
+  async function fetchRange(base, shard, start, end, want, signal, timeoutMs) {
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), timeoutMs);
+    const onAbort = () => ctl.abort();
+    if (signal) signal.addEventListener('abort', onAbort, { once: true });
+    try {
+      const r = await orig(base + shard, {
+        headers: { Range: 'bytes=' + start + '-' + end }, credentials: 'omit',
+        redirect: 'follow', cache: 'default', signal: ctl.signal
+      });
+      if (r.status !== 206 && r.status !== 200) throw new Error('HTTP ' + r.status);
+      const buf = await r.arrayBuffer();
+      if (buf.byteLength !== want) throw new Error('分块长度不符 ' + buf.byteLength + '/' + want);
+      return buf;
+    } finally {
+      clearTimeout(timer);
+      if (signal) signal.removeEventListener('abort', onAbort);
+    }
+  }
+  async function block(shard, bi, signal, urgent) {
     const key = shard + ':' + bi;
     const hit = blocks.get(key);
     if (hit) { blocks.delete(key); blocks.set(key, hit); return hit; }
@@ -797,48 +833,48 @@ const __OGK = (() => {
     const start = bi * BLOCK;
     const end = total ? Math.min(start + BLOCK, total) - 1 : start + BLOCK - 1;
     const want = end - start + 1;
+    const attempt = (base, timeoutMs) => fetchRange(base, shard, start, end, want, signal, timeoutMs)
+      .then(buf => { good(base); return buf; })
+      .catch(e => { fail(base); throw e; });
     const p = (async () => {
       let lastErr;
       const order = PROXIES.slice().sort((a, b) => score(a) - score(b));
-      for (const base of order) {
-        for (let attempt = 0; attempt < 2; attempt++) {
-          const ctl = new AbortController();
-          const timer = setTimeout(() => ctl.abort(), 45000);
-          const onAbort = () => ctl.abort();
-          if (signal) signal.addEventListener('abort', onAbort, { once: true });
-          try {
-            const r = await orig(base + shard, {
-              headers: { Range: 'bytes=' + start + '-' + end }, credentials: 'omit',
-              redirect: 'follow', cache: 'default', signal: ctl.signal
-            });
-            if (r.status !== 206 && r.status !== 200) throw new Error('HTTP ' + r.status);
-            const buf = await r.arrayBuffer();
-            if (buf.byteLength !== want) throw new Error('分块长度不符 ' + buf.byteLength + '/' + want);
-            return buf;
-          } catch (e) {
-            lastErr = e; fail(base);
-          } finally {
-            clearTimeout(timer);
-            if (signal) signal.removeEventListener('abort', onAbort);
+      // 小体积关键资源（选曲/卡面图）同时压两个健康镜像站抢首个成功结果：
+      // 单站偶发 5xx、断流或限流不再直接暴露成“暂时无法加载”。
+      if (urgent && order.length > 1) {
+        const head = order.slice(0, 2), tail = order.slice(2);
+        try {
+          return await Promise.any(head.map(base => attempt(base, 20000)));
+        } catch (e) { lastErr = e; }
+        for (const base of tail) {
+          for (let i = 0; i < 2; i++) {
+            try { return await attempt(base, 45000); } catch (e) { lastErr = e; }
+          }
+        }
+      } else {
+        for (const base of order) {
+          for (let i = 0; i < 3; i++) {
+            try { return await attempt(base, 45000); } catch (e) { lastErr = e; }
           }
         }
       }
       throw lastErr || new Error('分片读取失败');
     })();
     blocks.set(key, p);
-    if (blocks.size > 64) blocks.delete(blocks.keys().next().value);
+    // 命中即保活（LRU），选曲滚动时同块内的多张卡面只发一次请求。
+    if (blocks.size > 16) blocks.delete(blocks.keys().next().value);
     p.catch(() => blocks.delete(key));
     return p;
   }
-  async function slice(shard, start, end, signal) {
+  async function slice(shard, start, end, signal, urgent) {
     const b0 = Math.floor(start / BLOCK), b1 = Math.floor(end / BLOCK);
     if (b0 === b1) {
-      const buf = await block(shard, b0, signal);
+      const buf = await block(shard, b0, signal, urgent);
       const base = b0 * BLOCK;
       return buf.slice(start - base, end - base + 1);
     }
     const parts = [];
-    for (let bi = b0; bi <= b1; bi++) parts.push(await block(shard, bi, signal));
+    for (let bi = b0; bi <= b1; bi++) parts.push(await block(shard, bi, signal, urgent));
     const total = parts.reduce((n, b) => n + b.byteLength, 0);
     const out = new Uint8Array(total);
     let at = 0;
@@ -896,7 +932,15 @@ const __OGK = (() => {
         headers.set('content-range', 'bytes ' + hs + '-' + he + '/' + size);
       }
     }
-    const buf = await slice(shard, off + hs, off + he, init.signal);
+    // 小切片（卡面/选曲图）走镜像站并发兜底，大资源走串行多站回退。
+    const urgent = he - hs + 1 <= (2 << 20);
+    let buf;
+    try {
+      buf = await slice(shard, off + hs, off + he, init.signal, urgent);
+    } catch (e) {
+      blocks.delete(shard + ':' + Math.floor((off + hs) / BLOCK));
+      buf = await slice(shard, off + hs, off + he, init.signal, urgent);
+    }
     headers.set('content-length', String(he - hs + 1));
     return new Response(buf, { status, headers });
   };
