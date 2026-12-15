@@ -54,4 +54,5 @@
 
 - 用户要求「所有思考、所有研究也上传到仓库」。
 - 盘点工作区脚本，扫描敏感串（`ghp_`、`Bearer `、`GHT=`），确认脚本均从环境变量 `GHT` 读取令牌、无明文。
-- 整理为本目录下的研究文档与脚本归档，通过 Git Data API 提交到 `ytpdre/ogk-p-a-g-e-s` 的 `docs/` 与 `research/`。
+- 整理为本目录下的研究文档与脚本归档，通过 Git Data API 提交到 `ytpdre/ogk-p-a-g-e-s` 的 `docs/` 与 `research/`（39 个文件，commit `18250bf`）。
+- 同批材料打包为 `ogk-research-docs.zip`（5,005,974 字节）上传至资源仓库 Release `v1` 作为补充资料，资产 `digest` 与本地 sha256 一致；经 gh.jsdelivr.fyi 与 gh-proxy.com 以 Range 请求抽查返回 206。

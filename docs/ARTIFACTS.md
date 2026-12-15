@@ -9,7 +9,7 @@
 | 资源仓库（Release `v1`） | https://github.com/ytpdre/ongeki/releases/tag/v1 |
 | 原站（对照） | https://ongeki-web.nameless.ac.cn/ |
 
-## 2. Release `v1` 资产（共 7 个，合计 8.56 GB）
+## 2. Release `v1` 资产（共 8 个，合计约 8.57 GB）
 
 | 资产 | 字节 | 用途 |
 | --- | ---: | --- |
@@ -20,6 +20,7 @@
 | `ogk-assets-5.bin` | 957,964,940 | 分片 5 |
 | `ogk-pages-site.zip` | 1,021,929 | Pages 前端文件打包（含索引与校验清单） |
 | `SHA256SUMS-v1.txt` | 565 | 5 个分片与索引的 sha256 校验值 |
+| `ogk-research-docs.zip` | 5,005,974 | 本目录研究档案打包（docs/ + tools/ + evidence/），sha256 `cb55a605a2e8df80d92d5e450959e4f404681b9f5ec48454a9db0dea2b076bc8` |
 
 校验方式：用 GitHub 资产 `digest` 字段与本地 `sha256sum` 逐一比对，5 个分片全部一致；另以代理 Range 请求抽查 `ogk-pages-site.zip` 可下载（HTTP 206）。
 
