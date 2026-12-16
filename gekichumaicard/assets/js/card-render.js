@@ -189,17 +189,12 @@
       cardNumberText = addText(canvas, 'chu-card__text--cardnumber', CARD_NUMBER_RECT, '');
       cardNumberText.setAttribute('aria-hidden', 'true');
 
-      var watermark = make('div', 'chu-card__watermark');
-      watermark.setAttribute('aria-hidden', 'true');
-      for (var watermarkIndex = 0; watermarkIndex < 8; watermarkIndex += 1) {
-        watermark.appendChild(make('span', '', 'SAMPLE'));
-      }
-      canvas.appendChild(watermark);
+      /* watermark removed for offline archive */
     }
 
     root.appendChild(canvas);
-    root.addEventListener('contextmenu', function (event) { event.preventDefault(); });
-    root.addEventListener('dragstart', function (event) { event.preventDefault(); });
+    
+    
 
     root.__fit = function () {
       if (!root.isConnected) return;

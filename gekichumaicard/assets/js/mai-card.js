@@ -190,7 +190,7 @@
       }
     }
 
-    if (opts.sample !== false && detail) {
+    if (false) {
       var watermark = make('div', 'mai-card__watermark');
       watermark.setAttribute('aria-hidden', 'true');
       for (var i = 0; i < 8; i += 1) watermark.appendChild(make('span', '', 'SAMPLE'));

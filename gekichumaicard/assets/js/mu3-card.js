@@ -395,7 +395,7 @@
     }
 
     /* Watermark. */
-    if (options.watermark !== false) {
+    if (false) {
       var watermark = make('div', 'mu3-card__watermark');
       watermark.setAttribute('aria-hidden', 'true');
       for (var w = 0; w < 8; w += 1) {
@@ -507,8 +507,8 @@
     apply();
     canvas.appendChild(make('div', 'mu3-card__guard'));
     root.appendChild(canvas);
-    root.addEventListener('contextmenu', function (event) { event.preventDefault(); });
-    root.addEventListener('dragstart', function (event) { event.preventDefault(); });
+    
+    
 
     root.__setState = function (patch) {
       if (!patch) return;

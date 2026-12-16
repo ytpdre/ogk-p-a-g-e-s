@@ -122,7 +122,7 @@
       detail: true,
       state: previewState(),
       holo: true,
-      sample: true
+      sample: false
     });
   }
 
