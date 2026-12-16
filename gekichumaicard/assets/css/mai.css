@@ -1,0 +1,208 @@
+/* maimai DX page layer: archive shell extensions, Pass picker, Rating controls. */
+.detail-preview .mai-card {
+  position: relative;
+  z-index: 1;
+}
+
+.filter-grid--mai {
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.65fr) auto;
+}
+
+.badge--mai {
+  color: var(--color-gold);
+  border-color: rgba(212, 175, 55, 0.38);
+}
+
+.mai-pass,
+.mai-rating {
+  min-width: 0;
+}
+
+.mai-fieldset {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.mai-fieldset > legend {
+  margin: 0 0 2px;
+  padding: 0;
+  color: var(--color-gold);
+  font-family: var(--font-display);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.mai-pass__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+  gap: 8px;
+}
+
+.mai-pass__option {
+  position: relative;
+  display: block;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.mai-pass__option input,
+.mai-seg input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.mai-pass__body {
+  display: grid;
+  align-content: center;
+  gap: 4px;
+  min-height: 64px;
+  padding: 10px 9px;
+  border: 1px solid var(--line-gold-soft);
+  background: rgba(255, 255, 255, 0.02);
+  transition: border-color 160ms ease-out, background-color 160ms ease-out, box-shadow 160ms ease-out;
+}
+
+.mai-pass__option:hover .mai-pass__body {
+  border-color: rgba(212, 175, 55, 0.55);
+  background: rgba(212, 175, 55, 0.06);
+}
+
+.mai-pass__option input:checked + .mai-pass__body {
+  border-color: var(--color-gold);
+  background: rgba(212, 175, 55, 0.12);
+  box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0.35);
+}
+
+.mai-pass__option input:focus-visible + .mai-pass__body {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+.mai-pass__body strong {
+  color: var(--color-ivory);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  line-height: 1.3;
+}
+
+.mai-pass__body small {
+  color: var(--text-muted);
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.mai-rating__row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 14px;
+  align-items: end;
+}
+
+.mai-seg {
+  display: inline-flex;
+  width: max-content;
+  border: 1px solid var(--line-gold-soft);
+}
+
+.mai-seg label {
+  position: relative;
+  display: block;
+}
+
+.mai-seg span {
+  display: flex;
+  min-width: 64px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+  transition: color 160ms ease-out, background-color 160ms ease-out;
+}
+
+.mai-seg input:checked + span {
+  color: var(--color-gold);
+  background: rgba(212, 175, 55, 0.12);
+  box-shadow: inset 0 -2px 0 var(--color-gold);
+}
+
+.mai-seg input:focus-visible + span {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+.mai-rating__tier {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  line-height: 1.6;
+}
+
+.mai-form__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+@media (max-width: 920px) {
+  .filter-grid--mai {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .filter-grid--mai .field--select {
+    grid-column: 1 / -1;
+  }
+
+  .filter-grid--mai .field--search {
+    grid-column: 1;
+  }
+
+  .filter-grid--mai .btn {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 720px) {
+  .filter-grid--mai {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .filter-grid--mai .field--select,
+  .filter-grid--mai .field--search,
+  .filter-grid--mai .btn {
+    grid-column: auto;
+  }
+
+  .filter-grid--mai .btn {
+    width: 100%;
+  }
+
+  .mai-pass__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mai-rating__row,
+  .mai-form__row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

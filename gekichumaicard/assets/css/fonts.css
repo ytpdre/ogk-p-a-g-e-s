@@ -1,0 +1,23 @@
+@font-face {
+  font-family: 'ShanHaiYingLunGeTe';
+  src: url('../fonts/ShanHaiYingLunGeTeW-2.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SEGA MaruGothic DB';
+  src: url('../fonts/SEGA_MARUGOTHICDB-repaired.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SEGA Humming';
+  src: url('../fonts/SEGA_Humming_v2-B.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1a2e'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23dc355f'%3EO%3C/text%3E%3C/svg%3E">
+<title>音.击.卡面档案 · 印卡图鉴</title>
+  <meta name="description" content="O.N.G.E.K.I. 音.击. 卡面档案：2892 张卡面，按稀有度、属性、学校·代表、卡面版本与技能类型检索。">
+  <link rel="preload" href="./assets/fonts/ShanHaiYingLunGeTeW-2.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/site.css">
+  <link rel="stylesheet" href="./assets/css/archive.css">
+  <link rel="stylesheet" href="./assets/css/controls.css">
+  <link rel="stylesheet" href="./assets/css/mu3.css?v=2">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="page-frame" aria-hidden="true">
+    <span class="page-frame__tick page-frame__tick--tl"></span>
+    <span class="page-frame__tick page-frame__tick--tr"></span>
+    <span class="page-frame__tick page-frame__tick--bl"></span>
+    <span class="page-frame__tick page-frame__tick--br"></span>
+  </div>
+
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__rail ambient__rail--left">
+      <span class="ambient__beam"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+    </div>
+    <div class="ambient__rail ambient__rail--right">
+      <span class="ambient__beam"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+    </div>
+  </div>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="site-brand" href="./index.html">
+        <span class="site-brand__cn">印卡图鉴</span>
+        <span class="site-brand__en">SEGA Cardmaker Archive</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./ongeki.html" aria-current="page">音.击.</a>
+        <a href="./chunithm.html">中二节奏</a>
+        <a href="./maimai.html">舞萌 DX</a>
+        <a class="site-nav__cart" href="./cart.html">购物车 <span data-cart-count>0</span></a>
+      </nav>
+    </header>
+
+    <main id="main" class="site-main">
+      <header class="archive-head" aria-labelledby="archive-title">
+        <p class="archive-kicker">
+          <span>SEGA · Cardmaker</span>
+          <span class="archive-kicker__rule" aria-hidden="true"></span>
+          <span>Archive I</span>
+        </p>
+        <h1 class="archive-title" id="archive-title">音.击.</h1>
+        <p class="archive-latin">O.N.G.E.K.I.</p>
+        <p class="archive-lede">2892 张卡面</p>
+        <span class="archive-credit">方起覆膜印卡社 · QQ 群 965875838</span>
+      </header>
+
+      <section class="archive-toolbar" aria-label="筛选卡面">
+        <div class="filter-grid filter-grid--mu3">
+          <div class="field field--select deco-select" data-deco-select="rarity">
+            <span class="field__label" id="filter-rarity-label">稀有度</span>
+            <button class="deco-select__trigger" type="button" id="filter-rarity" role="combobox"
+              aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-rarity-panel"
+              aria-labelledby="filter-rarity-label filter-rarity-value">
+              <span class="deco-select__value" id="filter-rarity-value" data-deco-value>全部稀有度</span>
+              <span class="deco-select__chevron" aria-hidden="true"></span>
+            </button>
+            <div class="deco-select__panel" id="filter-rarity-panel" data-deco-panel role="listbox"
+              aria-labelledby="filter-rarity-label" hidden></div>
+          </div>
+
+          <div class="field field--select deco-select" data-deco-select="attribute">
+            <span class="field__label" id="filter-attribute-label">属性</span>
+            <button class="deco-select__trigger" type="button" id="filter-attribute" role="combobox"
+              aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-attribute-panel"
+              aria-labelledby="filter-attribute-label filter-attribute-value">
+              <span class="deco-select__value" id="filter-attribute-value" data-deco-value>全部属性</span>
+              <span class="deco-select__chevron" aria-hidden="true"></span>
+            </button>
+            <div class="deco-select__panel" id="filter-attribute-panel" data-deco-panel role="listbox"
+              aria-labelledby="filter-attribute-label" hidden></div>
+          </div>
+
+          <div class="field field--select deco-select" data-deco-select="version">
+            <span class="field__label" id="filter-version-label">卡面版本</span>
+            <button class="deco-select__trigger" type="button" id="filter-version" role="combobox"
+              aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-version-panel"
+              aria-labelledby="filter-version-label filter-version-value">
+              <span class="deco-select__value" id="filter-version-value" data-deco-value>全部版本</span>
+              <span class="deco-select__chevron" aria-hidden="true"></span>
+            </button>
+            <div class="deco-select__panel" id="filter-version-panel" data-deco-panel role="listbox"
+              aria-labelledby="filter-version-label" hidden></div>
+          </div>
+
+          <div class="field field--select deco-select" data-deco-select="school">
+            <span class="field__label" id="filter-school-label">学校 · 代表</span>
+            <button class="deco-select__trigger" type="button" id="filter-school" role="combobox"
+              aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-school-panel"
+              aria-labelledby="filter-school-label filter-school-value">
+              <span class="deco-select__value" id="filter-school-value" data-deco-value>全部学校 · 代表</span>
+              <span class="deco-select__chevron" aria-hidden="true"></span>
+            </button>
+            <div class="deco-select__panel" id="filter-school-panel" data-deco-panel role="listbox"
+              aria-labelledby="filter-school-label" hidden></div>
+          </div>
+
+          <div class="field field--select deco-select" data-deco-select="personality">
+            <span class="field__label" id="filter-personality-label">组合</span>
+            <button class="deco-select__trigger" type="button" id="filter-personality" role="combobox"
+              aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-personality-panel"
+              aria-labelledby="filter-personality-label filter-personality-value">
+              <span class="deco-select__value" id="filter-personality-value" data-deco-value>全部组合</span>
+              <span class="deco-select__chevron" aria-hidden="true"></span>
+            </button>
+            <div class="deco-select__panel" id="filter-personality-panel" data-deco-panel role="listbox"
+              aria-labelledby="filter-personality-label" hidden></div>
+          </div>
+
+          <div class="field field--select deco-select" data-deco-select="skill">
+            <span class="field__label" id="filter-skill-label">技能类型</span>
+            <button class="deco-select__trigger" type="button" id="filter-skill" role="combobox"
+              aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-skill-panel"
+              aria-labelledby="filter-skill-label filter-skill-value">
+              <span class="deco-select__value" id="filter-skill-value" data-deco-value>全部技能</span>
+              <span class="deco-select__chevron" aria-hidden="true"></span>
+            </button>
+            <div class="deco-select__panel" id="filter-skill-panel" data-deco-panel role="listbox"
+              aria-labelledby="filter-skill-label" hidden></div>
+          </div>
+
+          <div class="field field--select deco-select" data-deco-select="sort">
+            <span class="field__label" id="filter-sort-label">排序</span>
+            <button class="deco-select__trigger" type="button" id="filter-sort" role="combobox"
+              aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-sort-panel"
+              aria-labelledby="filter-sort-label filter-sort-value">
+              <span class="deco-select__value" id="filter-sort-value" data-deco-value>卡号顺序</span>
+              <span class="deco-select__chevron" aria-hidden="true"></span>
+            </button>
+            <div class="deco-select__panel" id="filter-sort-panel" data-deco-panel role="listbox"
+              aria-labelledby="filter-sort-label" hidden></div>
+          </div>
+        </div>
+
+        <div class="filter-grid filter-grid--mu3-search">
+          <label class="field field--search" for="filter-search">
+            <span>搜索</span>
+            <input id="filter-search" type="search" placeholder="卡名 / 角色名 / 卡号 / 称号 / 学校·代表 / 技能" autocomplete="off">
+          </label>
+          <button class="btn" id="filter-reset" type="button">重置筛选</button>
+        </div>
+
+        <div class="archive-status">
+          <p class="archive-count" id="result-count" role="status" aria-live="polite">正在读取卡面索引…</p>
+          <p class="archive-order" id="archive-order">按卡片 ID 升序 · 每页 24 张 · 构建期索引</p>
+        </div>
+      </section>
+
+      <noscript>
+        <section class="archive-empty">
+          <span class="archive-empty__mark" aria-hidden="true"></span>
+          <h2>需要启用脚本</h2>
+          <p>本图鉴的筛选、卡面预览与购物车需要 JavaScript。请在浏览器中启用后重新打开。</p>
+        </section>
+      </noscript>
+
+      <div class="archive-loading" id="archive-loading" role="status" aria-live="polite">
+        <div class="archive-loading__mark" aria-hidden="true"></div>
+        <p class="archive-loading__text" id="archive-loading-text">正在读取 2892 张卡面索引…</p>
+        <div class="archive-loading__bar" aria-hidden="true"><span id="archive-loading-bar"></span></div>
+      </div>
+
+      <div class="card-grid" id="card-grid" aria-busy="true"></div>
+
+      <section class="archive-empty" id="archive-empty" hidden>
+        <span class="archive-empty__mark" aria-hidden="true"></span>
+        <h2 id="empty-title">没有匹配的卡面</h2>
+        <p id="empty-text">换一组筛选条件，或清空搜索词后再试。</p>
+        <button class="btn" id="empty-reset" type="button">重置筛选</button>
+      </section>
+
+      <nav class="pager" id="pager" aria-label="图鉴分页" hidden></nav>
+    </main>
+
+    <footer class="site-footer">
+      <p>方起覆膜印卡社 · QQ 群 965875838</p>
+      <p>O.N.G.E.K.I. 卡面档案</p>
+    </footer>
+  </div>
+
+  <script src="./assets/js/asset-base.js?v=1" defer></script>
+  <script src="./assets/data/ongeki-meta.js?v=7" defer></script>
+  <script src="./assets/js/cart-store.js?v=2" defer></script>
+  <script src="./assets/js/site.js" defer></script>
+  <script src="./assets/js/deco-select.js" defer></script>
+  <script src="./assets/js/ongeki-data.js?v=3" defer></script>
+  <script src="./assets/js/ongeki-list.js?v=3" defer></script>
+</body>
+</html>

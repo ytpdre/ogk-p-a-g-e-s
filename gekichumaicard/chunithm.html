@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1a2e'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23dc355f'%3EO%3C/text%3E%3C/svg%3E">
+<title>中二节奏卡面档案 · 印卡图鉴</title>
+  <meta name="description" content="CHUNITHM 中二节奏卡面档案：350 张卡面，按分类、难度与角色名检索。">
+  <link rel="preload" href="./assets/fonts/ShanHaiYingLunGeTeW-2.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/site.css">
+  <link rel="stylesheet" href="./assets/css/archive.css">
+  <link rel="stylesheet" href="./assets/css/card.css">
+  <link rel="stylesheet" href="./assets/css/controls.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="page-frame" aria-hidden="true">
+    <span class="page-frame__tick page-frame__tick--tl"></span>
+    <span class="page-frame__tick page-frame__tick--tr"></span>
+    <span class="page-frame__tick page-frame__tick--bl"></span>
+    <span class="page-frame__tick page-frame__tick--br"></span>
+  </div>
+
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__rail ambient__rail--left">
+      <span class="ambient__beam"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+    </div>
+    <div class="ambient__rail ambient__rail--right">
+      <span class="ambient__beam"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+    </div>
+  </div>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="site-brand" href="./index.html">
+        <span class="site-brand__cn">印卡图鉴</span>
+        <span class="site-brand__en">SEGA Cardmaker Archive</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./ongeki.html">音.击.</a>
+        <a href="./chunithm.html" aria-current="page">中二节奏</a>
+        <a href="./maimai.html">舞萌 DX</a>
+        <a class="site-nav__cart" href="./cart.html">购物车 <span data-cart-count>0</span></a>
+      </nav>
+    </header>
+
+    <main id="main" class="site-main">
+      <header class="archive-head" aria-labelledby="archive-title">
+        <p class="archive-kicker">
+          <span>SEGA · Cardmaker</span>
+          <span class="archive-kicker__rule" aria-hidden="true"></span>
+          <span>Archive II</span>
+        </p>
+        <h1 class="archive-title" id="archive-title">中二节奏</h1>
+        <p class="archive-latin">CHUNITHM</p>
+        <p class="archive-lede">350 张卡面</p>
+        <span class="archive-credit">方起覆膜印卡社 · QQ 群 965875838</span>
+      </header>
+
+      <section class="archive-toolbar" aria-label="筛选卡面">
+        <div class="filter-grid">
+          <div class="field field--select deco-select" data-deco-select="category">
+            <span class="field__label" id="filter-category-label">分类</span>
+            <button class="deco-select__trigger" type="button" id="filter-category" role="combobox"
+              aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-category-panel"
+              aria-labelledby="filter-category-label filter-category-value">
+              <span class="deco-select__value" id="filter-category-value" data-deco-value>全部分类</span>
+              <span class="deco-select__chevron" aria-hidden="true"></span>
+            </button>
+            <div class="deco-select__panel" id="filter-category-panel" data-deco-panel role="listbox"
+              aria-labelledby="filter-category-label" hidden></div>
+          </div>
+
+          <div class="field field--select deco-select" data-deco-select="difficulty">
+            <span class="field__label" id="filter-difficulty-label">难度</span>
+            <button class="deco-select__trigger" type="button" id="filter-difficulty" role="combobox"
+              aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-difficulty-panel"
+              aria-labelledby="filter-difficulty-label filter-difficulty-value">
+              <span class="deco-select__value" id="filter-difficulty-value" data-deco-value>全部难度</span>
+              <span class="deco-select__chevron" aria-hidden="true"></span>
+            </button>
+            <div class="deco-select__panel" id="filter-difficulty-panel" data-deco-panel role="listbox"
+              aria-labelledby="filter-difficulty-label" hidden></div>
+          </div>
+
+          <label class="field field--search" for="filter-search">
+            <span>搜索</span>
+            <input id="filter-search" type="search" placeholder="角色名 / 卡片 ID / 技能名 / 技能详情" autocomplete="off">
+          </label>
+          <button class="btn" id="filter-reset" type="button">重置筛选</button>
+        </div>
+
+        <fieldset class="filter-ranges">
+          <legend>数值范围</legend>
+          <div class="range-field" data-range="miss">
+            <div class="range-field__head">
+              <span class="range-field__name">MISS</span>
+              <output class="range-field__value" id="range-miss-value">读取中</output>
+            </div>
+            <div class="range-field__track">
+              <span class="range-field__fill" id="range-miss-fill"></span>
+              <input class="range-field__input" id="range-miss-min" type="range" min="0" max="0" step="1" value="0" aria-label="MISS 最小值">
+              <input class="range-field__input" id="range-miss-max" type="range" min="0" max="0" step="1" value="0" aria-label="MISS 最大值">
+            </div>
+          </div>
+          <div class="range-field" data-range="combo">
+            <div class="range-field__head">
+              <span class="range-field__name">COMBO</span>
+              <output class="range-field__value" id="range-combo-value">读取中</output>
+            </div>
+            <div class="range-field__track">
+              <span class="range-field__fill" id="range-combo-fill"></span>
+              <input class="range-field__input" id="range-combo-min" type="range" min="0" max="0" step="1" value="0" aria-label="COMBO 最小值">
+              <input class="range-field__input" id="range-combo-max" type="range" min="0" max="0" step="1" value="0" aria-label="COMBO 最大值">
+            </div>
+          </div>
+          <div class="range-field" data-range="chain">
+            <div class="range-field__head">
+              <span class="range-field__name">CHAIN</span>
+              <output class="range-field__value" id="range-chain-value">读取中</output>
+            </div>
+            <div class="range-field__track">
+              <span class="range-field__fill" id="range-chain-fill"></span>
+              <input class="range-field__input" id="range-chain-min" type="range" min="0" max="0" step="1" value="0" aria-label="CHAIN 最小值">
+              <input class="range-field__input" id="range-chain-max" type="range" min="0" max="0" step="1" value="0" aria-label="CHAIN 最大值">
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="archive-status">
+          <p class="archive-count" id="result-count" role="status" aria-live="polite">正在读取 XML…</p>
+          <p class="archive-order">按卡片 ID 升序 · 每页 24 张 · XML 实时读取</p>
+        </div>
+      </section>
+
+      <noscript>
+        <section class="archive-empty">
+          <span class="archive-empty__mark" aria-hidden="true"></span>
+          <h2>需要启用脚本</h2>
+          <p>本图鉴的筛选、卡面合成与购物车需要 JavaScript。请在浏览器中启用后重新打开。</p>
+        </section>
+      </noscript>
+
+      <div class="archive-loading" id="archive-loading" role="status" aria-live="polite">
+        <div class="archive-loading__mark" aria-hidden="true"></div>
+        <p class="archive-loading__text" id="archive-loading-text">正在载入 350 张卡面数据…</p>
+        <div class="archive-loading__bar" aria-hidden="true"><span id="archive-loading-bar"></span></div>
+      </div>
+
+      <div class="card-grid" id="card-grid" aria-busy="true"></div>
+
+      <section class="archive-empty" id="archive-empty" hidden>
+        <span class="archive-empty__mark" aria-hidden="true"></span>
+        <h2 id="empty-title">没有匹配的卡面</h2>
+        <p id="empty-text">换一个分类或难度，或清空搜索词后再试。</p>
+        <button class="btn" id="empty-reset" type="button">重置筛选</button>
+      </section>
+
+      <nav class="pager" id="pager" aria-label="图鉴分页" hidden></nav>
+    </main>
+
+    <footer class="site-footer">
+      <p>方起覆膜印卡社 · QQ 群 965875838</p>
+      <p>CHUNITHM 卡面档案</p>
+    </footer>
+  </div>
+
+  <script src="./assets/js/asset-base.js?v=1" defer></script>
+  <script src="./assets/data/chunithm-meta.js" defer></script>
+  <script src="./assets/js/cart-store.js?v=2" defer></script>
+  <script src="./assets/js/site.js" defer></script>
+  <script src="./assets/js/deco-select.js" defer></script>
+  <script src="./assets/js/chunithm-data.js?v=2" defer></script>
+  <script src="./assets/js/card-render.js?v=5" defer></script>
+  <script src="./assets/js/chunithm-list.js?v=2" defer></script>
+</body>
+</html>

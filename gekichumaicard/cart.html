@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231a1a2e'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23dc355f'%3EO%3C/text%3E%3C/svg%3E">
+<title>购物车与订单 · 印卡图鉴</title>
+  <meta name="description" content="印卡图鉴购物车：三作卡面统一结算，核对 20 位卡号，填写收货信息并导出 Excel 订单。">
+  <link rel="preload" href="./assets/fonts/ShanHaiYingLunGeTeW-2.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/site.css">
+  <link rel="stylesheet" href="./assets/css/archive.css">
+  <link rel="stylesheet" href="./assets/css/cart.css">
+  <link rel="stylesheet" href="./assets/css/controls.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="page-frame" aria-hidden="true">
+    <span class="page-frame__tick page-frame__tick--tl"></span>
+    <span class="page-frame__tick page-frame__tick--tr"></span>
+    <span class="page-frame__tick page-frame__tick--bl"></span>
+    <span class="page-frame__tick page-frame__tick--br"></span>
+  </div>
+
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__rail ambient__rail--left">
+      <span class="ambient__beam"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+    </div>
+    <div class="ambient__rail ambient__rail--right">
+      <span class="ambient__beam"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+    </div>
+  </div>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="site-brand" href="./index.html">
+        <span class="site-brand__cn">印卡图鉴</span>
+        <span class="site-brand__en">SEGA Cardmaker Archive</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./ongeki.html">音.击.</a>
+        <a href="./chunithm.html">中二节奏</a>
+        <a href="./maimai.html">舞萌 DX</a>
+        <a class="site-nav__cart" href="./cart.html" aria-current="page">购物车 <span data-cart-count>0</span></a>
+      </nav>
+    </header>
+
+    <main id="main" class="site-main">
+      <a class="back-link" href="./index.html">返回图鉴总览</a>
+
+      <header class="archive-head cart-head" aria-labelledby="cart-title">
+        <p class="archive-kicker">
+          <span>SEGA &middot; Cardmaker</span>
+          <span class="archive-kicker__rule" aria-hidden="true"></span>
+          <span>Order Sheet</span>
+        </p>
+        <h1 class="archive-title" id="cart-title">购物车</h1>
+        <p class="archive-latin">Cart &amp; Order</p>
+        <p class="archive-lede">三作卡面统一结算 &middot; 请核对备注</p>
+      </header>
+
+      <p class="cart-status" id="cart-status" role="status" aria-live="polite">正在读取购物车…</p>
+
+      <div class="cart-layout" id="cart-layout" hidden>
+        <section class="cart-list" aria-labelledby="cart-list-title">
+          <div class="cart-list__head">
+            <h2 id="cart-list-title">商品清单</h2>
+            <span id="cart-count-label">0 项</span>
+          </div>
+
+          <div class="cart-items" id="cart-items"></div>
+
+          <div class="cart-list__foot">
+            <button class="cart-clear" id="cart-clear" type="button">清空购物车</button>
+            <a class="cart-continue" href="./index.html">继续挑选卡面</a>
+          </div>
+        </section>
+
+        <aside class="cart-aside" aria-label="订单摘要与收货信息">
+          <section class="cart-summary" aria-labelledby="summary-title">
+            <div class="cart-summary__head">
+              <h2 id="summary-title">订单摘要</h2>
+              <span>Order Summary</span>
+            </div>
+
+            <dl class="cart-summary__rows">
+              <div>
+                <dt>商品数量</dt>
+                <dd id="summary-qty">0 张</dd>
+              </div>
+              <div>
+                <dt>小计</dt>
+                <dd id="summary-subtotal">￥0</dd>
+              </div>
+            </dl>
+
+            <p class="cart-note">单价 CHUNITHM卡片大战 ￥3 / 张 · DXPass ￥6 / 张 · 音击卡 ￥6 / 张。运费与打包费另行确认，不包含在小计内。</p>
+          </section>
+
+          <section class="cart-shipping" aria-labelledby="shipping-title">
+            <div class="cart-shipping__head">
+              <h2 id="shipping-title">收货信息</h2>
+              <span>Shipping</span>
+            </div>
+
+            <form class="cart-form" id="shipping-form" novalidate>
+              <label class="field" for="ship-name">
+                <span>收货人姓名</span>
+                <input id="ship-name" name="name" type="text" autocomplete="name" maxlength="40"
+                  placeholder="请填写收货人姓名" required>
+              </label>
+
+              <label class="field" for="ship-phone">
+                <span>联系电话</span>
+                <input id="ship-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20"
+                  placeholder="请填写手机号或固定电话" required>
+              </label>
+
+              <label class="field" for="ship-address">
+                <span>收货地址</span>
+                <textarea id="ship-address" name="address" rows="3" autocomplete="street-address" maxlength="200"
+                  placeholder="省 / 市 / 区 / 详细地址" required></textarea>
+              </label>
+
+              <p class="field__error" id="shipping-error" role="alert" hidden></p>
+
+              <button class="btn btn--primary cart-export" id="export-order" type="submit">导出订单（Excel）</button>
+              <p class="cart-note cart-note--export">导出为 .xlsx，固定包含 CHUNITHM、maimai DX、O.N.G.E.K.I. 三个工作表；对应游戏没有卡片时保留空表，供印卡软件读取。</p>
+              <p class="cart-export-status" id="export-status" role="status" aria-live="polite"></p>
+            </form>
+          </section>
+        </aside>
+      </div>
+
+      <section class="archive-empty cart-empty" id="cart-empty" hidden>
+        <span class="archive-empty__mark" aria-hidden="true"></span>
+        <h2>购物车还是空的</h2>
+        <p>先到 CHUNITHM、maimai DX 或 音.击. 图鉴挑选卡面，填写 20 位卡号后即可加入。</p>
+        <a class="btn" href="./index.html">前往图鉴</a>
+      </section>
+
+      <noscript>
+        <section class="archive-empty">
+          <span class="archive-empty__mark" aria-hidden="true"></span>
+          <h2>需要启用脚本</h2>
+          <p>购物车与订单导出依赖 JavaScript 和浏览器本地存储。请在浏览器中启用后重新打开。</p>
+        </section>
+      </noscript>
+    </main>
+
+    <footer class="site-footer">
+      <p>方起覆膜印卡社 &middot; QQ 群 965875838</p>
+      <p>印卡订单</p>
+    </footer>
+  </div>
+
+  <script src="./assets/js/cart-store.js?v=2" defer></script>
+  <script src="./assets/js/site.js" defer></script>
+  <script src="./assets/js/xlsx-export.js" defer></script>
+  <script src="./assets/js/cart-page.js?v=7" defer></script>
+</body>
+</html>
