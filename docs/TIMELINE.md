@@ -56,3 +56,4 @@
 - 盘点工作区脚本，扫描敏感串（`ghp_`、`Bearer `、`GHT=`），确认脚本均从环境变量 `GHT` 读取令牌、无明文。
 - 整理为本目录下的研究文档与脚本归档，通过 Git Data API 提交到 `ytpdre/ogk-p-a-g-e-s` 的 `docs/` 与 `research/`（39 个文件，commit `18250bf`）。
 - 同批材料打包为 `ogk-research-docs.zip`（5,005,974 字节）上传至资源仓库 Release `v1` 作为补充资料，资产 `digest` 与本地 sha256 一致；经 gh.jsdelivr.fyi 与 gh-proxy.com 以 Range 请求抽查返回 206。
+- [2026-12-16] 多镜像站兜底与完全脱离主站改造：资源仓库 `ytpdre/ongeki` 重命名为 `ytpdre/ogk`，补抓 `guestArt.packs` 175 项卡面资源并打包为分片 6–8，索引升级 `v=2 files=13175 shards=8`；`player-assets.mjs` 传输层重写（7 个实测可用镜像 + 直连 GitHub 兜底、索引多源、小切片双站竞速、4MB LRU、失败清块重试）；修复 `totalOf` 误用 `sizes.indexOf` 导致末尾分片长度报错；线上实跑 10/10 通过、卡面 6/6 通过、零主站出网。
