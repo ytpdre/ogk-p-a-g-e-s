@@ -133,3 +133,65 @@ GitHub 的硬约束：单文件 100 MB、仓库不建议承载 GB 级二进制�
 - 单站不可靠（HTTP/2 断流、Range 取消、限流），故 7 个实测可用站按健康度动态排序 + 直连 GitHub 兜底。
 - 小切片（≤2 MB，选曲/卡面图）对最健康两站并发竞速，规避单站 5xx 导致的「选曲图片暂时无法加载」。
 - 索引加载同样多源化，并以 `files >= 13175` 拒绝旧版索引（v1 只有 13,000 项、缺卡面资源）。
+
+## 完全离线化到镜像站点：可用开源项目调研（2026-12-16）
+
+> 面向本项目（Unity WebGL 站点 13,175 资源 / 约 14 GB，Pages 页面 + Release 分片 + 多镜像兜底）的选型评估。
+> 已排除「只适用于纯静态博客」的方案，重点标注可直接借鉴或补强的部分。
+
+## 一、整站镜像与网页归档
+
+| 项目 | 定位 | 对本项目价值 | 结论 |
+| --- | --- | --- | --- |
+| ArchiveBox | 自托管归档全家桶，内置 Chromium/wget/yt-dlp，输出 HTML、PDF、截图、WARC | 抓取速度快慢不是关键，价值在 WARC 存证：可把每次线上验收的 HAR/WARC 落盘，日后复现 | 部分采用（只用于存证，不用于抓资源） |
+| SingleFile (CLI) | 单页压成一个自包含 HTML | 对 catalogue 驱动的 WebGL 站完全无效（资源是运行时按清单拉的） | 不采用 |
+| wget / wget2 / HTTrack | 递归爬链接 | 抓不到 Build/*.data、clip/<id>?bytes= 这类非链接资源；只能作为兜底补几个 HTML/CSS | 不采用为主路径 |
+| Browsertrix Crawler | Docker 化浏览器爬虫，产出 WARC/WACZ | 适合"页面级"保真存档，不适合 14 GB 二进制资源 | 可选存证 |
+| pywb | WARC 重放服务器 | 若要做"时间点存档站"可作二级站点 | 备选 |
+| wabac.js | 浏览器端归档重放 | 可让镜像站支持"打开某个 WARC 快照" | 备选 |
+| WARCIT | 目录 → WARC 打包 | 把已抓好的资源目录打成 WARC，用于长期保存 | 备选 |
+| monolith | 单文件 HTML + 内嵌资源 | 同 SingleFile | 不采用 |
+
+## 二、抓取引擎（关键差异所在）
+
+| 项目 | 定位 | 与本项目关系 |
+| --- | --- | --- |
+| **PlatoMml/HtmlGameDownloader** | 专抓 HTML5 / Unity WebGL / Flash 网页游戏离线下载，三层引擎：① 静态解析 HTML/CSS/JS（含 JS 拼接还原 `buildUrl + "/x.loader.js"`）② 路径镜像（本地目录结构 == URL 结构）③ **运行时懒补漏**（本地起 HTTP 服务，浏览器要什么就回源抓什么） | **最贴合本项目的思路参照**。其文档明确写"只做第 1 层时，Unity 的 Build/*.data.br 全部抓不到"。我们的实现等价于「清单驱动 + 校验」，其第 ③ 层正好补我们的盲区：清单外的漏网资源（如动态拼接 URL、二次请求的音频） |
+| Crawl4AI | AI 友好爬虫，自动发现链接、输出 Markdown/JSON | 适合抓数据，不适合抓二进制资源 | 
+| Crawlee | Node/Python 爬虫框架，带指纹与并发队列 | 若源站有反爬，可用其反向代理+指纹能力 | 
+| Scrapy + scrapy-playwright | Python 行业标准 | 大规模调度可参考，但本项目自写多线程已够用 | 
+| aria2 | 多连接下载 + 断点续传 | 抓取阶段可替换自写下载器，支持 `-x16 -s16` 与 `--continue`，对 OSS 提速明显 | **建议采纳** |
+| rclone | 多后端同步（S3/R2/B2/本地） | 若上二级对象存储，用它做镜像同步 | 建议采纳（若上 R2/B2） |
+
+## 三、分发与加速
+
+| 项目 | 说明 | 结论 |
+| --- | --- | --- |
+| hunshcn/gh-proxy | gh-proxy 事实标准，MIT，Python 版 + Cloudflare Workers 版，公共实例众多 | 已作为兜底链来源 |
+| asjdf/ghproxy | Cloudflare Workers 版 gh-proxy（支持 api/release/archive/clone，带 edge caching） | **建议自建**：公共站健康度不可控，自建 Worker 可固定为第一优先级 |
+| jsDelivr | npm/GitHub 文件 CDN | 已用于索引与小文件多源 |
+| Cloudflare Pages / Vercel / Netlify | 免费静态托管，单文件上限较宽松 | 可作为备用页面托管，摆脱单点 Pages |
+| IPFS (kubo) + Pinning（Pinata/web3.storage 类） | 内容寻址，可分片 pin，抗审查 | **建议做二级备份**：把 8 个分片 pin 一遍，获得与 GitHub 无关的第三条取回路径 |
+
+## 四、大文件搬运与校验
+
+| 项目 | 说明 | 结论 |
+| --- | --- | --- |
+| MrR0b0X/Download-Resumer（GitHub Actions 工具集） | aria2c 断点续传 + 自动压缩/分卷 + sha256sum -c 兼容校验 + 每 Release 附恢复说明 | 与本项目 `SHA256SUMS-v1.txt` + 分卷做法一致，可借鉴其"恢复说明"与 workflow 化 |
+| git-annex | 大文件内容寻址 + 多副本位置追踪 | 适合管理 14 GB 资产的多地副本，但学习成本高 | 备选 |
+| split + sha256sum | 最朴素的分卷与校验 | 已采用 | 
+| GitHub Action 限制 | 单任务 6 小时、单 Release 附件 2 GB（官方文档口径） | 佐证必须分片（我们每片 <1.91 GB） |
+
+## 五、对本项目的落地建议（按性价比排序）
+
+1. **自建 Cloudflare Worker 版 gh-proxy 作为第一优先级**：把 `gh.acmsz.top` 之类公共站从"主用"降为"备用"，消除第三方站点下线/限流风险。代码即 `asjdf/ghproxy` 或 `hunshcn/gh-proxy` 的 Workers 分支。
+2. **引入"运行时懒补漏"作为清单外兜底**：参考 HtmlGameDownloader 第 ③ 层，在 `player-assets.mjs` 未命中索引时，除回退同源静态路径外，增加"记录未命中路径 + 可选二次回源"，用真实游玩日志发现清单漏项，而不是靠猜。
+3. **IPFS 分片 pin 作第三条取回路径**：与 GitHub Release、自建 Worker 三方并存，任一失效仍可起站。
+4. **抓取阶段换 aria2 多连接**：对仍可用的源站补漏时，速度提升明显，且天然支持断点续传。
+5. **归档存证用 WARC**：每轮验收产出 HAR/WARC，落 `research/evidence/`，比截图更可复现。
+
+## 六、与用户提供清单（help-agent.md）的差异
+
+- 该清单聚焦"抓取 → 打包 → Release"的通用链路（ArchiveBox / SingleFile / wget / Crawl4AI / Crawlee / Scrapy / action-gh-release），对**纯静态站与数据站**成立。
+- 但其"sitemap 式爬链接"对 Unity WebGL 站会**系统性漏抓**：本项目实测只做静态解析时 `Build/*.data.br` 类资源全军覆没，必须靠 catalogue 清单 + 运行时回源。
+- 该清单未涉及本项目最吃紧的两件事：**超 2 GB 资产的分片托管与 Range 回填**、**多镜像站失败降级**。这两点才是"完全离线可用"的真正瓶颈。
