@@ -73,3 +73,55 @@ Warning（24 条 / 15 类）：
 2. 镜像站与原站报错逐条一致，启动链路上的功能等价性成立。
 3. 唯一实质差异在网络层：镜像站依赖 GitHub Releases + 多级加速站分片，单次加载约 147 MB、15~20 次请求取消/重试，耗时 195~260 s；原站同源直连成功轮 45~64 s。
 4. 「卡在 35%~38%」不是镜像站独有现象；后续验收应以「同一时段多轮复测成功率」为判据。
+
+## v2 全量验证（2026-12-16）
+
+对象：`https://ytpdre.github.io/ogk-p-a-g-e-s/`
+索引：`v=2`，`files=13175`，`shards=8`，594,493 bytes。
+
+### 线上实跑（真实浏览器环境，经索引 → Range → 分片回填）
+
+| 资源 | 结果 |
+| --- | --- |
+| chart 谱面 | OK（大小、sha256 一致） |
+| stage 场景 | OK |
+| clip 音频（`clip/<id>?bytes=` 端点） | OK |
+| bundle | OK |
+| data | OK |
+| wasm | OK |
+
+- 选曲/卡面小图：`cards 6/6 OK in 688ms`（双站竞速生效）。
+- 汇总：`total 10 OK / 0 FAIL`。
+- 出网域名统计：`gh.acmsz.top 20`、`gh-proxy.com 12`、`ytpdre.github.io 1`（索引同源兜底）。
+- 主站域名 `nameless`、`aliyuncs`（OSS）出现次数为 0，确认运行时完全脱离原站。
+
+### 分片校验
+
+| 分片 | 大小 |
+| --- | --- |
+| ogk-assets-0..4.bin | 原 13,000 资源主体（约 1.90/1.90/1.90/1.90/0.96 GB 量级） |
+| ogk-assets-6.bin | 1918.2 MB（卡面补抓） |
+| ogk-assets-7.bin | 1908.9 MB（卡面补抓） |
+| ogk-assets-8.bin | 1896.0 MB（卡面补抓） |
+
+- Release `v1` 资产：8 个分片 + `asset-index.json` + `ogk-pages-site.zip` + 研究资料 zip + `SHA256SUMS-v1.txt`（747 bytes）。
+- 上传后 GitHub 资产 `digest` 与本地 sha256 逐一核对；第 8 分片 `sha256:91ff4927bdb6b5ca4c6e3bfcddb008097a0a3f1f3e027142f1debe2f04fad967`。
+- 页面包 `ogk-pages-site.zip` 1,028,234 bytes，`sha256:64df63d7f7f9f76d86e4ab8133f649646f1918be463475f11c178261c83d8b5a`。
+- 校验清单 `SHA256SUMS-v1.txt` 上传 digest `sha256:103fac4c5e3b6e82a09ae5b5d8dcc7bb21e3fb07bffda80e5ddf72b7a5a62660`。
+
+### 部署与线上静态检查
+
+- 部署 commit：`8be8a2a03e5c18da1bbfd23e1f05237b980cb13c`，Pages 构建完成后 HTML 200、`player-assets.mjs` 200。
+- 线上代码 grep：`shardNames`、`gh.acmsz.top`、`v6.gh-proxy.com`、`cdn.gh-proxy.com`、`ytpdre/ogk` 均为 True；`ytpdre/ongeki`、`nameless`、`aliyuncs` 均为 False。
+- 线上 `MIN_FILES = 13175`，旧 v1 索引无法通过校验。
+- jsDelivr purge 后读回索引：`v=2 files=13175 bytes=594493`。
+
+### 末尾分片修复后复验
+
+- 修复前：`stage/st_9999` 报 `分块长度不符 1663628/4194304`（该资源落在第 8 分片尾部）。
+- 修复后：`OK 29052/29052`，与清单大小一致。
+
+### 已知非致命项
+
+- 无 GPU 的 headless 环境软件渲染开销大，首轮加载耗时偏高，多轮复跑可排除偶发慢轮。
+- 代理站偶发 HTTP/2 断流会触发 Range 重试，表现为单资源耗时抬升，不影响最终结果。
