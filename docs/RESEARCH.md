@@ -112,3 +112,24 @@ GitHub 的硬约束：单文件 100 MB、仓库不建议承载 GB 级二进制�
 2. 分片可切成更小块（例如 512 MB ×17），配合更细粒度的 Range 与 CDN 友好度，缩短首屏启动时间。
 3. 加速站链当前直连 github.com 基本失败，应改为「多加速站 + 自建对象存储」双通道。
 4. 抓取阶段可以引入断点续传清单，避免单点失败导致整批重跑（本次是靠单文件重试兜住的）。
+
+## 开源生态调研：加速站与抓取方案（2026-12-16）
+
+### 一、GitHub 文件加速站（gh-proxy 生态）
+
+- 上游事实标准是 **hunshcn/gh-proxy**（约 9.1k stars、2.4k forks，MIT），提供 Python 版与 Cloudflare Workers 单文件版；公共实例 `gh-proxy.com` 即基于它，`gh.acmsz.top`、`gh.monlor.com`、`v6.gh-proxy.com`、`cdn.gh-proxy.com` 同属该实现或其托管变体。
+- 其他形态：`ghproxy.net` / `ghproxy.cn`（另一套公共聚合）、`gh.jsdelivr.fyi`（jsDelivr 系）、`github.fxxk.dedyn.io`（自建反代）。
+- 社区清单（如 `lzwme/blog-examples` 的 ghproxy-sites）只能作为候选池，站点存活率波动大，必须实测筛选。
+- 实测硬门槛：`Range` 返回 206 且带 CORS，才能进入浏览器分片兜底链。`ghproxy.net`、`gh-proxy.net` 对 Release 资产返回 200 整包或非二进制内容，仅可用于 raw 索引；`gh.llkk.cc`、`github.moeyy.xyz`、`gh.scy.ink`、`ghfast.top`、`ghfile.geekertao.top`、`gh.ddlc.top`、`gh.idayer.com` 等实测 DNS 失败、超时或 401/403/429，未纳入。
+
+### 二、整站抓取方案
+
+- 社区最常用：`wget --mirror`（命令行首选）、HTTrack（GUI）、ArchiveBox（WARC 归档）、single-file（单页存档）、Playwright/CDP 脚本（现代 JS 站点）。
+- 本次结论：Unity WebGL 站点的资源不在 HTML 里，而是运行时按 catalogue 清单加载，且音频走 `clip/<id>?bytes=` 端点、卡面走 `cards/` 与 `Build/parts/illust-*`。`wget/HTTrack` 这类链接爬取工具**必然漏抓**，ArchiveBox/WARC 也无法还原运行时资源关系。
+- 因此采用「清单驱动抓取」：以 `catalogue` 声明的 13,175 项（路径 + 大小 + sha256）为准，从页面实际使用的 OSS 源多线程直取并逐文件校验，等价于自建 aria2 式下载器但带校验与特例规则。这是与社区通用工具的本质差异，也是本次能拿到 100% 覆盖的原因。
+
+### 三、兜底链设计依据
+
+- 单站不可靠（HTTP/2 断流、Range 取消、限流），故 7 个实测可用站按健康度动态排序 + 直连 GitHub 兜底。
+- 小切片（≤2 MB，选曲/卡面图）对最健康两站并发竞速，规避单站 5xx 导致的「选曲图片暂时无法加载」。
+- 索引加载同样多源化，并以 `files >= 13175` 拒绝旧版索引（v1 只有 13,000 项、缺卡面资源）。
