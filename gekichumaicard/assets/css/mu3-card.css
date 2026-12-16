@@ -1,0 +1,216 @@
+/* O.N.G.E.K.I. card canvas: 768 x 1052 logical card built from the MU3 blueprint,
+   scaled to its container. Mirrors card.css for CHUNITHM so detail pages match. */
+.mu3-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 768 / 1052;
+  overflow: hidden;
+  background: #0d0d18;
+  isolation: isolate;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.mu3-card__canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 768px;
+  height: 1052px;
+  transform-origin: top left;
+  transform: scale(var(--mu3-scale, 1));
+}
+
+.mu3-card__layer,
+.mu3-card__text,
+.mu3-card__group {
+  max-width: none;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.mu3-card__layer {
+  position: absolute;
+  display: block;
+}
+
+.mu3-card [hidden] {
+  display: none !important;
+}
+
+.mu3-card__layer--fill {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mu3-card__group {
+  position: absolute;
+  inset: 0;
+}
+
+.mu3-card__group > .mu3-card__layer {
+  position: absolute;
+}
+
+.mu3-card__text {
+  position: absolute;
+  z-index: 60;
+  display: flex;
+  overflow: hidden;
+  color: #ffffff;
+  font-family: 'SEGA MaruGothic DB', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+  font-weight: 400;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+  paint-order: stroke fill;
+}
+
+.mu3-card__name,
+.mu3-card__title,
+.mu3-card__mode {
+  z-index: 62;
+  overflow: visible;
+  line-height: 1.1;
+}
+
+.mu3-card__skill-title {
+  z-index: 62;
+}
+
+.mu3-card__skill-text {
+  z-index: 62;
+  display: block;
+  overflow: hidden;
+  white-space: pre-line;
+  text-shadow: none;
+}
+
+.mu3-card__card-number,
+.mu3-card__card-id,
+.mu3-card__tag {
+  z-index: 63;
+}
+
+.mu3-card__placeholder {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  top: 44%;
+  transform: translate(-50%, -50%);
+  padding: 14px 24px;
+  border: 1px solid var(--line-gold, rgba(212, 175, 55, 0.55));
+  background: rgba(13, 13, 24, 0.72);
+  color: var(--color-gold, #d4af37);
+  font-family: var(--font-display, serif);
+  font-size: 20px;
+  letter-spacing: 0.24em;
+  white-space: nowrap;
+}
+
+.mu3-card__watermark {
+  position: absolute;
+  z-index: 90;
+  inset: -12%;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+  transform: rotate(-28deg);
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.mu3-card__watermark span {
+  width: 50%;
+  padding: 18px 0;
+  text-align: center;
+  font-family: 'SEGA MaruGothic DB', sans-serif;
+  font-size: 54px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.72);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 440px) {
+  .mu3-card__watermark span {
+    padding: 12px 0;
+    font-size: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mu3-card__canvas {
+    transition: none;
+  }
+}
+/* O.N.G.E.K.I. holo (镭射) overlay.
+   The mask is generated at runtime by mu3-holo.js from MU3Holo.ocdocument:
+   dark foil artwork becomes opaque, white protection shapes erase it. */
+.mu3-card__holo {
+  position: absolute;
+  inset: 0;
+  z-index: 55;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.mu3-card__holo-layer {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background-image: var(--mu3-holo-sheet,
+    linear-gradient(75deg,
+      #f0d37a 0%, #c5e88a 9%, #7fe0c6 18%, #7fc6ef 27%,
+      #9aa8f2 36%, #c78fe0 45%, #ef8fbc 54%, #f0d37a 63%,
+      #c5e88a 72%, #7fe0c6 81%, #7fc6ef 90%, #9aa8f2 100%));
+  background-size: 145% 145%;
+  background-position: 30% 18%;
+  filter: brightness(1.22) contrast(1.45) saturate(0.95);
+  -webkit-mask-image: var(--mu3-holo-mask);
+  mask-image: var(--mu3-holo-mask);
+  -webkit-mask-mode: alpha;
+  mask-mode: alpha;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  transition: opacity 0.4s ease;
+}
+
+.mu3-card__holo-layer--bottom {
+  mix-blend-mode: color-dodge;
+}
+
+.mu3-card__holo-layer--middle {
+  mix-blend-mode: overlay;
+  filter: brightness(1.06) contrast(1.5) saturate(1.08);
+}
+
+.mu3-card__holo-layer--top {
+  mix-blend-mode: multiply;
+}
+
+.mu3-card__holo-layer--glare {
+  background-image:
+    radial-gradient(circle at 28% 16%, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0.14) 26%, rgba(255, 255, 255, 0) 48%),
+    linear-gradient(115deg, rgba(255, 255, 255, 0) 40%, rgba(255, 255, 255, 0.22) 50%, rgba(255, 255, 255, 0) 60%);
+  background-size: 100% 100%;
+  filter: none;
+  mix-blend-mode: soft-light;
+}
+
+.mu3-card__holo.is-ready .mu3-card__holo-layer--bottom { opacity: 0.9; }
+.mu3-card__holo.is-ready .mu3-card__holo-layer--middle { opacity: 0.62; }
+.mu3-card__holo.is-ready .mu3-card__holo-layer--top { opacity: 0.58; }
+.mu3-card__holo.is-ready .mu3-card__holo-layer--glare { opacity: 0.45; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mu3-card__holo-layer {
+    transition: none;
+  }
+}

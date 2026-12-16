@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a1a2e">
+  <title>卡面定制 · maimai DX · 印卡图鉴</title>
+  <meta name="description" content="maimai DX 卡面定制：五款 Pass、DX Rating、用户名与卡号预览。">
+  <link rel="preload" href="./assets/fonts/ShanHaiYingLunGeTeW-2.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/site.css">
+  <link rel="stylesheet" href="./assets/css/archive.css">
+  <link rel="stylesheet" href="./assets/css/mai-card.css?v=6">
+  <link rel="stylesheet" href="./assets/css/controls.css">
+  <link rel="stylesheet" href="./assets/css/mai.css">
+  <link rel="stylesheet" href="./assets/css/holo.css?v=1">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="page-frame" aria-hidden="true">
+    <span class="page-frame__tick page-frame__tick--tl"></span>
+    <span class="page-frame__tick page-frame__tick--tr"></span>
+    <span class="page-frame__tick page-frame__tick--bl"></span>
+    <span class="page-frame__tick page-frame__tick--br"></span>
+  </div>
+
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__rail ambient__rail--left">
+      <span class="ambient__beam"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+    </div>
+    <div class="ambient__rail ambient__rail--right">
+      <span class="ambient__beam"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+    </div>
+  </div>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="site-brand" href="./index.html">
+        <span class="site-brand__cn">印卡图鉴</span>
+        <span class="site-brand__en">SEGA Cardmaker Archive</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./ongeki.html">音.击.</a>
+        <a href="./chunithm.html">中二节奏</a>
+        <a href="./maimai.html" aria-current="page">舞萌 DX</a>
+        <a class="site-nav__cart" href="./cart.html">购物车 <span data-cart-count>0</span></a>
+      </nav>
+    </header>
+
+    <main id="main" class="site-main">
+      <a class="back-link" href="./maimai.html">返回 maimai DX 图鉴</a>
+
+      <div class="archive-loading" id="detail-loading" role="status" aria-live="polite">
+        <div class="archive-loading__mark" aria-hidden="true"></div>
+        <p class="archive-loading__text">正在载入卡面数据…</p>
+      </div>
+
+      <div id="detail-root" hidden>
+        <section class="detail-shell" aria-labelledby="detail-name">
+          <div class="detail-preview">
+            <div id="card-preview"></div>
+            <p class="detail-preview__hint">SAMPLE 水印预览 · 卡图不可下载</p>
+          </div>
+
+          <div class="detail-info">
+            <div>
+              <p class="detail-kicker">maimai DX · Card Record</p>
+              <h1 class="detail-name" id="detail-name"></h1>
+              <div class="detail-badges">
+                <span class="badge" id="detail-version"></span>
+                <span class="badge" id="detail-pass"></span>
+              </div>
+              <p class="detail-id">卡片 ID <span id="detail-id">—</span> · 区域 <span id="detail-area">—</span></p>
+              <p class="detail-id">Unique ID <span id="detail-unique">—</span></p>
+            </div>
+
+            <p class="detail-price">
+              <strong id="detail-price">￥6</strong>
+              <span>每张 · 不含运费与打包费</span>
+            </p>
+
+            <dl class="detail-stats">
+              <div class="detail-stat">
+                <dt>版本</dt>
+                <dd id="detail-version-stat">—</dd>
+              </div>
+              <div class="detail-stat">
+                <dt>区域</dt>
+                <dd id="detail-area-stat">—</dd>
+              </div>
+              <div class="detail-stat">
+                <dt>Unique</dt>
+                <dd id="detail-unique-stat">—</dd>
+              </div>
+            </dl>
+
+            <section class="detail-buy" aria-labelledby="buy-title">
+              <div class="detail-buy__head">
+                <h2 id="buy-title">定制卡面</h2>
+                <span>Rating、用户名与卡号必填</span>
+              </div>
+
+              <fieldset class="mai-fieldset mai-rating">
+                <legend>DX Rating</legend>
+                <div class="mai-rating__row">
+                  <div class="mai-seg" role="group" aria-label="Rating 版本">
+                    <label>
+                      <input type="radio" name="rating-mode" value="b50" checked>
+                      <span>B50</span>
+                    </label>
+                    <label>
+                      <input type="radio" name="rating-mode" value="b40">
+                      <span>B40</span>
+                    </label>
+                  </div>
+                  <label class="field" for="rating-input">
+                    <span>Rating（0–99999）</span>
+                    <input id="rating-input" type="text" inputmode="numeric" maxlength="5"
+                      placeholder="例：16668" autocomplete="off" spellcheck="false"
+                      aria-describedby="rating-hint rating-error">
+                    <small class="field__hint" id="rating-hint">B50 / B40 共用输入；预览按所选版本取色。</small>
+                    <small class="field__error" id="rating-error" role="alert" hidden></small>
+                  </label>
+                </div>
+                <p class="mai-rating__tier" id="rating-tier">White · 白</p>
+              </fieldset>
+
+              <fieldset class="mai-fieldset mai-pass">
+                <legend>Pass / 卡框</legend>
+                <div class="mai-pass__grid">
+                  <label class="mai-pass__option" data-pass-option="gold">
+                    <input type="radio" name="pass" value="gold" checked>
+                    <span class="mai-pass__body"><strong>Gold</strong><small>LevelUp</small></span>
+                  </label>
+                  <label class="mai-pass__option" data-pass-option="goldOld" hidden>
+                    <input type="radio" name="pass" value="goldOld">
+                    <span class="mai-pass__body"><strong>Gold</strong><small>PowerUp</small></span>
+                  </label>
+                  <label class="mai-pass__option" data-pass-option="silver" hidden>
+                    <input type="radio" name="pass" value="silver">
+                    <span class="mai-pass__body"><strong>Silver</strong></span>
+                  </label>
+                  <label class="mai-pass__option" data-pass-option="bronze" hidden>
+                    <input type="radio" name="pass" value="bronze">
+                    <span class="mai-pass__body"><strong>Bronze</strong></span>
+                  </label>
+                  <label class="mai-pass__option" data-pass-option="freedom">
+                    <input type="radio" name="pass" value="freedom">
+                    <span class="mai-pass__body"><strong>Freedom</strong></span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="mai-form__row">
+                <label class="field" for="username-input">
+                  <span>用户名</span>
+                  <input id="username-input" type="text" maxlength="8" placeholder="例：maimaiDX"
+                    autocomplete="off" spellcheck="false" aria-describedby="username-hint username-error">
+                  <small class="field__hint" id="username-hint">1–8 字符；英文、数字、假名与符号，不可使用汉字。</small>
+                  <small class="field__error" id="username-error" role="alert" hidden></small>
+                </label>
+
+                <label class="field" for="friend-code">
+                  <span>好友码（选填）</span>
+                  <input id="friend-code" type="text" inputmode="numeric" maxlength="15"
+                    placeholder="最多 15 位数字" autocomplete="off" spellcheck="false"
+                    aria-describedby="friend-hint friend-error">
+                  <small class="field__hint" id="friend-hint">最多 15 位数字，可留空；留空时叠加「无好友码」标记。</small>
+                  <small class="field__error" id="friend-error" role="alert" hidden></small>
+                </label>
+              </div>
+
+              <label class="field" for="card-number">
+                <span>20 位卡号</span>
+                <input id="card-number" type="text" inputmode="numeric" maxlength="24"
+                  placeholder="请输入实体卡的 20 位数字" autocomplete="off" spellcheck="false"
+                  aria-describedby="card-hint card-error">
+                <small class="field__hint" id="card-hint">仅输入数字，需填满 20 位。</small>
+                <small class="field__error" id="card-error" role="alert" hidden></small>
+              </label>
+
+              <div class="detail-buy__row">
+                <div class="field">
+                  <span id="qty-label">数量</span>
+                  <div class="qty" role="group" aria-labelledby="qty-label">
+                    <button type="button" id="qty-minus" aria-label="减少数量">−</button>
+                    <input id="qty-input" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="数量">
+                    <button type="button" id="qty-plus" aria-label="增加数量">+</button>
+                  </div>
+                </div>
+                <p class="detail-buy__unit">单价 <span id="unit-price">￥6</span> / 张</p>
+              </div>
+
+              <div class="detail-buy__summary">
+                <span>小计（不含运费）</span>
+                <strong id="line-total">￥6</strong>
+              </div>
+
+              <button class="btn btn--primary" id="add-cart" type="button">加入购物车</button>
+              <p class="detail-buy__note">价格为每张 ￥6，不含运费与打包费。同一卡面的不同 Pass、Rating、用户名、好友码与卡号会作为不同商品行。</p>
+              <p class="detail-success" id="add-success" role="status" aria-live="polite" hidden></p>
+            </section>
+          </div>
+        </section>
+      </div>
+
+      <section class="archive-empty" id="detail-error" hidden>
+        <span class="archive-empty__mark" aria-hidden="true"></span>
+        <h2>没有找到这张卡面</h2>
+        <p id="detail-error-text">卡片 ID 缺失或不在当前数据中。请从图鉴列表重新进入。</p>
+        <a class="btn" href="./maimai.html">返回图鉴</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>方起覆膜印卡社 · QQ 群 965875838</p>
+      <p>maimai DX 卡面档案</p>
+    </footer>
+  </div>
+
+  <script src="./assets/js/asset-base.js?v=1" defer></script>
+  <script src="./assets/js/maimai-data.js?v=3" defer></script>
+  <script src="./assets/js/cart-store.js?v=2" defer></script>
+  <script src="./assets/js/site.js" defer></script>
+  <script src="./assets/js/mai-holo.js?v=17" defer></script>
+  <script src="./assets/js/mai-card.js?v=17" defer></script>
+  <script src="./assets/js/maimai-detail.js?v=2" defer></script>
+</body>
+</html>

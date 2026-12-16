@@ -1,0 +1,42 @@
+/* Unified holo (镭射) color sheet for MAIMAI DX and O.N.G.E.K.I.
+   Both detail pages share one 8-color horizontal rainbow that slowly slides,
+   at 80% opacity. The per-game masks still decide where the foil shows.
+   Loaded after mai-card.css / mu3-card.css so these rules win. */
+
+:root {
+  --holo-gradient: linear-gradient(90deg,
+    #f38181 0%, #ea86c6 12.5%, #b09ff7 25%, #51b8fc 37.5%,
+    #00c5d3 50%, #5bc899 62.5%, #a6c06f 75%, #e1b172 87.5%, #f38181 100%);
+  --holo-opacity: 0.75;
+  --holo-cycle: 15s;
+}
+
+@keyframes holo-drift {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+
+.mai-card__holo-layer,
+.mu3-card__holo-layer:not(.mu3-card__holo-layer--glare) {
+  background-image: var(--holo-gradient);
+  background-size: 200% 100%;
+  background-position: 0% 50%;
+  background-repeat: repeat;
+  filter: none;
+  animation: holo-drift var(--holo-cycle) linear infinite;
+}
+
+.mai-card__holo-layer.is-ready {
+  opacity: var(--holo-opacity);
+}
+
+.mu3-card__holo.is-ready .mu3-card__holo-layer:not(.mu3-card__holo-layer--glare) {
+  opacity: var(--holo-opacity);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mai-card__holo-layer,
+  .mu3-card__holo-layer {
+    animation: none;
+  }
+}

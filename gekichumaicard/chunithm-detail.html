@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a1a2e">
+  <title>卡面详情 · 中二节奏 · 印卡图鉴</title>
+  <meta name="description" content="CHUNITHM 卡面详情：角色、分类、难度、三围数据与技能全文。">
+  <link rel="preload" href="./assets/fonts/ShanHaiYingLunGeTeW-2.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/base.css">
+  <link rel="stylesheet" href="./assets/css/site.css">
+  <link rel="stylesheet" href="./assets/css/archive.css">
+  <link rel="stylesheet" href="./assets/css/card.css">
+  <link rel="stylesheet" href="./assets/css/controls.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="page-frame" aria-hidden="true">
+    <span class="page-frame__tick page-frame__tick--tl"></span>
+    <span class="page-frame__tick page-frame__tick--tr"></span>
+    <span class="page-frame__tick page-frame__tick--bl"></span>
+    <span class="page-frame__tick page-frame__tick--br"></span>
+  </div>
+
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient__rail ambient__rail--left">
+      <span class="ambient__beam"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+    </div>
+    <div class="ambient__rail ambient__rail--right">
+      <span class="ambient__beam"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+      <span class="ambient__node"></span>
+    </div>
+  </div>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="site-brand" href="./index.html">
+        <span class="site-brand__cn">印卡图鉴</span>
+        <span class="site-brand__en">SEGA Cardmaker Archive</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./ongeki.html">音.击.</a>
+        <a href="./chunithm.html" aria-current="page">中二节奏</a>
+        <a href="./maimai.html">舞萌 DX</a>
+        <a class="site-nav__cart" href="./cart.html">购物车 <span data-cart-count>0</span></a>
+      </nav>
+    </header>
+
+    <main id="main" class="site-main">
+      <a class="back-link" href="./chunithm.html">返回 CHUNITHM 图鉴</a>
+
+      <div class="archive-loading" id="detail-loading" role="status" aria-live="polite">
+        <div class="archive-loading__mark" aria-hidden="true"></div>
+        <p class="archive-loading__text">正在载入卡面数据…</p>
+      </div>
+
+      <div id="detail-root" hidden>
+        <section class="detail-shell" aria-labelledby="detail-name">
+          <div class="detail-preview">
+            <div id="card-preview"></div>
+            <p class="detail-preview__hint">SAMPLE 水印预览 · 卡图不可下载</p>
+          </div>
+
+          <div class="detail-info">
+            <div>
+              <p class="detail-kicker">CHUNITHM · Card Record</p>
+              <h1 class="detail-name" id="detail-name"></h1>
+              <div class="detail-badges">
+                <span class="badge" id="detail-category"></span>
+                <span class="badge" id="detail-difficulty"></span>
+              </div>
+              <p class="detail-id">卡片 ID <span id="detail-id">—</span></p>
+            </div>
+
+            <p class="detail-price">
+              <strong id="detail-price">￥3</strong>
+              <span>每张 · 不含运费与打包费</span>
+            </p>
+
+            <dl class="detail-stats">
+              <div class="detail-stat">
+                <dt>MISS</dt>
+                <dd id="detail-miss">00</dd>
+              </div>
+              <div class="detail-stat">
+                <dt>COMBO</dt>
+                <dd id="detail-combo">000</dd>
+              </div>
+              <div class="detail-stat">
+                <dt>CHAIN</dt>
+                <dd id="detail-chain">000</dd>
+              </div>
+            </dl>
+
+            <section class="detail-skill" aria-labelledby="skill-label">
+              <p class="detail-skill__label" id="skill-label">SKILL</p>
+              <h2 class="detail-skill__name" id="detail-skill-name"></h2>
+              <p class="detail-skill__text" id="detail-skill-text"></p>
+            </section>
+
+            <section class="detail-buy" aria-labelledby="buy-title">
+              <div class="detail-buy__head">
+                <h2 id="buy-title">加入购物车</h2>
+                <span>20 位卡号必填</span>
+              </div>
+
+              <label class="field" for="card-number">
+                <span>20 位卡号</span>
+                <input id="card-number" type="text" inputmode="numeric" maxlength="24" data-max-digits="20"
+                  placeholder="请输入实体卡的 20 位数字" autocomplete="off" spellcheck="false">
+                <span class="field__hint">最多 20 位数字；仅用于核对实体卡。</span>
+              </label>
+              <p class="field__error" id="card-error" role="alert" hidden></p>
+
+              <div class="detail-buy__row">
+                <div class="field">
+                  <span id="qty-label">数量</span>
+                  <div class="qty" role="group" aria-labelledby="qty-label">
+                    <button type="button" id="qty-minus" aria-label="减少数量">−</button>
+                    <input id="qty-input" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="数量">
+                    <button type="button" id="qty-plus" aria-label="增加数量">+</button>
+                  </div>
+                </div>
+                <p class="detail-buy__unit">单价 <span id="unit-price">￥3</span> / 张</p>
+              </div>
+
+              <div class="detail-buy__summary">
+                <span>小计（不含运费）</span>
+                <strong id="line-total">￥3</strong>
+              </div>
+
+              <button class="btn btn--primary" id="add-cart" type="button">加入购物车</button>
+              <p class="detail-buy__note">价格为每张 ￥3，不含运费与打包费。加入后可在购物车中统一填写收货信息并导出订单。</p>
+              <p class="detail-success" id="add-success" role="status" aria-live="polite" hidden></p>
+            </section>
+          </div>
+        </section>
+      </div>
+
+      <section class="archive-empty" id="detail-error" hidden>
+        <span class="archive-empty__mark" aria-hidden="true"></span>
+        <h2>没有找到这张卡面</h2>
+        <p id="detail-error-text">卡片 ID 缺失或不在当前数据中。请从图鉴列表重新进入。</p>
+        <a class="btn" href="./chunithm.html">返回图鉴</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>方起覆膜印卡社 · QQ 群 965875838</p>
+      <p>CHUNITHM 卡面档案</p>
+    </footer>
+  </div>
+
+  <script src="./assets/js/asset-base.js?v=1" defer></script>
+  <script src="./assets/data/chunithm-meta.js" defer></script>
+  <script src="./assets/js/cart-store.js?v=2" defer></script>
+  <script src="./assets/js/site.js" defer></script>
+  <script src="./assets/js/chunithm-data.js?v=2" defer></script>
+  <script src="./assets/js/card-render.js?v=5" defer></script>
+  <script src="./assets/js/chunithm-detail.js?v=3" defer></script>
+</body>
+</html>
