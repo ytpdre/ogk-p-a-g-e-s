@@ -85,6 +85,7 @@
               </div>
               <p class="detail-id">卡片 ID <span id="detail-id">—</span> · 区域 <span id="detail-area">—</span></p>
               <p class="detail-id">Unique ID <span id="detail-unique">—</span></p>
+              <button class="detail-preview__hint save-card-btn" id="saveCardBtn" type="button" style="cursor:pointer;background:#1a2e24;border:1px solid #8fe8bd;color:#8fe8bd;border-radius:8px;padding:9px 18px;font-size:13px;font-weight:700;margin-top:8px">💾 保存卡面为图片</button>
             </div>
 
             <p class="detail-price">
@@ -235,8 +236,26 @@
   <script src="./assets/js/maimai-data.js?v=3" defer></script>
   <script src="./assets/js/cart-store.js?v=2" defer></script>
   <script src="./assets/js/site.js" defer></script>
-  <script src="./assets/js/mai-holo.js?v=17" defer></script>
-  <script src="./assets/js/mai-card.js?v=17" defer></script>
-  <script src="./assets/js/maimai-detail.js?v=2" defer></script>
+  <script src="./assets/js/mai-holo.js?v=30" defer></script>
+  <script src="./assets/js/mai-card.js?v=30" defer></script>
+  <script src="./assets/js/maimai-detail.js?v=20" defer></script>
+<script src="./assets/js/card-export.js?v=2"></script>
+<script>
+(function(){
+  function bind(){
+    var b=document.getElementById('saveCardBtn');
+    if(b) b.addEventListener('click',function(){
+      if(!window.saveCardAsPNG){alert('导出脚本未加载');return;}
+      var old=b.textContent; b.textContent='正在生成…';
+      var name=document.title.replace(/[\\/:*?"<>|]/g,'_').slice(0,40)||'card';
+      window.saveCardAsPNG('#card-preview', name+'.png').then(function(r){
+        b.textContent='✓ 已保存 ('+r.w+'×'+r.h+')';
+        setTimeout(function(){b.textContent=old;},2500);
+      }).catch(function(e){ b.textContent='导出失败'; alert('导出失败：'+e.message); setTimeout(function(){b.textContent=old;},2500); });
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',bind); else bind();
+})();
+</script>
 </body>
 </html>
