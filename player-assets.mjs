@@ -757,11 +757,13 @@ const __OGK = (() => {
     'https://v6.gh-proxy.com/',
     'https://cdn.gh-proxy.com/'
   ];
-  const PROXIES = globalThis.__OGK_SRC__ || ACC.map(p => p + REPO).concat([REPO]);
-  const IDX_SRC = globalThis.__OGK_IDX__ || ACC.slice(0, 6).map(p => p + RAW).concat([
+  // AtomGit 主链优先，GitHub 系整链保留作为兜底（双管齐下）。
+  const uniq = a => a.filter((x, i) => a.indexOf(x) === i);
+  const PROXIES = uniq((globalThis.__OGK_SRC__ || []).concat(ACC.map(p => p + REPO)).concat([REPO]));
+  const IDX_SRC = uniq((globalThis.__OGK_IDX__ || []).concat(ACC.slice(0, 6).map(p => p + RAW)).concat([
     'https://cdn.jsdelivr.net/gh/' + PAGES + '@main/asset-index.json',
     RAW, ''
-  ]);
+  ]));
   // 结构校验：低于此文件数视为残缺或旧版索引（v1 只有 13000 项，缺卡面资源），继续换下一个源。
   const MIN_FILES = 13175;
   const orig = globalThis.fetch.bind(globalThis);
