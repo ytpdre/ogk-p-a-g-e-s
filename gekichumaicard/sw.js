@@ -52,7 +52,6 @@ const REL = {
     'https://gh-proxy.org/',
     'https://gh.monlor.com/',
     'https://gh.jsdelivr.fyi/',
-    'https://gh-proxy.com/'
   ],
   block: 4 << 20,
   minFiles: 8000
