@@ -758,7 +758,6 @@ const __OGK = (() => {
     'https://gh-proxy.org/',
     'https://gh.monlor.com/',
     'https://gh.jsdelivr.fyi/',
-    'https://gh-proxy.com/'
   ];
   // AtomGit 主链优先，GitHub 系整链保留作为兜底（双管齐下）。
   const uniq = a => a.filter((x, i) => a.indexOf(x) === i);
