@@ -746,17 +746,18 @@ const __OGK = (() => {
   const REPO = 'https://github.com/ytpdre/ogk/releases/download/v1/';
   const PAGES = 'ytpdre/ogk-p-a-g-e-s';
   const RAW = 'https://raw.githubusercontent.com/' + PAGES + '/main/asset-index.json';
-  // gh-proxy 类镜像站（实测对本仓库 Release 返回 Range 206 且带 CORS），按健康度动态排序；
+  // gh-proxy 类镜像站（实测对本仓库 Release 返回 Range 206 且带 CORS），按 1MB Range 实测耗时升序排列，运行期再按健康度动态排序；
   // 列表顺序按本轮 1MB Range 实测耗时排定，健康度计数会在此基础上动态降权。
-  // ghproxy.net / gh-proxy.net 实测对 Release 分片不返回 206 或无 CORS，不纳入传输层。
+  // ghproxy.net / gh-proxy.net 实测对 Release 分片不返回 206 或无 CORS；cdn.gh-proxy.com / v6.gh-proxy.com 现返回 302 且缺 ACAO，已剔除，改用 cdn.gh-proxy.org / v6.gh-proxy.org。
   const ACC = [
-    'https://cdn.gh-proxy.com/',
-    'https://gh.monlor.com/',
-    'https://gh-proxy.org/',
-    'https://gh.jsdelivr.fyi/',
-    'https://v6.gh-proxy.com/',
+    'https://cdn.gh-proxy.org/',
+    'https://gh-proxy.com/',
     'https://gh.acmsz.top/',
     'https://github.fxxk.dedyn.io/',
+    'https://v6.gh-proxy.org/',
+    'https://gh-proxy.org/',
+    'https://gh.monlor.com/',
+    'https://gh.jsdelivr.fyi/',
     'https://gh-proxy.com/'
   ];
   // AtomGit 主链优先，GitHub 系整链保留作为兜底（双管齐下）。
