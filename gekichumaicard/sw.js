@@ -44,13 +44,14 @@ const REL = {
   tag: 'geki-v1',
   base: 'https://github.com/ytpdre/ogk-p-a-g-e-s/releases/download/geki-v1/',
   mirrors: [
-    'https://gh.acmsz.top/',
-    'https://gh-proxy.com/',
-    'https://gh.jsdelivr.fyi/',
     'https://cdn.gh-proxy.com/',
-    'https://github.fxxk.dedyn.io/',
+    'https://gh.monlor.com/',
+    'https://gh-proxy.org/',
+    'https://gh.jsdelivr.fyi/',
     'https://v6.gh-proxy.com/',
-    'https://gh.monlor.com/'
+    'https://gh.acmsz.top/',
+    'https://github.fxxk.dedyn.io/',
+    'https://gh-proxy.com/'
   ],
   block: 4 << 20,
   minFiles: 8000
