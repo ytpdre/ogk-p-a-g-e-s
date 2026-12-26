@@ -32,6 +32,178 @@ const ATOM = {
   prefix: 'arcade/sega/gekichumai/ongeki/ogk-p-a-g-e-s/gekichumaicard/'
 };
 
+/* ---------- GitHub Releases 分片源（第一优先加速通道） ----------
+ * 图片/字体/数据由 GitHub Actions 在工作流内打包成 geki-assets-*.bin 并挂到
+ * Release geki-v1，SW 按 geki-index.json 的偏移做 Range 读取：
+ *   命中块 → 内存 LRU；镜像站按健康度排序，失败自动换站并回落 Contents API。
+ * 相比逐文件 Contents API（一次请求一个文件、base64 解包），
+ * 分片 + 4MB 块读取把同屏几十张卡面的请求数压到个位数。
+ * ---------------------------------------------------------- */
+const REL = {
+  repo: 'ytpdre/ogk-p-a-g-e-s',
+  tag: 'geki-v1',
+  base: 'https://github.com/ytpdre/ogk-p-a-g-e-s/releases/download/geki-v1/',
+  mirrors: [
+    'https://gh.acmsz.top/',
+    'https://gh-proxy.com/',
+    'https://gh.jsdelivr.fyi/',
+    'https://cdn.gh-proxy.com/',
+    'https://github.fxxk.dedyn.io/',
+    'https://v6.gh-proxy.com/',
+    'https://gh.monlor.com/'
+  ],
+  block: 4 << 20,
+  minFiles: 8000
+};
+const GIDX_CACHE = 'ogk-geki-index-v1';
+const REL_LRU = 24;
+const relBlocks = new Map();
+const relBad = new Map();
+
+function relGood(base) {
+  const o = relBad.get(base);
+  if (o) relBad.set(base, { n: Math.max(0, o.n - 1), t: Date.now() });
+}
+function relFail(base) {
+  const o = relBad.get(base) || { n: 0, t: 0 };
+  relBad.set(base, { n: o.n + 1, t: Date.now() });
+}
+function relScore(base) {
+  const o = relBad.get(base);
+  if (!o) return 0;
+  return Date.now() - o.t > 90000 ? Math.max(0, o.n - 2) : o.n;
+}
+
+let relIdxPromise = null;
+function loadRelIndex() {
+  if (relIdxPromise) return relIdxPromise;
+  relIdxPromise = (async () => {
+    try {
+      const c = await caches.open(GIDX_CACHE);
+      const hit = await c.match('geki-index');
+      if (hit) {
+        const j = await hit.json();
+        if (j && j.files && Object.keys(j.files).length >= REL.minFiles) return j;
+      }
+    } catch (e) {}
+    const srcs = [
+      ROOT + 'geki-index.json',
+      'https://cdn.jsdelivr.net/gh/' + REL.repo + '@main/gekichumaicard/geki-index.json',
+      'https://raw.githubusercontent.com/' + REL.repo + '/main/gekichumaicard/geki-index.json'
+    ];
+    for (let s = 0; s < srcs.length; s++) {
+      for (let i = 0; i < 2; i++) {
+        try {
+          const u = new URL(srcs[s]);
+          if (i) u.searchParams.set('r', String(Date.now()));
+          const r = await fetch(u.href, { cache: i ? 'reload' : 'default', credentials: 'omit' });
+          if (!r.ok) continue;
+          const j = await r.json();
+          if (j && j.files && Object.keys(j.files).length >= REL.minFiles) {
+            try {
+              const c = await caches.open(GIDX_CACHE);
+              c.put('geki-index', new Response(JSON.stringify(j), { headers: { 'Content-Type': 'application/json' } }));
+            } catch (e) {}
+            return j;
+          }
+        } catch (e) {}
+      }
+    }
+    relIdxPromise = null;
+    return null;
+  })();
+  return relIdxPromise;
+}
+
+async function relBlock(shard, bi, total, signal) {
+  const key = shard + ':' + bi;
+  const hit = relBlocks.get(key);
+  if (hit) { relBlocks.delete(key); relBlocks.set(key, hit); return hit; }
+  const start = bi * REL.block;
+  const end = total ? Math.min(start + REL.block, total) - 1 : start + REL.block - 1;
+  const want = end - start + 1;
+  const bases = REL.mirrors.map(m => m + REL.base).concat([REL.base])
+    .sort((a, b) => relScore(a) - relScore(b));
+  const p = (async () => {
+    let lastErr;
+    for (const base of bases) {
+      for (let i = 0; i < 2; i++) {
+        const ctl = new AbortController();
+        const timer = setTimeout(() => ctl.abort(), 45000);
+        const onAbort = () => ctl.abort();
+        if (signal) signal.addEventListener('abort', onAbort, { once: true });
+        try {
+          const r = await fetch(base + shard, {
+            headers: { Range: 'bytes=' + start + '-' + end },
+            credentials: 'omit', redirect: 'follow', cache: 'default', signal: ctl.signal
+          });
+          if (r.status !== 206 && r.status !== 200) throw new Error('HTTP ' + r.status);
+          const buf = await r.arrayBuffer();
+          if (buf.byteLength !== want) throw new Error('分块长度不符 ' + buf.byteLength + '/' + want);
+          relGood(base);
+          return buf;
+        } catch (e) {
+          relFail(base);
+          lastErr = e;
+        } finally {
+          clearTimeout(timer);
+          if (signal) signal.removeEventListener('abort', onAbort);
+        }
+      }
+    }
+    throw lastErr || new Error('分片读取失败');
+  })();
+  relBlocks.set(key, p);
+  if (relBlocks.size > REL_LRU) relBlocks.delete(relBlocks.keys().next().value);
+  p.catch(() => relBlocks.delete(key));
+  return p;
+}
+
+async function relSlice(shard, start, end, total, signal) {
+  const b0 = Math.floor(start / REL.block), b1 = Math.floor(end / REL.block);
+  const parts = [];
+  for (let bi = b0; bi <= b1; bi++) parts.push(await relBlock(shard, bi, total, signal));
+  if (parts.length === 1) {
+    const base = b0 * REL.block;
+    return parts[0].slice(start - base, end - base + 1);
+  }
+  const joined = new Uint8Array(parts.reduce((n, b) => n + b.byteLength, 0));
+  let at = 0;
+  for (const b of parts) { joined.set(new Uint8Array(b), at); at += b.byteLength; }
+  const base = b0 * REL.block;
+  return joined.buffer.slice(start - base, end - base + 1);
+}
+
+/* 从 Release 分片取资源；未收录返回 null（交给下层通道） */
+async function fromRelease(rel, req) {
+  const idx = await loadRelIndex();
+  if (!idx || !idx.files) return null;
+  const ent = idx.files[rel];
+  if (!ent) return null;
+  const shard = idx.shards[ent[0]], off = ent[1], size = ent[2];
+  const total = idx.sizes ? (idx.sizes[ent[0]] || 0) : 0;
+  let hs = 0, he = size - 1, status = 200;
+  const rh = req.headers.get('Range');
+  if (rh) {
+    const m = /bytes=(\d+)-(\d*)/.exec(rh);
+    if (m) {
+      hs = Math.min(+m[1], size - 1);
+      he = m[2] ? Math.min(+m[2], size - 1) : size - 1;
+      status = 206;
+    }
+  }
+  const buf = await relSlice(shard, off + hs, off + he, total, req.signal);
+  const headers = new Headers({
+    'Content-Type': mimeOf(rel),
+    'Content-Length': String(he - hs + 1),
+    'Accept-Ranges': 'bytes',
+    'Cache-Control': 'public, max-age=604800',
+    'X-OGK-Source': 'gh-release'
+  });
+  if (status === 206) headers.set('Content-Range', 'bytes ' + hs + '-' + he + '/' + size);
+  return new Response(buf, { status, headers });
+}
+
 /* ---------- 旧链路兜底（保留原有 github 镜像语义） ---------- */
 const RAW_BASE = 'https://raw.githubusercontent.com/ytpdre/ogk-p-a-g-e-s/main/gekichumaicard/';
 const MIRRORS = [
@@ -259,6 +431,14 @@ async function handle(req, url) {
   const rel = url.replace(ROOT, '').split('?')[0];
   if (!rel) return fetch(req);
 
+  // 第一优先：GitHub Releases 分片（镜像按健康度排序 + 逐站回退）
+  try {
+    const rr = await fromRelease(rel, req);
+    if (rr) { diag('R-OK', rel); return rr; }
+  } catch (e) {
+    diag('R-ERR', rel, e && (e.name + ':' + e.message));
+  }
+
   const map = await loadMap();
   if (!map) return legacyFetch(url);
 
@@ -296,7 +476,7 @@ self.addEventListener('fetch', e => {
 
   // HTML 入口、SW 自身、映射表、接入脚本留在同源
   if (/\.html?$/i.test(u.pathname)) return;
-  if (u.pathname.endsWith('/sw.js') || u.pathname.endsWith('atomgit-map.json') || u.pathname.endsWith('atomgit-cdn.js')) return;
+  if (u.pathname.endsWith('/sw.js') || u.pathname.endsWith('atomgit-map.json') || u.pathname.endsWith('atomgit-cdn.js') || u.pathname.endsWith('geki-index.json')) return;
 
   e.respondWith(handle(req, req.url));
 });
@@ -308,19 +488,22 @@ self.addEventListener('message', e => {
   const reply = msg => { try { port && port.postMessage(msg); } catch (err) {} };
 
   if (d.type === 'ogk-status') {
-    Promise.all([loadMap(), probeAtom(true)]).then(([m]) => {
+    Promise.all([loadMap(), probeAtom(true), loadRelIndex()]).then(([m, , relIdx]) => {
       reply({
         type: 'ogk-status',
         atom: atomOk,
         imgs: m ? Object.keys(m.img).length : 0,
         texts: m ? (m.text || []).length : 0,
+        rel: relIdx ? Object.keys(relIdx.files).length : 0,
+        relTag: REL.tag,
+        blocks: relBlocks.size,
         scope: SCOPE
       });
     });
   }
 
   if (d.type === 'ogk-purge') {
-    Promise.all([caches.delete(MAP_CACHE), caches.delete(TXT_CACHE), caches.delete(BIN_CACHE)])
-      .then(() => { mapPromise = null; lastProbe = 0; atomOk = true; reply({ type: 'ogk-purge', done: true }); });
+    Promise.all([caches.delete(MAP_CACHE), caches.delete(TXT_CACHE), caches.delete(BIN_CACHE), caches.delete(GIDX_CACHE)])
+      .then(() => { mapPromise = null; relIdxPromise = null; relBlocks.clear(); lastProbe = 0; atomOk = true; reply({ type: 'ogk-purge', done: true }); });
   }
 });
