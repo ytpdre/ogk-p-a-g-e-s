@@ -44,13 +44,14 @@ const REL = {
   tag: 'geki-v1',
   base: 'https://github.com/ytpdre/ogk-p-a-g-e-s/releases/download/geki-v1/',
   mirrors: [
-    'https://cdn.gh-proxy.com/',
-    'https://gh.monlor.com/',
-    'https://gh-proxy.org/',
-    'https://gh.jsdelivr.fyi/',
-    'https://v6.gh-proxy.com/',
+    'https://cdn.gh-proxy.org/',
+    'https://gh-proxy.com/',
     'https://gh.acmsz.top/',
     'https://github.fxxk.dedyn.io/',
+    'https://v6.gh-proxy.org/',
+    'https://gh-proxy.org/',
+    'https://gh.monlor.com/',
+    'https://gh.jsdelivr.fyi/',
     'https://gh-proxy.com/'
   ],
   block: 4 << 20,
@@ -208,10 +209,9 @@ async function fromRelease(rel, req) {
 /* ---------- 旧链路兜底（保留原有 github 镜像语义） ---------- */
 const RAW_BASE = 'https://raw.githubusercontent.com/ytpdre/ogk-p-a-g-e-s/main/gekichumaicard/';
 const MIRRORS = [
+  'https://cdn.gh-proxy.org/https://raw.githubusercontent.com/ytpdre/ogk-p-a-g-e-s/main/gekichumaicard/',
   'https://gh.jsdelivr.fyi/https://raw.githubusercontent.com/ytpdre/ogk-p-a-g-e-s/main/gekichumaicard/',
   'https://github.fxxk.dedyn.io/https://raw.githubusercontent.com/ytpdre/ogk-p-a-g-e-s/main/gekichumaicard/',
-  'https://gh-proxy.net/https://raw.githubusercontent.com/ytpdre/ogk-p-a-g-e-s/main/gekichumaicard/',
-  'https://v6.gh-proxy.com/https://raw.githubusercontent.com/ytpdre/ogk-p-a-g-e-s/main/gekichumaicard/',
   RAW_BASE
 ];
 
