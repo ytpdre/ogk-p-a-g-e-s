@@ -1,0 +1,72 @@
+name: geki-release
+
+# 把 gekichumaicard 的卡面/字体/数据打包成 GitHub Release 分片，
+# 供站点 Service Worker 以 Range 方式读取（跨域加速主通道）。
+# 全部在 GitHub 云端完成，不需要本地搬运。
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 强制重建分片并覆盖同名资产
+        required: false
+        default: 'true'
+  push:
+    paths:
+      - 'gekichumaicard/WebAssets/**'
+      - 'gekichumaicard/assets/data/**'
+      - '.github/scripts/geki_pack.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: geki-release
+  cancel-in-progress: true
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Pack shards + index
+        run: python3 .github/scripts/geki_pack.py
+
+      - name: Publish release assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          if ! gh release view geki-v1 >/dev/null 2>&1; then
+            gh release create geki-v1 \
+              --title "ONGEKI cardmaker 卡面资源分片（GitHub CDN）" \
+              --notes "gekichumaicard 卡面/字体/数据分片，供站点 SW 通过 Range 读取。索引见 gekichumaicard/geki-index.json。"
+          fi
+          gh release upload geki-v1 .geki-out/geki-assets-*.bin --clobber
+
+      - name: Commit index
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gekichumaicard/geki-index.json
+          if git diff --staged --quiet; then
+            echo "index unchanged"
+          else
+            git commit -m "chore(geki): 更新分片索引 [skip ci]"
+            git push
+          fi
+
+      - name: Summary
+        run: |
+          {
+            echo "### geki-v1 分片"
+            ls -l .geki-out
+            echo ""
+            echo "索引条目：$(python3 -c "import json;print(len(json.load(open('gekichumaicard/geki-index.json'))['files']))")"
+          } >> "$GITHUB_STEP_SUMMARY"
